@@ -1,0 +1,10 @@
+{
+  "courseId": "systemic-pathology",
+  "moduleId": "nervous-system-pathology",
+  "experienceId": "nervous-system-pathology-extension",
+  "routeSegment": "nervous-system-pathology-practice",
+  "flagName": "NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_EXPANSION",
+  "defaultEnabled": false,
+  "automaticBlueprintId": "nervous-system-pathology-practice-50-v1",
+  "writtenBlueprintId": "nervous-system-pathology-written-v1"
+}

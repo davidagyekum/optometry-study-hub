@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "package": "SYSTEMIC_PATHOLOGY_EXPANSION_CODEX_PACKAGE",
+  "createdAt": "2026-08-10T00:00:00Z",
+  "files": [
+    {
+      "path": "AI_HANDOFF_TEMPLATE.md",
+      "bytes": 518,
+      "sha256": "dca9ce04da8387ab4347655a87f0b23e354011512a802a15b69e657c46c1e343"
+    },
+    {
+      "path": "CODEX_MASTER_PROMPT.md",
+      "bytes": 6216,
+      "sha256": "8efbf39b4823a53a8e0e8ae13e935f629bf6d7e32e77082a9765d7f29e0e8d6b"
+    },
+    {
+      "path": "COURSE_CONTENT_MANIFEST.json",
+      "bytes": 5866,
+      "sha256": "495f8c37c8d69693041646d00b05821b029552b54481609e534377f7221ed35b"
+    },
+    {
+      "path": "COURSE_PLACEMENT_DECISION.md",
+      "bytes": 1522,
+      "sha256": "66ffa3e0fd7e9a28f145274f26308e9e4053046e8ea9a9e4dfa91ec39f4c5012"
+    },
+    {
+      "path": "DELIVERY_SUMMARY.md",
+      "bytes": 496,
+      "sha256": "d1d1b1fa3163181c3417404bceda5cad639f2c81c37ebfbcd480da3714039129"
+    },
+    {
+      "path": "IMPLEMENTATION_PLAN.md",
+      "bytes": 1459,
+      "sha256": "9768b2f679688e106e0525688132ffa80a15919490b2cc58ee8f47f3846e8ee6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 810,
+      "sha256": "8831e6cacdf9d2cefdf7280f4a13cb57e6c4bd66944315d43765c6850a8433a5"
+    },
+    {
+      "path": "SOURCE_AMBIGUITIES.md",
+      "bytes": 4455,
+      "sha256": "0d643f593559a883f17bb99c3915814a626d4815ddc00e02e2a1b9c0f53eed73"
+    },
+    {
+      "path": "assets/svg/breast-lesion-boundary-map.svg",
+      "bytes": 1977,
+      "sha256": "ee70e86cfca5ad4a437b59d30a8ff14b93283e0d0c795f2a8006f56d54e179aa"
+    },
+    {
+      "path": "assets/svg/cervical-progression-map.svg",
+      "bytes": 2352,
+      "sha256": "79ac522e212c92280e5d1408e3cdeeccca3c8ee6856aa681b8262ad8b760d32d"
+    },
+    {
+      "path": "assets/svg/cns-tumour-origin-map.svg",
+      "bytes": 2436,
+      "sha256": "94497dfc49233ca250c0cb88c7d2d2f47c1a6c0d93f2a8fd622841a7d0ff6678"
+    },
+    {
+      "path": "assets/svg/csf-hydrocephalus-map.svg",
+      "bytes": 2799,
+      "sha256": "ba510e4c09bbaae29910070cd63ed4654277d2b495d4753c192bb904901f6b0a"
+    },
+    {
+      "path": "assets/svg/female-genital-tract-map.svg",
+      "bytes": 2747,
+      "sha256": "ef4229754c7e557cccdef5b93940a08e5b6ce453e21edfe4c13da86e6b6a9230"
+    },
+    {
+      "path": "assets/svg/glomerular-deposit-map.svg",
+      "bytes": 2364,
+      "sha256": "e98573dee8b96a8afa53b99b56e3d0920d511cf38a5fb0e7af04dbad87870aa6"
+    },
+    {
+      "path": "assets/svg/intracranial-haemorrhage-map.svg",
+      "bytes": 2358,
+      "sha256": "27c1b2a8d4ef840259f15f82f229750c92085fa7a8c6e509c88ee8af5f725c0b"
+    },
+    {
+      "path": "assets/svg/lymph-node-zones.svg",
+      "bytes": 2346,
+      "sha256": "67ef5bbe8b7b782b94fa21f76b493ef013185d661caa5095d41b2284071d4511"
+    },
+    {
+      "path": "assets/svg/lymphoma-pattern-map.svg",
+      "bytes": 1989,
+      "sha256": "acebae0df6aa51bc69c003885adbcf9148a8d69220acecdd23cf91020feb5d2f"
+    },
+    {
+      "path": "assets/svg/male-genital-tract-map.svg",
+      "bytes": 2755,
+      "sha256": "08ff00ee74f6feb9b90f43d39254fe7033eb97cef8825d321f61fa435e5831f5"
+    },
+    {
+      "path": "assets/svg/meningitis-layers-map.svg",
+      "bytes": 2363,
+      "sha256": "c25a643edbbc4a0cad6a6cb5f8d6d38949f2023f4383944e88a0e57352a3c646"
+    },
+    {
+      "path": "assets/svg/molar-pregnancy-map.svg",
+      "bytes": 1530,
+      "sha256": "a5e70084ee31ef348921f6d1ac624d93dd12562863a8d1e4323b163e17b8a0bb"
+    },
+    {
+      "path": "assets/svg/nephritic-nephrotic-map.svg",
+      "bytes": 1531,
+      "sha256": "9bf6eec48b55705ae91cf7d979a4d20e99f54f31677afb1ad1bb6a36b73d0f2b"
+    },
+    {
+      "path": "assets/svg/nephron-compartment-map.svg",
+      "bytes": 2780,
+      "sha256": "eecbc3001f4bf44c6c4823276fc9fba144b18b989429e32c19ebd7e5b09e29d1"
+    },
+    {
+      "path": "assets/svg/prostate-zone-map.svg",
+      "bytes": 1962,
+      "sha256": "9792eff3bb4a55b6ca140469133355dfead0083c1d43a1998943a6cc8b3855e7"
+    },
+    {
+      "path": "assets/svg/renal-tumour-urinary-map.svg",
+      "bytes": 2370,
+      "sha256": "3ceff3c7af8df97ddf289645ff44a33fb0ba824d69d2372db771e142b330d50f"
+    },
+    {
+      "path": "assets/svg/scrotal-enlargement-map.svg",
+      "bytes": 1991,
+      "sha256": "b8263f5251a1ec8bfde7e4feb3f4639eec8e3390cc4c01ff3f6d625663f99453"
+    },
+    {
+      "path": "assets/svg/spleen-pulp-map.svg",
+      "bytes": 1957,
+      "sha256": "7aec6f26ffd3c815088c1ba01e3e051481dc7e0a27c4967770160186d97799e4"
+    },
+    {
+      "path": "assets/svg/sti-pathway-map.svg",
+      "bytes": 2397,
+      "sha256": "c9907ae5f2e97cba5eab4ad8c456ea91f550b2e3d61d1a5c90881e1269435000"
+    },
+    {
+      "path": "assets/svg/thymus-lobule-map.svg",
+      "bytes": 1953,
+      "sha256": "3e6f995ad465be49520f64ab08e85bd83a2e53783098f75b24fa12dc61f1d9ae"
+    },
+    {
+      "path": "course-registration/README.md",
+      "bytes": 301,
+      "sha256": "98cd6aba29d8d010d4b484a768b63a583ba688663d07a9327feac3d797b71841"
+    },
+    {
+      "path": "course-registration/courseCatalog.patch.ts",
+      "bytes": 342,
+      "sha256": "4a5b00992b73b7b386a0a77a0bc0d6f98b3ccff1c6be76585d5f2565a9cd57df"
+    },
+    {
+      "path": "course-registration/curatedRegistry.patch.ts",
+      "bytes": 218,
+      "sha256": "7456dfc7b9b9c6937e20193c65e324a57bdd0e9e2f05cb8fe8ec673ea4237fa9"
+    },
+    {
+      "path": "course-registration/feature-flags.env.example",
+      "bytes": 54,
+      "sha256": "5dac92d41b3ba20ef0edef361c78432c0854c3385d082cbf134bef6e3f75672e"
+    },
+    {
+      "path": "course-registration/moduleCatalog.patch.ts",
+      "bytes": 395,
+      "sha256": "e9a8c0e69e235a6380b077e4cc937f38353b1a5f44a9c39a5ba01883842fc86d"
+    },
+    {
+      "path": "course-registration/notesCatalog.patch.ts",
+      "bytes": 814,
+      "sha256": "14862827f79fdbf46ac9519e487446a0bf2295c9884d31e619e55ee17e2de3c8"
+    },
+    {
+      "path": "handouts/SYSTEMIC_PATHOLOGY_EXPANSION_STUDENT_HANDOUT.md",
+      "bytes": 42229,
+      "sha256": "53e49da6f8b79e96e2c0449a8b3a9e706780eaafa07ac3a8a5564275dc199afe"
+    },
+    {
+      "path": "implementation-snippets/import-plan.md",
+      "bytes": 359,
+      "sha256": "a36b9ee96f18b57a0a5765f31cf6dbdb5496f83d794d1cff0cab72964ac37684"
+    },
+    {
+      "path": "notes-v3/modules/female-genital-pregnancy-breast-pathology.ts",
+      "bytes": 978,
+      "sha256": "cf712a23cac890da4962952d56d84325c84b872a08de7e04de3d948102bb3522"
+    },
+    {
+      "path": "notes-v3/modules/lymphoreticular-pathology.ts",
+      "bytes": 919,
+      "sha256": "3810ecc4e124ee7f62ebcde2890ed2ea9d47461e75858e6c0bde2fd7b29d7a67"
+    },
+    {
+      "path": "notes-v3/modules/male-genital-urinary-sti-pathology.ts",
+      "bytes": 956,
+      "sha256": "058541b2a77da07d181ba11c6d5dd85c816026e2f5afe34d28793ae678e3b477"
+    },
+    {
+      "path": "notes-v3/modules/nervous-system-pathology.ts",
+      "bytes": 925,
+      "sha256": "55293246c3cf08716b09a185b0e410197257240334528eec669fda8618c2bf97"
+    },
+    {
+      "path": "notes-v3/modules/renal-urinary-pathology.ts",
+      "bytes": 890,
+      "sha256": "de7516ed54bfdd48b9bc85abefafa91199f02e58a5e9719b36f8ae01e81cdd0c"
+    },
+    {
+      "path": "notes-v3/sources/female-genital-pregnancy-breast-pathology.md",
+      "bytes": 39068,
+      "sha256": "1dc97c597e698cc1b01c0d90670a534da025e523c4e923862f0714dd0851668e"
+    },
+    {
+      "path": "notes-v3/sources/lymphoreticular-pathology.md",
+      "bytes": 40991,
+      "sha256": "b7b21862e5f4ca8ab340e5ac08c97d121040f9a9a84bdc47a7ca156e8faeca7c"
+    },
+    {
+      "path": "notes-v3/sources/male-genital-urinary-sti-pathology.md",
+      "bytes": 36061,
+      "sha256": "6f5f184a2d80437530cd0b625f96b802de97ff66ed2e5ede952dd0ed2068a95b"
+    },
+    {
+      "path": "notes-v3/sources/nervous-system-pathology.md",
+      "bytes": 38611,
+      "sha256": "a4a9558648fe4d9828d480ec09fa1de6a5dc4650b7bb3cfd243ff892e5a1a175"
+    },
+    {
+      "path": "notes-v3/sources/renal-urinary-pathology.md",
+      "bytes": 53416,
+      "sha256": "4e3046a979aee4c4a1e2e57f01fdd59eebf4286446e1596766853193e7879012"
+    },
+    {
+      "path": "qa/FINAL_PACKAGE_AUDIT.json",
+      "bytes": 553,
+      "sha256": "6857ef3ee2d8fea7bba8945ffc7c381f306f55bc3ee4cc90e4c428d56d6fa13d"
+    },
+    {
+      "path": "qa/FINAL_PACKAGE_AUDIT.md",
+      "bytes": 192,
+      "sha256": "ac96d5c9a442848c54c89461b7eddbee398bf5cb64065391263cf266ae72dbbe"
+    },
+    {
+      "path": "question-bank/ANSWER_KEY.md",
+      "bytes": 61865,
+      "sha256": "d245e2c5e54a02ae9dd472b11f56e46a12b0d52ea655e7b2acf3aff5c6fa1207"
+    },
+    {
+      "path": "question-bank/SYSTEMIC_PATHOLOGY_EXPANSION_COMBINED_BANK.json",
+      "bytes": 883641,
+      "sha256": "8c325438e75dad89ce98e0afe34d7e9ed4ec601acaeefc1a8e1d4d385b80fa17"
+    },
+    {
+      "path": "question-bank/combined/SYSTEMIC_PATHOLOGY_EXPANSION_COMBINED_BANK.json",
+      "bytes": 883641,
+      "sha256": "8c325438e75dad89ce98e0afe34d7e9ed4ec601acaeefc1a8e1d4d385b80fa17"
+    },
+    {
+      "path": "question-bank/female-genital-pregnancy-breast-pathology/bank.json",
+      "bytes": 175398,
+      "sha256": "7710770380917c775f5c091661900af3e3145cce99ef5d36107515147f70a908"
+    },
+    {
+      "path": "question-bank/female-genital-pregnancy-breast-pathology/bank.ts",
+      "bytes": 201,
+      "sha256": "642c4322948c57fec815f9c511f6e21cb325d065c36a0b00ecf9caefb5e93018"
+    },
+    {
+      "path": "question-bank/female-genital-pregnancy-breast-pathology/blueprint.json",
+      "bytes": 1440,
+      "sha256": "7d1cf64f1a6b969084939b13c07c45f2e9730bc76f21fd79b9ac9f24866cf354"
+    },
+    {
+      "path": "question-bank/female-genital-pregnancy-breast-pathology/blueprint.ts",
+      "bytes": 147,
+      "sha256": "c08cd121695e0875decdb9700ef8402c5b13e154d4e4ab2523d9d0f6f77e80cd"
+    },
+    {
+      "path": "question-bank/female-genital-pregnancy-breast-pathology/config.json",
+      "bytes": 501,
+      "sha256": "3789d33548f227933e9ba7fde505b4352b82231d5a579f06460c870333d6ea77"
+    },
+    {
+      "path": "question-bank/female-genital-pregnancy-breast-pathology/objectives.json",
+      "bytes": 11850,
+      "sha256": "d98df1b553652a92ec8c02de18371e7ab97917cf55ff3a8270a577aeab3144bf"
+    },
+    {
+      "path": "question-bank/female-genital-pregnancy-breast-pathology/sources.json",
+      "bytes": 285,
+      "sha256": "cf8dff61602c2fe3474ebddffbc5393fc75438fedf1cd5136b5ad7552b2025ac"
+    },
+    {
+      "path": "question-bank/lymphoreticular-pathology/bank.json",
+      "bytes": 180161,
+      "sha256": "7afcb8f1cbba1bdcbe1e1d053c7a3fd72473a35327605ed2ad605439ab74ff07"
+    },
+    {
+      "path": "question-bank/lymphoreticular-pathology/bank.ts",
+      "bytes": 188,
+      "sha256": "7cf78122b863b1f858ac6695cdfa53e2c1f0fb99c9809473a1dab3d7d92a556d"
+    },
+    {
+      "path": "question-bank/lymphoreticular-pathology/blueprint.json",
+      "bytes": 1470,
+      "sha256": "75a06b27128bd232af082c5bad5e23f72ff671da6d39b2ce7743ca134c7ac26e"
+    },
+    {
+      "path": "question-bank/lymphoreticular-pathology/blueprint.ts",
+      "bytes": 134,
+      "sha256": "87449e8af5618fa33fcbcd9cd8c900010624a5d9643179d016d542eaa7e712f4"
+    },
+    {
+      "path": "question-bank/lymphoreticular-pathology/config.json",
+      "bytes": 421,
+      "sha256": "d7c1f77eabd5c65d9799ed524e0cef3b4339557705ea65eb8af21cc11c886d12"
+    },
+    {
+      "path": "question-bank/lymphoreticular-pathology/objectives.json",
+      "bytes": 12599,
+      "sha256": "29f76adbf953f4aea8202b81cc5e54b683712bb5f3d0235cbc1ce5d4c72d7bc2"
+    },
+    {
+      "path": "question-bank/lymphoreticular-pathology/sources.json",
+      "bytes": 335,
+      "sha256": "fda44f056454713efa8696575b773881e978e4dbdb45936a6f7c73f19198d510"
+    },
+    {
+      "path": "question-bank/male-genital-urinary-sti-pathology/bank.json",
+      "bytes": 170408,
+      "sha256": "699052c66a8db3cf6ca85f767c9d7e7f33343c21e84b7943a0ef1e7c658a7010"
+    },
+    {
+      "path": "question-bank/male-genital-urinary-sti-pathology/bank.ts",
+      "bytes": 194,
+      "sha256": "06d4540d7b0da9632706bbf1968944e50c9299f7bc123069649ea29f7b4ce99b"
+    },
+    {
+      "path": "question-bank/male-genital-urinary-sti-pathology/blueprint.json",
+      "bytes": 1407,
+      "sha256": "1328053b9e47ea47c945647dec9ab0629818a63ad3c66a6e9bec227c1a5afe8c"
+    },
+    {
+      "path": "question-bank/male-genital-urinary-sti-pathology/blueprint.ts",
+      "bytes": 140,
+      "sha256": "e7acb31bdd2ee4e9e78602263bbb20a04c48419c2678a9562463aaf3b45ea5c0"
+    },
+    {
+      "path": "question-bank/male-genital-urinary-sti-pathology/config.json",
+      "bytes": 466,
+      "sha256": "34a661aba27886f3d6f5b734414246e4398e6db0bda173b24c1a1523ea1461a2"
+    },
+    {
+      "path": "question-bank/male-genital-urinary-sti-pathology/objectives.json",
+      "bytes": 11388,
+      "sha256": "b104a2a2aaeeedd0eb82a46d46552076d5c58a65df2e46cb9d2b6bc34d2e0097"
+    },
+    {
+      "path": "question-bank/male-genital-urinary-sti-pathology/sources.json",
+      "bytes": 262,
+      "sha256": "81e4e9811d2649021d3aea2d811b20eb9a743860a65687f0831d327e1bb5147a"
+    },
+    {
+      "path": "question-bank/nervous-system-pathology/bank.json",
+      "bytes": 177482,
+      "sha256": "bcddd47e9d2c80ee9139c4124fa2b8c6a1136e1fe460b0989e552adc0db659fe"
+    },
+    {
+      "path": "question-bank/nervous-system-pathology/bank.ts",
+      "bytes": 186,
+      "sha256": "4c0ec15b45dbae9c00ffcb28404b51482a4dc0608cfd32549cb7a43e7335640a"
+    },
+    {
+      "path": "question-bank/nervous-system-pathology/blueprint.json",
+      "bytes": 1466,
+      "sha256": "54fc922c3c5321331dc9bbc3d3c701ca771c229f7de915768c7b79fc6200ae4c"
+    },
+    {
+      "path": "question-bank/nervous-system-pathology/blueprint.ts",
+      "bytes": 132,
+      "sha256": "54f238cd4399067305d31e13fbef0a4b3a642edcb724e3db0844b44587bd644e"
+    },
+    {
+      "path": "question-bank/nervous-system-pathology/config.json",
+      "bytes": 416,
+      "sha256": "39c7972135f37c182923f6cdc3178baafd1629be7b719f8b47767f7b52a90d18"
+    },
+    {
+      "path": "question-bank/nervous-system-pathology/objectives.json",
+      "bytes": 12623,
+      "sha256": "db7aba1dfd46109008dbb76977d7161d6de44382083366abd640217beeaca7f4"
+    },
+    {
+      "path": "question-bank/nervous-system-pathology/sources.json",
+      "bytes": 297,
+      "sha256": "d4533317c553addca22ee141d9dfe895a677eaddb9fa81c0c602f2a4c938cee7"
+    },
+    {
+      "path": "question-bank/renal-urinary-pathology/bank.json",
+      "bytes": 181527,
+      "sha256": "2f9194281d789bc97f8f90fa6b8d19d87fe53b110eb128a48011ab102c735a90"
+    },
+    {
+      "path": "question-bank/renal-urinary-pathology/bank.ts",
+      "bytes": 185,
+      "sha256": "3ba214e6129f070fde44f1b95decfea81c3b0597719b49936322417fd7d5f6ee"
+    },
+    {
+      "path": "question-bank/renal-urinary-pathology/blueprint.json",
+      "bytes": 1594,
+      "sha256": "cb7a57f74a3cff16f50e3b86c1fa52139cfa0c75c1fa356eb49f692ddd7e625f"
+    },
+    {
+      "path": "question-bank/renal-urinary-pathology/blueprint.ts",
+      "bytes": 131,
+      "sha256": "63e56924ded7f9e56972573ee0ffb7f175f8bbc53ebfff9304894569b9e6e8fc"
+    },
+    {
+      "path": "question-bank/renal-urinary-pathology/config.json",
+      "bytes": 411,
+      "sha256": "45924577c0260b9cc33a8a98a16243d684699f59aedc3aa6cc72a8918c56e186"
+    },
+    {
+      "path": "question-bank/renal-urinary-pathology/objectives.json",
+      "bytes": 16170,
+      "sha256": "9f18033a560cf6e73309c747f72ad8f0508e1205f133bc190cb2c5c19bef77d5"
+    },
+    {
+      "path": "question-bank/renal-urinary-pathology/sources.json",
+      "bytes": 313,
+      "sha256": "0fbc1514ff41c4a7d3bb47ccdd9a2dc3c7980da9916bf2cf3a07264f43ea0d5b"
+    },
+    {
+      "path": "question-bank/reviewPolicy.md",
+      "bytes": 314,
+      "sha256": "cf143d2fd2621b1531ec3d8a7b78b73fadf679fd9a5ba36fd8b652c3daa24a59"
+    },
+    {
+      "path": "site-slide-outlines/female-genital-pregnancy-breast-pathology-site-outline.md",
+      "bytes": 4677,
+      "sha256": "51c6dbc39ce84645123c59b17dcc55e4851d35ce3918a31592f99896c2fdfb83"
+    },
+    {
+      "path": "site-slide-outlines/lymphoreticular-pathology-site-outline.md",
+      "bytes": 5175,
+      "sha256": "c0a49b09429d9bf08f8ff994cee4dd1602e0df30f3a03f2044141695d551e672"
+    },
+    {
+      "path": "site-slide-outlines/male-genital-urinary-sti-pathology-site-outline.md",
+      "bytes": 4596,
+      "sha256": "4bf72078187c6a94f56f7c7e00cb4f6c2277f5a4c9216b7027bed74606c5e333"
+    },
+    {
+      "path": "site-slide-outlines/nervous-system-pathology-site-outline.md",
+      "bytes": 5129,
+      "sha256": "f3830fbe5ea5f087fe184a478173a5043863f509d257181b03be54099a20fab3"
+    },
+    {
+      "path": "site-slide-outlines/renal-urinary-pathology-site-outline.md",
+      "bytes": 6407,
+      "sha256": "63bfc64e61f210a787185f0da24a9d172b5f0e94f632be016b5888b1c9151a32"
+    },
+    {
+      "path": "source-extracts/female-male-genital-pathology-source-extract.json",
+      "bytes": 69997,
+      "sha256": "dde988f811b520070189213653080aa25f0a035ca43aee2cce2de77b6f1c024e"
+    },
+    {
+      "path": "source-extracts/female-male-genital-pathology-source-extract.md",
+      "bytes": 62333,
+      "sha256": "56e69b6614a933a16161e4c5022e0ff15306fbf7d4b1db9fe20225da8edf4515"
+    },
+    {
+      "path": "source-extracts/lymphoreticular-pathology-extract.json",
+      "bytes": 29874,
+      "sha256": "8c953dbad5b944a99474b74c3c42341c1a50b7e4a616eb537139646d6d99abb9"
+    },
+    {
+      "path": "source-extracts/lymphoreticular-pathology-extract.md",
+      "bytes": 24912,
+      "sha256": "eb0400d3db420c9ec38e25fe94af85bc8504d09f63b64bab06b9c3d3a59d7137"
+    },
+    {
+      "path": "source-extracts/nervous-system-pathology-extract.json",
+      "bytes": 23203,
+      "sha256": "30474ec5f131fcaa135942e07ca61944d7780c5f9e384438ae7034cf72eb9bf3"
+    },
+    {
+      "path": "source-extracts/nervous-system-pathology-extract.md",
+      "bytes": 20432,
+      "sha256": "9b1f75505e15102642bf6abebad24e3f4978e696628992aacf6cf53d9bab8780"
+    },
+    {
+      "path": "source-extracts/renal-urinary-pathology-extract.json",
+      "bytes": 41476,
+      "sha256": "304d29ceaea0aad1ec1b2d8ad5af399723f4faad52e2ca2d889d105a71c7458f"
+    },
+    {
+      "path": "source-extracts/renal-urinary-pathology-extract.md",
+      "bytes": 36353,
+      "sha256": "f3dfcb69558ecba2478e14be96d4f7e9e76de954ad6fe11581c125d9932e7f5a"
+    },
+    {
+      "path": "source-materials/Pathology of the nervous system for allied Abridgedhealth.pptx",
+      "bytes": 20802949,
+      "sha256": "157846749b29ccf6ad56ff68ec087e2b04f71f8f41f219e563a3857de9568e33"
+    },
+    {
+      "path": "source-materials/Renal Pathology-15.pptx",
+      "bytes": 10806905,
+      "sha256": "0a5380ae70a9f34e52e6d6fab7476afdb90592e9e10c3ee0f8e9034bc56bcd4a"
+    },
+    {
+      "path": "source-materials/lymphoreticular system.pptx",
+      "bytes": 55479080,
+      "sha256": "11657b6bb1be68c99f8f08d0372aaf93a48c521b66f653404d2efabb97b5cb15"
+    },
+    {
+      "path": "source-materials/male and Female Genital Pathology.pptx",
+      "bytes": 55543484,
+      "sha256": "533dfe43c8ce7fc30351cc8bd6362685d1822e8f70ce8250eb6cf28da6acc618"
+    }
+  ],
+  "fileCount": 104,
+  "totalBytes": 146083342
+}

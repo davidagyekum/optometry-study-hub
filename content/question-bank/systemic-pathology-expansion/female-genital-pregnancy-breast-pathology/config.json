@@ -1,0 +1,10 @@
+{
+  "courseId": "systemic-pathology",
+  "moduleId": "female-genital-pregnancy-breast-pathology",
+  "experienceId": "female-genital-pregnancy-breast-pathology-extension",
+  "routeSegment": "female-genital-pregnancy-breast-pathology-practice",
+  "flagName": "NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_EXPANSION",
+  "defaultEnabled": false,
+  "automaticBlueprintId": "female-genital-pregnancy-breast-pathology-practice-50-v1",
+  "writtenBlueprintId": "female-genital-pregnancy-breast-pathology-written-v1"
+}

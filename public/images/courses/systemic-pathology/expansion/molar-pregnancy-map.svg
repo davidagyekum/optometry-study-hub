@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Complete and partial hydatidiform mole">
+<rect width="1200" height="675" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="92" fill="#17324D"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="white">Complete and partial hydatidiform mole</text>
+<rect x="45" y="125" width="1110" height="500" rx="24" fill="white" stroke="#17324D" stroke-width="4"/>
+<rect x="133.8" y="215.0" width="421.8" height="310.0" rx="18" fill="#DCEAF7" stroke="#17324D" stroke-width="3"/>
+<circle cx="157.8" cy="239.0" r="16" fill="#17324D"/>
+<text x="157.8" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">1</text>
+<text x="344.7" y="378.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Complete mole</text>
+<rect x="644.4" y="215.0" width="421.8" height="310.0" rx="18" fill="#F4E3C1" stroke="#17324D" stroke-width="3"/>
+<circle cx="668.4" cy="239.0" r="16" fill="#17324D"/>
+<text x="668.4" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">2</text>
+<text x="855.3" y="378.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Partial mole</text>
+<text x="600" y="650" text-anchor="middle" font-family="Arial" font-size="17" fill="#526273">Original answer-neutral teaching diagram • Systemic Pathology expansion</text>
+</svg>

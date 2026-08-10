@@ -1,0 +1,10 @@
+{
+  "courseId": "systemic-pathology",
+  "moduleId": "renal-urinary-pathology",
+  "experienceId": "renal-urinary-pathology-extension",
+  "routeSegment": "renal-urinary-pathology-practice",
+  "flagName": "NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_EXPANSION",
+  "defaultEnabled": false,
+  "automaticBlueprintId": "renal-urinary-pathology-practice-50-v1",
+  "writtenBlueprintId": "renal-urinary-pathology-written-v1"
+}

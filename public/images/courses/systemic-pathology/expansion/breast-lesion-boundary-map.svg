@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Breast in-situ and invasive boundaries">
+<rect width="1200" height="675" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="92" fill="#17324D"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="white">Breast in-situ and invasive boundaries</text>
+<rect x="45" y="125" width="1110" height="500" rx="24" fill="white" stroke="#17324D" stroke-width="4"/>
+<rect x="100.5" y="225.0" width="277.5" height="290.0" rx="18" fill="#DCEAF7" stroke="#17324D" stroke-width="3"/>
+<circle cx="124.5" cy="249.0" r="16" fill="#17324D"/>
+<text x="124.5" y="255.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">1</text>
+<text x="239.2" y="378.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Normal duct with myoepithelium</text>
+<rect x="455.7" y="225.0" width="277.5" height="290.0" rx="18" fill="#F4E3C1" stroke="#17324D" stroke-width="3"/>
+<circle cx="479.7" cy="249.0" r="16" fill="#17324D"/>
+<text x="479.7" y="255.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">2</text>
+<text x="594.5" y="378.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Carcinoma in situ</text>
+<rect x="822.0" y="225.0" width="277.5" height="290.0" rx="18" fill="#E1F0E5" stroke="#17324D" stroke-width="3"/>
+<circle cx="846.0" cy="249.0" r="16" fill="#17324D"/>
+<text x="846.0" y="255.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">3</text>
+<text x="960.8" y="378.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Invasive carcinoma</text>
+<text x="600" y="650" text-anchor="middle" font-family="Arial" font-size="17" fill="#526273">Original answer-neutral teaching diagram • Systemic Pathology expansion</text>
+</svg>

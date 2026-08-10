@@ -1,0 +1,10 @@
+{
+  "courseId": "systemic-pathology",
+  "moduleId": "male-genital-urinary-sti-pathology",
+  "experienceId": "male-genital-urinary-sti-pathology-extension",
+  "routeSegment": "male-genital-urinary-sti-pathology-practice",
+  "flagName": "NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_EXPANSION",
+  "defaultEnabled": false,
+  "automaticBlueprintId": "male-genital-urinary-sti-pathology-practice-50-v1",
+  "writtenBlueprintId": "male-genital-urinary-sti-pathology-written-v1"
+}

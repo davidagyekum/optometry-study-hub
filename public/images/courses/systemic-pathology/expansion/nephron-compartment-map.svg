@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Renal compartments and urinary outflow">
+<rect width="1200" height="675" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="92" fill="#17324D"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="white">Renal compartments and urinary outflow</text>
+<rect x="45" y="125" width="1110" height="500" rx="24" fill="white" stroke="#17324D" stroke-width="4"/>
+<rect x="133.8" y="205.0" width="244.2" height="130.0" rx="18" fill="#DCEAF7" stroke="#17324D" stroke-width="3"/>
+<circle cx="157.8" cy="229.0" r="16" fill="#17324D"/>
+<text x="157.8" y="235.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">1</text>
+<text x="255.9" y="278.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Glomerulus</text>
+<rect x="422.4" y="215.0" width="244.2" height="240.0" rx="18" fill="#F4E3C1" stroke="#17324D" stroke-width="3"/>
+<circle cx="446.4" cy="239.0" r="16" fill="#17324D"/>
+<text x="446.4" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">2</text>
+<text x="544.5" y="343.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Tubule</text>
+<rect x="699.9" y="215.0" width="177.6" height="240.0" rx="18" fill="#E1F0E5" stroke="#17324D" stroke-width="3"/>
+<circle cx="723.9" cy="239.0" r="16" fill="#17324D"/>
+<text x="723.9" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">3</text>
+<text x="788.7" y="343.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Interstitium</text>
+<rect x="910.8" y="205.0" width="155.4" height="130.0" rx="18" fill="#E9DFF3" stroke="#17324D" stroke-width="3"/>
+<circle cx="934.8" cy="229.0" r="16" fill="#17324D"/>
+<text x="934.8" y="235.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">4</text>
+<text x="988.5" y="278.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Renal vessel</text>
+<rect x="855.3" y="390.0" width="222.0" height="100.0" rx="18" fill="#F6DCDD" stroke="#17324D" stroke-width="3"/>
+<circle cx="879.3" cy="414.0" r="16" fill="#17324D"/>
+<text x="879.3" y="420.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">5</text>
+<text x="966.3" y="448.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Pelvis/outflow</text>
+<text x="600" y="650" text-anchor="middle" font-family="Arial" font-size="17" fill="#526273">Original answer-neutral teaching diagram • Systemic Pathology expansion</text>
+</svg>

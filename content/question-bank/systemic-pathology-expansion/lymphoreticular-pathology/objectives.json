@@ -1,0 +1,442 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "lymph-system-overview-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "lymph-system-overview",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Lymphoreticular system overview.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "lymph-system-overview",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "lymph-system-overview-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "lymph-system-overview",
+    "statement": "Apply the lecture evidence in Lymphoreticular system overview to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "lymph-system-overview",
+      "application"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "lymph-node-architecture-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "lymph-node-architecture",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Normal lymph-node architecture and flow.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "lymph-node-architecture",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "lymph-node-architecture-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "lymph-node-architecture",
+    "statement": "Apply the lecture evidence in Normal lymph-node architecture and flow to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "lymph-node-architecture",
+      "application"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "spleen-thymus-normal-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "spleen-thymus-normal",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Normal spleen and thymus.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "spleen-thymus-normal",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "spleen-thymus-normal-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "spleen-thymus-normal",
+    "statement": "Apply the lecture evidence in Normal spleen and thymus to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "spleen-thymus-normal",
+      "application"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "reactive-lymphadenitis-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "reactive-lymphadenitis",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Reactive and acute nonspecific lymphadenitis.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "reactive-lymphadenitis",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "reactive-lymphadenitis-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "reactive-lymphadenitis",
+    "statement": "Apply the lecture evidence in Reactive and acute nonspecific lymphadenitis to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "reactive-lymphadenitis",
+      "application"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "chronic-lymphadenitis-patterns-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "chronic-lymphadenitis-patterns",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Chronic lymphadenitis patterns.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "chronic-lymphadenitis-patterns",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "chronic-lymphadenitis-patterns-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "chronic-lymphadenitis-patterns",
+    "statement": "Apply the lecture evidence in Chronic lymphadenitis patterns to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "chronic-lymphadenitis-patterns",
+      "application"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "hiv-lymphadenopathy-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "hiv-lymphadenopathy",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in HIV/AIDS-related lymphadenopathy.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "hiv-lymphadenopathy",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "hiv-lymphadenopathy-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "hiv-lymphadenopathy",
+    "statement": "Apply the lecture evidence in HIV/AIDS-related lymphadenopathy to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "hiv-lymphadenopathy",
+      "application"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "hodgkin-lymphoma-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "hodgkin-lymphoma",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Hodgkin lymphoma.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "hodgkin-lymphoma",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "hodgkin-lymphoma-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "hodgkin-lymphoma",
+    "statement": "Apply the lecture evidence in Hodgkin lymphoma to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "hodgkin-lymphoma",
+      "application"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "non-hodgkin-lymphoma-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "non-hodgkin-lymphoma",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Non-Hodgkin lymphomas.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "non-hodgkin-lymphoma",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "non-hodgkin-lymphoma-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "non-hodgkin-lymphoma",
+    "statement": "Apply the lecture evidence in Non-Hodgkin lymphomas to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "non-hodgkin-lymphoma",
+      "application"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "burkitt-lymphoma-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "burkitt-lymphoma",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Burkitt lymphoma.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "burkitt-lymphoma",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "burkitt-lymphoma-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "burkitt-lymphoma",
+    "statement": "Apply the lecture evidence in Burkitt lymphoma to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "burkitt-lymphoma",
+      "application"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "spleen-thymus-disorders-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "spleen-thymus-disorders",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Disorders of spleen and thymus.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "spleen-thymus-disorders",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "spleen-thymus-disorders-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "lymphoreticular-pathology",
+    "sectionId": "spleen-thymus-disorders",
+    "statement": "Apply the lecture evidence in Disorders of spleen and thymus to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "lymphoreticular-pathology",
+      "spleen-thymus-disorders",
+      "application"
+    ],
+    "sourceIds": [
+      "lymphoreticular-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  }
+]

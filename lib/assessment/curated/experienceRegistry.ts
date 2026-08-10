@@ -81,6 +81,11 @@ import {
 import { hvpDepthColourSummaries } from '@/lib/assessment/hvp-depth-colour/summaries';
 import { opt370CuratedSummaries } from '@/lib/assessment/opt370/summaries';
 import {
+  isSystemicPathologyExpansionEnabled,
+  type SystemicPathologyExpansionModuleId,
+} from '@/lib/assessment/systemic-pathology-expansion/config';
+import { systemicPathologyExpansionSummaries } from '@/lib/assessment/systemic-pathology-expansion/summaries';
+import {
   curatedExperienceSummarySchema,
   type CuratedExperienceAdapter,
   type CuratedExperienceSummary,
@@ -497,6 +502,30 @@ function createOpt370Adapter(
   };
 }
 
+function createSystemicPathologyExpansionAdapter(
+  moduleId: SystemicPathologyExpansionModuleId,
+  loadExperience: () => Promise<CoursePracticeExperience>,
+): CuratedExperienceAdapter {
+  return {
+    summary: systemicPathologyExpansionSummaries[moduleId],
+    isEnabled: isSystemicPathologyExpansionEnabled,
+    loadPracticeModule: async () => {
+      const [factory, experience] = await Promise.all([
+        import('@/components/assessment/curated/createCuratedPracticeModule'),
+        loadExperience(),
+      ]);
+      return factory.createCuratedPracticeModule(experience.definition);
+    },
+    loadProgressModule: async () => {
+      const [factory, experience] = await Promise.all([
+        import('@/lib/progress/createOpt370ProgressModule'),
+        loadExperience(),
+      ]);
+      return factory.createCourseProgressModule(experience);
+    },
+  };
+}
+
 export const curatedExperienceRegistry = createCuratedExperienceRegistry([
   {
     summary: hvpCuratedSummary,
@@ -648,6 +677,28 @@ export const curatedExperienceRegistry = createCuratedExperienceRegistry([
       return loadedModule.systemicPathologyProgressModule;
     },
   },
+  ...(
+    process.env.NODE_ENV === 'test'
+    || process.env.NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_EXPANSION === 'true'
+      ? [
+          createSystemicPathologyExpansionAdapter('lymphoreticular-pathology', async () =>
+            (await import('@/lib/assessment/systemic-pathology-expansion/definitions')).lymphoreticularPathologyExperience,
+          ),
+          createSystemicPathologyExpansionAdapter('female-genital-pregnancy-breast-pathology', async () =>
+            (await import('@/lib/assessment/systemic-pathology-expansion/definitions')).femaleGenitalPregnancyBreastPathologyExperience,
+          ),
+          createSystemicPathologyExpansionAdapter('male-genital-urinary-sti-pathology', async () =>
+            (await import('@/lib/assessment/systemic-pathology-expansion/definitions')).maleGenitalUrinaryStiPathologyExperience,
+          ),
+          createSystemicPathologyExpansionAdapter('nervous-system-pathology', async () =>
+            (await import('@/lib/assessment/systemic-pathology-expansion/definitions')).nervousSystemPathologyExperience,
+          ),
+          createSystemicPathologyExpansionAdapter('renal-urinary-pathology', async () =>
+            (await import('@/lib/assessment/systemic-pathology-expansion/definitions')).renalUrinaryPathologyExperience,
+          ),
+        ]
+      : []
+  ),
   createHvpDepthColourAdapter('hvp-depth-perception', async () =>
     (await import('@/lib/assessment/hvp-depth-colour/definitions')).hvpDepthPerceptionExperience,
   ),

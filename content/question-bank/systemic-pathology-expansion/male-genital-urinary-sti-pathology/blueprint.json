@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "male-genital-urinary-sti-pathology",
+  "courseId": "systemic-pathology",
+  "poolSize": 80,
+  "profiles": {
+    "quick": {
+      "count": 10,
+      "higherOrderMinimum": 5
+    },
+    "standard": {
+      "count": 25,
+      "higherOrderMinimum": 14
+    },
+    "full": {
+      "count": 50,
+      "sectionTargets": {
+        "penile-pathology": 8,
+        "scrotal-disorders": 5,
+        "testis-inflammation-vascular": 5,
+        "testicular-neoplasms": 6,
+        "prostatic-pathology": 8,
+        "lower-urinary-pathology": 5,
+        "sti-overview": 4,
+        "syphilis": 4,
+        "gonorrhoea": 5
+      },
+      "formatTargets": {
+        "single_best_answer": 19,
+        "true_false": 4,
+        "multiple_response": 6,
+        "matching": 5,
+        "extended_matching": 4,
+        "ordering": 4,
+        "image_hotspot": 3,
+        "image_label": 2,
+        "short_answer": 3
+      },
+      "difficultyTargets": {
+        "foundation": 14,
+        "intermediate": 29,
+        "advanced": 7
+      },
+      "higherOrderMinimum": 28
+    },
+    "targeted": {
+      "count": 10
+    },
+    "custom": {
+      "minimum": 5,
+      "maximum": 50
+    },
+    "written": {
+      "count": 2,
+      "formats": [
+        "open_response"
+      ]
+    }
+  },
+  "maximumFamilyRepetition": 2,
+  "reviewStatuses": [
+    "draft"
+  ],
+  "resultMode": "automatic-plus-manual-boundary"
+}

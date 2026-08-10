@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Glomerular immune-deposit locations">
+<rect width="1200" height="675" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="92" fill="#17324D"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="white">Glomerular immune-deposit locations</text>
+<rect x="45" y="125" width="1110" height="500" rx="24" fill="white" stroke="#17324D" stroke-width="4"/>
+<rect x="111.6" y="215.0" width="222.0" height="310.0" rx="18" fill="#DCEAF7" stroke="#17324D" stroke-width="3"/>
+<circle cx="135.6" cy="239.0" r="16" fill="#17324D"/>
+<text x="135.6" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">1</text>
+<text x="222.6" y="378.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Subepithelial</text>
+<rect x="366.9" y="215.0" width="222.0" height="310.0" rx="18" fill="#F4E3C1" stroke="#17324D" stroke-width="3"/>
+<circle cx="390.9" cy="239.0" r="16" fill="#17324D"/>
+<text x="390.9" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">2</text>
+<text x="477.9" y="378.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Intramembranous</text>
+<rect x="622.2" y="215.0" width="222.0" height="310.0" rx="18" fill="#E1F0E5" stroke="#17324D" stroke-width="3"/>
+<circle cx="646.2" cy="239.0" r="16" fill="#17324D"/>
+<text x="646.2" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">3</text>
+<text x="733.2" y="378.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Subendothelial</text>
+<rect x="877.5" y="215.0" width="222.0" height="310.0" rx="18" fill="#E9DFF3" stroke="#17324D" stroke-width="3"/>
+<circle cx="901.5" cy="239.0" r="16" fill="#17324D"/>
+<text x="901.5" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">4</text>
+<text x="988.5" y="378.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Mesangial</text>
+<text x="600" y="650" text-anchor="middle" font-family="Arial" font-size="17" fill="#526273">Original answer-neutral teaching diagram • Systemic Pathology expansion</text>
+</svg>

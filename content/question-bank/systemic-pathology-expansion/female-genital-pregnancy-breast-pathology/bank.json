@@ -1,0 +1,4827 @@
+{
+  "schemaVersion": 1,
+  "id": "female-genital-pregnancy-breast-pathology-extension-bank",
+  "title": "Systemic Pathology expansion: Female Genital, Pregnancy and Breast Pathology candidate bank",
+  "courseIds": [
+    "systemic-pathology"
+  ],
+  "objectives": [
+    {
+      "schemaVersion": 1,
+      "id": "vulvar-pathology-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vulvar-pathology",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Vulvar inflammation and neoplasia.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "vulvar-pathology",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "vulvar-pathology-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vulvar-pathology",
+      "statement": "Apply the lecture evidence in Vulvar inflammation and neoplasia to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "vulvar-pathology",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "vaginal-pathology-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vaginal-pathology",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Vaginal inflammation and tumours.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "vaginal-pathology",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "vaginal-pathology-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vaginal-pathology",
+      "statement": "Apply the lecture evidence in Vaginal inflammation and tumours to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "vaginal-pathology",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "cervical-pathology-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "cervical-pathology",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Cervicitis, HPV and cervical carcinoma.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "cervical-pathology",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "cervical-pathology-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "cervical-pathology",
+      "statement": "Apply the lecture evidence in Cervicitis, HPV and cervical carcinoma to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "cervical-pathology",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "uterine-pathology-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "uterine-pathology",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Endometrial and myometrial pathology.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "uterine-pathology",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "uterine-pathology-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "uterine-pathology",
+      "statement": "Apply the lecture evidence in Endometrial and myometrial pathology to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "uterine-pathology",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "fallopian-tube-ectopic-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "fallopian-tube-ectopic",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Fallopian-tube inflammation and ectopic pregnancy.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "fallopian-tube-ectopic",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "fallopian-tube-ectopic-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "fallopian-tube-ectopic",
+      "statement": "Apply the lecture evidence in Fallopian-tube inflammation and ectopic pregnancy to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "fallopian-tube-ectopic",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ovarian-pathology-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "ovarian-pathology",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Ovarian cysts and tumours.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "ovarian-pathology",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ovarian-pathology-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "ovarian-pathology",
+      "statement": "Apply the lecture evidence in Ovarian cysts and tumours to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "ovarian-pathology",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "pregnancy-trophoblastic-pathology-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "pregnancy-trophoblastic-pathology",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Placental infection and gestational trophoblastic disease.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "pregnancy-trophoblastic-pathology",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "pregnancy-trophoblastic-pathology-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "pregnancy-trophoblastic-pathology",
+      "statement": "Apply the lecture evidence in Placental infection and gestational trophoblastic disease to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "pregnancy-trophoblastic-pathology",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "benign-breast-pathology-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "benign-breast-pathology",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Benign and inflammatory breast disease.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "benign-breast-pathology",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "benign-breast-pathology-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "benign-breast-pathology",
+      "statement": "Apply the lecture evidence in Benign and inflammatory breast disease to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "benign-breast-pathology",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "breast-carcinoma-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "breast-carcinoma",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Breast carcinoma.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "breast-carcinoma",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "breast-carcinoma-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "breast-carcinoma",
+      "statement": "Apply the lecture evidence in Breast carcinoma to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "female-genital-pregnancy-breast-pathology",
+        "breast-carcinoma",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-001",
+      "familyId": "vulvitis",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vulvar-pathology",
+      "objectiveId": "vulvar-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Vulvitis?",
+      "explanation": "Inflammation of vulvar tissue due to irritation, allergy or infection.",
+      "noteAnchor": "vulvar-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o1-1-lcis",
+          "text": "Lobular carcinoma in situ."
+        },
+        {
+          "id": "o1-2-transformation-zone",
+          "text": "Cervical region where immature squamous cells are targeted by oncogenic HPV."
+        },
+        {
+          "id": "o1-3-sclerosing-adenosis",
+          "text": "Proliferation of acini and ductules within fibrotic lobular stroma."
+        },
+        {
+          "id": "o1-4-vulvitis",
+          "text": "Inflammation of vulvar tissue due to irritation, allergy or infection.",
+          "rationale": "Correct: Inflammation of vulvar tissue due to irritation, allergy or infection."
+        }
+      ],
+      "correctOptionId": "o1-4-vulvitis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-002",
+      "familyId": "molluscum-contagiosum",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vulvar-pathology",
+      "objectiveId": "vulvar-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Molluscum contagiosum?",
+      "explanation": "Poxvirus infection producing smooth papules with cytoplasmic inclusions.",
+      "noteAnchor": "vulvar-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o2-1-mammary-duct-ectasia",
+          "text": "Dilation and rupture of major ducts with chronic inflammation and fibrosis."
+        },
+        {
+          "id": "o2-2-molluscum-contagiosum",
+          "text": "Poxvirus infection producing smooth papules with cytoplasmic inclusions.",
+          "rationale": "Correct: Poxvirus infection producing smooth papules with cytoplasmic inclusions."
+        },
+        {
+          "id": "o2-3-leiomyoma",
+          "text": "Benign smooth-muscle tumour of myometrium with a whorled cut surface."
+        },
+        {
+          "id": "o2-4-endometrial-hyperplasia",
+          "text": "Oestrogen-driven proliferation of endometrial glands."
+        }
+      ],
+      "correctOptionId": "o2-2-molluscum-contagiosum"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-003",
+      "familyId": "condyloma-acuminatum",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vulvar-pathology",
+      "objectiveId": "vulvar-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Condyloma acuminatum?",
+      "explanation": "HPV-associated genital wart, commonly linked to types 6 and 11.",
+      "noteAnchor": "vulvar-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o3-1-condyloma-acuminatum",
+          "text": "HPV-associated genital wart, commonly linked to types 6 and 11.",
+          "rationale": "Correct: HPV-associated genital wart, commonly linked to types 6 and 11."
+        },
+        {
+          "id": "o3-2-sarcoma-botryoides",
+          "text": "Embryonal rhabdomyosarcoma forming a grape-like vaginal mass in young children."
+        },
+        {
+          "id": "o3-3-invasive-carcinoma-of-no-spe",
+          "text": "Most common invasive breast carcinoma category in the source."
+        },
+        {
+          "id": "o3-4-apocrine-metaplasia",
+          "text": "Large eosinophilic epithelial cells lining some breast cysts."
+        }
+      ],
+      "correctOptionId": "o3-1-condyloma-acuminatum"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-004",
+      "familyId": "leukorrhoea",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vaginal-pathology",
+      "objectiveId": "vaginal-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Leukorrhoea?",
+      "explanation": "Vaginal discharge associated with vaginitis.",
+      "noteAnchor": "vaginal-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o4-1-leukorrhoea",
+          "text": "Vaginal discharge associated with vaginitis.",
+          "rationale": "Correct: Vaginal discharge associated with vaginitis."
+        },
+        {
+          "id": "o4-2-syncytiotrophoblast",
+          "text": "Multinucleated trophoblastic layer involved in hormone production and invasion."
+        },
+        {
+          "id": "o4-3-adenomyosis",
+          "text": "Basal endometrium located within myometrium."
+        },
+        {
+          "id": "o4-4-cin",
+          "text": "Cervical intraepithelial neoplasia, a preinvasive dysplastic lesion."
+        }
+      ],
+      "correctOptionId": "o4-1-leukorrhoea"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-005",
+      "familyId": "clear-cell-adenocarcinoma",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vaginal-pathology",
+      "objectiveId": "vaginal-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Clear-cell adenocarcinoma?",
+      "explanation": "Rare vaginal malignancy associated with in-utero DES exposure.",
+      "noteAnchor": "vaginal-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o5-1-clear-cell-adenocarcinoma",
+          "text": "Rare vaginal malignancy associated with in-utero DES exposure.",
+          "rationale": "Correct: Rare vaginal malignancy associated with in-utero DES exposure."
+        },
+        {
+          "id": "o5-2-invasive-carcinoma-of-no-spe",
+          "text": "Most common invasive breast carcinoma category in the source."
+        },
+        {
+          "id": "o5-3-hsil",
+          "text": "High-grade squamous intraepithelial lesion."
+        },
+        {
+          "id": "o5-4-lichen-simplex-chronicus",
+          "text": "Hyperplastic white plaque caused by an itch-scratch cycle."
+        }
+      ],
+      "correctOptionId": "o5-1-clear-cell-adenocarcinoma"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-006",
+      "familyId": "cambium-layer",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vaginal-pathology",
+      "objectiveId": "vaginal-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Cambium layer?",
+      "explanation": "Subepithelial condensation of malignant spindle cells in sarcoma botryoides.",
+      "noteAnchor": "vaginal-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o6-1-cambium-layer",
+          "text": "Subepithelial condensation of malignant spindle cells in sarcoma botryoides.",
+          "rationale": "Correct: Subepithelial condensation of malignant spindle cells in sarcoma botryoides."
+        },
+        {
+          "id": "o6-2-mammary-duct-ectasia",
+          "text": "Dilation and rupture of major ducts with chronic inflammation and fibrosis."
+        },
+        {
+          "id": "o6-3-villitis",
+          "text": "Inflammation of placental villi, often after haematogenous infection."
+        },
+        {
+          "id": "o6-4-leiomyoma",
+          "text": "Benign smooth-muscle tumour of myometrium with a whorled cut surface."
+        }
+      ],
+      "correctOptionId": "o6-1-cambium-layer"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-007",
+      "familyId": "cin",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "cervical-pathology",
+      "objectiveId": "cervical-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes CIN?",
+      "explanation": "Cervical intraepithelial neoplasia, a preinvasive dysplastic lesion.",
+      "noteAnchor": "cervical-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o7-1-brca1-brca2",
+          "text": "Hereditary breast-cancer susceptibility genes cited by the lecture."
+        },
+        {
+          "id": "o7-2-galactocele",
+          "text": "Milk-filled cystic dilation of an obstructed duct during lactation."
+        },
+        {
+          "id": "o7-3-cin",
+          "text": "Cervical intraepithelial neoplasia, a preinvasive dysplastic lesion.",
+          "rationale": "Correct: Cervical intraepithelial neoplasia, a preinvasive dysplastic lesion."
+        },
+        {
+          "id": "o7-4-lichen-sclerosus",
+          "text": "Vulvar dermatosis with epidermal thinning, pale skin and a small carcinoma risk."
+        }
+      ],
+      "correctOptionId": "o7-3-cin"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-008",
+      "familyId": "papanicolaou-smear",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "cervical-pathology",
+      "objectiveId": "cervical-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Papanicolaou smear?",
+      "explanation": "Cytologic screening method used to detect cervical precursor lesions.",
+      "noteAnchor": "cervical-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o8-1-phyllodes-tumour",
+          "text": "Biphasic stromal tumour with leaf-like architecture."
+        },
+        {
+          "id": "o8-2-invasive-carcinoma-of-no-spe",
+          "text": "Most common invasive breast carcinoma category in the source."
+        },
+        {
+          "id": "o8-3-dcis",
+          "text": "Ductal carcinoma in situ, confined by basement membrane."
+        },
+        {
+          "id": "o8-4-papanicolaou-smear",
+          "text": "Cytologic screening method used to detect cervical precursor lesions.",
+          "rationale": "Correct: Cytologic screening method used to detect cervical precursor lesions."
+        }
+      ],
+      "correctOptionId": "o8-4-papanicolaou-smear"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-009",
+      "familyId": "endometritis",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "uterine-pathology",
+      "objectiveId": "uterine-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Endometritis?",
+      "explanation": "Inflammation of the endometrial lining.",
+      "noteAnchor": "uterine-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o9-1-intraductal-papilloma",
+          "text": "Benign papillary growth within a dilated duct, often causing nipple discharge."
+        },
+        {
+          "id": "o9-2-her2-neu",
+          "text": "Proto-oncogene whose overexpression is listed in breast-cancer pathogenesis."
+        },
+        {
+          "id": "o9-3-endometritis",
+          "text": "Inflammation of the endometrial lining.",
+          "rationale": "Correct: Inflammation of the endometrial lining."
+        },
+        {
+          "id": "o9-4-hsil",
+          "text": "High-grade squamous intraepithelial lesion."
+        }
+      ],
+      "correctOptionId": "o9-3-endometritis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-010",
+      "familyId": "leiomyoma",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "uterine-pathology",
+      "objectiveId": "uterine-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Leiomyoma?",
+      "explanation": "Benign smooth-muscle tumour of myometrium with a whorled cut surface.",
+      "noteAnchor": "uterine-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o10-1-brca1-brca2",
+          "text": "Hereditary breast-cancer susceptibility genes cited by the lecture."
+        },
+        {
+          "id": "o10-2-villitis",
+          "text": "Inflammation of placental villi, often after haematogenous infection."
+        },
+        {
+          "id": "o10-3-papanicolaou-smear",
+          "text": "Cytologic screening method used to detect cervical precursor lesions."
+        },
+        {
+          "id": "o10-4-leiomyoma",
+          "text": "Benign smooth-muscle tumour of myometrium with a whorled cut surface.",
+          "rationale": "Correct: Benign smooth-muscle tumour of myometrium with a whorled cut surface."
+        }
+      ],
+      "correctOptionId": "o10-4-leiomyoma"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-011",
+      "familyId": "endometrioid-carcinoma",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "uterine-pathology",
+      "objectiveId": "uterine-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Endometrioid carcinoma?",
+      "explanation": "Endometrial carcinoma associated in the source with oestrogen excess and hyperplasia.",
+      "noteAnchor": "uterine-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o11-1-complete-mole",
+          "text": "Diploid androgenetic mole with no fetal parts and diffuse villous abnormality."
+        },
+        {
+          "id": "o11-2-endometrioid-carcinoma",
+          "text": "Endometrial carcinoma associated in the source with oestrogen excess and hyperplasia.",
+          "rationale": "Correct: Endometrial carcinoma associated in the source with oestrogen excess and hyperplasia."
+        },
+        {
+          "id": "o11-3-syncytiotrophoblast",
+          "text": "Multinucleated trophoblastic layer involved in hormone production and invasion."
+        },
+        {
+          "id": "o11-4-fibroadenoma",
+          "text": "Common benign biphasic breast tumour of stroma and glands."
+        }
+      ],
+      "correctOptionId": "o11-2-endometrioid-carcinoma"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-012",
+      "familyId": "pelvic-inflammatory-disease",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "fallopian-tube-ectopic",
+      "objectiveId": "fallopian-tube-ectopic-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Pelvic inflammatory disease?",
+      "explanation": "Ascending infection involving female upper genital tract structures.",
+      "noteAnchor": "fallopian-tube-ectopic",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o12-1-serous-cystadenoma",
+          "text": "Benign serous epithelial ovarian tumour."
+        },
+        {
+          "id": "o12-2-intraductal-papilloma",
+          "text": "Benign papillary growth within a dilated duct, often causing nipple discharge."
+        },
+        {
+          "id": "o12-3-pelvic-inflammatory-disease",
+          "text": "Ascending infection involving female upper genital tract structures.",
+          "rationale": "Correct: Ascending infection involving female upper genital tract structures."
+        },
+        {
+          "id": "o12-4-cambium-layer",
+          "text": "Subepithelial condensation of malignant spindle cells in sarcoma botryoides."
+        }
+      ],
+      "correctOptionId": "o12-3-pelvic-inflammatory-disease"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-013",
+      "familyId": "ectopic-pregnancy",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "fallopian-tube-ectopic",
+      "objectiveId": "fallopian-tube-ectopic-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Ectopic pregnancy?",
+      "explanation": "Implantation of a fertilised ovum outside the uterine cavity.",
+      "noteAnchor": "fallopian-tube-ectopic",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o13-1-chancre",
+          "text": "Painless primary syphilitic ulcer in the source description."
+        },
+        {
+          "id": "o13-2-ectopic-pregnancy",
+          "text": "Implantation of a fertilised ovum outside the uterine cavity.",
+          "rationale": "Correct: Implantation of a fertilised ovum outside the uterine cavity."
+        },
+        {
+          "id": "o13-3-molluscum-contagiosum",
+          "text": "Poxvirus infection producing smooth papules with cytoplasmic inclusions."
+        },
+        {
+          "id": "o13-4-cambium-layer",
+          "text": "Subepithelial condensation of malignant spindle cells in sarcoma botryoides."
+        }
+      ],
+      "correctOptionId": "o13-2-ectopic-pregnancy"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-014",
+      "familyId": "follicular-cyst",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "ovarian-pathology",
+      "objectiveId": "ovarian-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Follicular cyst?",
+      "explanation": "Functional cyst arising from an unruptured Graafian follicle.",
+      "noteAnchor": "ovarian-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o14-1-condyloma-acuminatum",
+          "text": "HPV-associated genital wart, commonly linked to types 6 and 11."
+        },
+        {
+          "id": "o14-2-follicular-cyst",
+          "text": "Functional cyst arising from an unruptured Graafian follicle.",
+          "rationale": "Correct: Functional cyst arising from an unruptured Graafian follicle."
+        },
+        {
+          "id": "o14-3-cytotrophoblast",
+          "text": "Mononuclear trophoblastic cell layer."
+        },
+        {
+          "id": "o14-4-fibrocystic-change",
+          "text": "Spectrum of cystic, fibrotic and proliferative breast changes."
+        }
+      ],
+      "correctOptionId": "o14-2-follicular-cyst"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-015",
+      "familyId": "germ-cell-tumour",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "ovarian-pathology",
+      "objectiveId": "ovarian-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Germ-cell tumour?",
+      "explanation": "Ovarian tumour derived from totipotent germ cells.",
+      "noteAnchor": "ovarian-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o15-1-apocrine-metaplasia",
+          "text": "Large eosinophilic epithelial cells lining some breast cysts."
+        },
+        {
+          "id": "o15-2-invasive-carcinoma-of-no-spe",
+          "text": "Most common invasive breast carcinoma category in the source."
+        },
+        {
+          "id": "o15-3-germ-cell-tumour",
+          "text": "Ovarian tumour derived from totipotent germ cells.",
+          "rationale": "Correct: Ovarian tumour derived from totipotent germ cells."
+        },
+        {
+          "id": "o15-4-hydatidiform-mole",
+          "text": "Gestational trophoblastic lesion with hydropic grape-like chorionic villi."
+        }
+      ],
+      "correctOptionId": "o15-3-germ-cell-tumour"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-016",
+      "familyId": "serous-cystadenoma",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "ovarian-pathology",
+      "objectiveId": "ovarian-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Serous cystadenoma?",
+      "explanation": "Benign serous epithelial ovarian tumour.",
+      "noteAnchor": "ovarian-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o16-1-brca1-brca2",
+          "text": "Hereditary breast-cancer susceptibility genes cited by the lecture."
+        },
+        {
+          "id": "o16-2-sclerosing-adenosis",
+          "text": "Proliferation of acini and ductules within fibrotic lobular stroma."
+        },
+        {
+          "id": "o16-3-molluscum-contagiosum",
+          "text": "Poxvirus infection producing smooth papules with cytoplasmic inclusions."
+        },
+        {
+          "id": "o16-4-serous-cystadenoma",
+          "text": "Benign serous epithelial ovarian tumour.",
+          "rationale": "Correct: Benign serous epithelial ovarian tumour."
+        }
+      ],
+      "correctOptionId": "o16-4-serous-cystadenoma"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-017",
+      "familyId": "villitis",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "pregnancy-trophoblastic-pathology",
+      "objectiveId": "pregnancy-trophoblastic-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Villitis?",
+      "explanation": "Inflammation of placental villi, often after haematogenous infection.",
+      "noteAnchor": "pregnancy-trophoblastic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o17-1-fibrocystic-change",
+          "text": "Spectrum of cystic, fibrotic and proliferative breast changes."
+        },
+        {
+          "id": "o17-2-sarcoma-botryoides",
+          "text": "Embryonal rhabdomyosarcoma forming a grape-like vaginal mass in young children."
+        },
+        {
+          "id": "o17-3-villitis",
+          "text": "Inflammation of placental villi, often after haematogenous infection.",
+          "rationale": "Correct: Inflammation of placental villi, often after haematogenous infection."
+        },
+        {
+          "id": "o17-4-condyloma-acuminatum",
+          "text": "HPV-associated genital wart, commonly linked to types 6 and 11."
+        }
+      ],
+      "correctOptionId": "o17-3-villitis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-018",
+      "familyId": "complete-mole",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "pregnancy-trophoblastic-pathology",
+      "objectiveId": "pregnancy-trophoblastic-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Complete mole?",
+      "explanation": "Diploid androgenetic mole with no fetal parts and diffuse villous abnormality.",
+      "noteAnchor": "pregnancy-trophoblastic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o18-1-complete-mole",
+          "text": "Diploid androgenetic mole with no fetal parts and diffuse villous abnormality.",
+          "rationale": "Correct: Diploid androgenetic mole with no fetal parts and diffuse villous abnormality."
+        },
+        {
+          "id": "o18-2-mature-teratoma",
+          "text": "Usually benign ovarian tumour containing tissues from all three germ layers."
+        },
+        {
+          "id": "o18-3-endometrioid-carcinoma",
+          "text": "Endometrial carcinoma associated in the source with oestrogen excess and hyperplasia."
+        },
+        {
+          "id": "o18-4-sclerosing-adenosis",
+          "text": "Proliferation of acini and ductules within fibrotic lobular stroma."
+        }
+      ],
+      "correctOptionId": "o18-1-complete-mole"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-019",
+      "familyId": "syncytiotrophoblast",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "pregnancy-trophoblastic-pathology",
+      "objectiveId": "pregnancy-trophoblastic-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Syncytiotrophoblast?",
+      "explanation": "Multinucleated trophoblastic layer involved in hormone production and invasion.",
+      "noteAnchor": "pregnancy-trophoblastic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o19-1-candida-vaginitis",
+          "text": "Fungal vaginitis characterised in the lecture by curdy white discharge."
+        },
+        {
+          "id": "o19-2-galactocele",
+          "text": "Milk-filled cystic dilation of an obstructed duct during lactation."
+        },
+        {
+          "id": "o19-3-syncytiotrophoblast",
+          "text": "Multinucleated trophoblastic layer involved in hormone production and invasion.",
+          "rationale": "Correct: Multinucleated trophoblastic layer involved in hormone production and invasion."
+        },
+        {
+          "id": "o19-4-endometrioid-carcinoma",
+          "text": "Endometrial carcinoma associated in the source with oestrogen excess and hyperplasia."
+        }
+      ],
+      "correctOptionId": "o19-3-syncytiotrophoblast"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-020",
+      "familyId": "fibrocystic-change",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "benign-breast-pathology",
+      "objectiveId": "benign-breast-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Fibrocystic change?",
+      "explanation": "Spectrum of cystic, fibrotic and proliferative breast changes.",
+      "noteAnchor": "benign-breast-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o20-1-endometrial-hyperplasia",
+          "text": "Oestrogen-driven proliferation of endometrial glands."
+        },
+        {
+          "id": "o20-2-her2-neu",
+          "text": "Proto-oncogene whose overexpression is listed in breast-cancer pathogenesis."
+        },
+        {
+          "id": "o20-3-fibrocystic-change",
+          "text": "Spectrum of cystic, fibrotic and proliferative breast changes.",
+          "rationale": "Correct: Spectrum of cystic, fibrotic and proliferative breast changes."
+        },
+        {
+          "id": "o20-4-chancre",
+          "text": "Painless primary syphilitic ulcer in the source description."
+        }
+      ],
+      "correctOptionId": "o20-3-fibrocystic-change"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-021",
+      "familyId": "sclerosing-adenosis",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "benign-breast-pathology",
+      "objectiveId": "benign-breast-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Sclerosing adenosis?",
+      "explanation": "Proliferation of acini and ductules within fibrotic lobular stroma.",
+      "noteAnchor": "benign-breast-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o21-1-sclerosing-adenosis",
+          "text": "Proliferation of acini and ductules within fibrotic lobular stroma.",
+          "rationale": "Correct: Proliferation of acini and ductules within fibrotic lobular stroma."
+        },
+        {
+          "id": "o21-2-chancre",
+          "text": "Painless primary syphilitic ulcer in the source description."
+        },
+        {
+          "id": "o21-3-lsil",
+          "text": "Low-grade squamous intraepithelial lesion."
+        },
+        {
+          "id": "o21-4-follicular-cyst",
+          "text": "Functional cyst arising from an unruptured Graafian follicle."
+        }
+      ],
+      "correctOptionId": "o21-1-sclerosing-adenosis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-022",
+      "familyId": "phyllodes-tumour",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "benign-breast-pathology",
+      "objectiveId": "benign-breast-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes Phyllodes tumour?",
+      "explanation": "Biphasic stromal tumour with leaf-like architecture.",
+      "noteAnchor": "benign-breast-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o22-1-phyllodes-tumour",
+          "text": "Biphasic stromal tumour with leaf-like architecture.",
+          "rationale": "Correct: Biphasic stromal tumour with leaf-like architecture."
+        },
+        {
+          "id": "o22-2-clear-cell-adenocarcinoma",
+          "text": "Rare vaginal malignancy associated with in-utero DES exposure."
+        },
+        {
+          "id": "o22-3-lsil",
+          "text": "Low-grade squamous intraepithelial lesion."
+        },
+        {
+          "id": "o22-4-mature-teratoma",
+          "text": "Usually benign ovarian tumour containing tissues from all three germ layers."
+        }
+      ],
+      "correctOptionId": "o22-1-phyllodes-tumour"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-023",
+      "familyId": "dcis",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "breast-carcinoma",
+      "objectiveId": "breast-carcinoma-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes DCIS?",
+      "explanation": "Ductal carcinoma in situ, confined by basement membrane.",
+      "noteAnchor": "breast-carcinoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o23-1-dcis",
+          "text": "Ductal carcinoma in situ, confined by basement membrane.",
+          "rationale": "Correct: Ductal carcinoma in situ, confined by basement membrane."
+        },
+        {
+          "id": "o23-2-cin",
+          "text": "Cervical intraepithelial neoplasia, a preinvasive dysplastic lesion."
+        },
+        {
+          "id": "o23-3-molluscum-contagiosum",
+          "text": "Poxvirus infection producing smooth papules with cytoplasmic inclusions."
+        },
+        {
+          "id": "o23-4-follicular-cyst",
+          "text": "Functional cyst arising from an unruptured Graafian follicle."
+        }
+      ],
+      "correctOptionId": "o23-1-dcis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-024",
+      "familyId": "invasive-carcinoma-of-no-special-type",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "breast-carcinoma",
+      "objectiveId": "breast-carcinoma-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes Invasive carcinoma of no special type?",
+      "explanation": "Most common invasive breast carcinoma category in the source.",
+      "noteAnchor": "breast-carcinoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o24-1-phyllodes-tumour",
+          "text": "Biphasic stromal tumour with leaf-like architecture."
+        },
+        {
+          "id": "o24-2-sarcoma-botryoides",
+          "text": "Embryonal rhabdomyosarcoma forming a grape-like vaginal mass in young children."
+        },
+        {
+          "id": "o24-3-villitis",
+          "text": "Inflammation of placental villi, often after haematogenous infection."
+        },
+        {
+          "id": "o24-4-invasive-carcinoma-of-no-spe",
+          "text": "Most common invasive breast carcinoma category in the source.",
+          "rationale": "Correct: Most common invasive breast carcinoma category in the source."
+        }
+      ],
+      "correctOptionId": "o24-4-invasive-carcinoma-of-no-spe"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sba-025",
+      "familyId": "her2-neu",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "breast-carcinoma",
+      "objectiveId": "breast-carcinoma-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes HER2/NEU?",
+      "explanation": "Proto-oncogene whose overexpression is listed in breast-cancer pathogenesis.",
+      "noteAnchor": "breast-carcinoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o25-1-villitis",
+          "text": "Inflammation of placental villi, often after haematogenous infection."
+        },
+        {
+          "id": "o25-2-her2-neu",
+          "text": "Proto-oncogene whose overexpression is listed in breast-cancer pathogenesis.",
+          "rationale": "Correct: Proto-oncogene whose overexpression is listed in breast-cancer pathogenesis."
+        },
+        {
+          "id": "o25-3-mature-teratoma",
+          "text": "Usually benign ovarian tumour containing tissues from all three germ layers."
+        },
+        {
+          "id": "o25-4-syncytiotrophoblast",
+          "text": "Multinucleated trophoblastic layer involved in hormone production and invasion."
+        }
+      ],
+      "correctOptionId": "o25-2-her2-neu"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-tf-001",
+      "familyId": "lichen-sclerosus-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vulvar-pathology",
+      "objectiveId": "vulvar-pathology-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Lichen sclerosus is described in the lecture as vulvar dermatosis with epidermal thinning, pale skin and a small carcinoma risk.",
+      "explanation": "Vulvar dermatosis with epidermal thinning, pale skin and a small carcinoma risk.",
+      "noteAnchor": "vulvar-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-tf-002",
+      "familyId": "sarcoma-botryoides-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vaginal-pathology",
+      "objectiveId": "vaginal-pathology-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Sarcoma botryoides is described in the lecture as failure to clear high-risk HPV, permitting progression to precursor lesions.",
+      "explanation": "False. Sarcoma botryoides is embryonal rhabdomyosarcoma forming a grape-like vaginal mass in young children..",
+      "noteAnchor": "vaginal-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-tf-003",
+      "familyId": "endometritis-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "uterine-pathology",
+      "objectiveId": "uterine-pathology-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Endometritis is described in the lecture as inflammation of the endometrial lining.",
+      "explanation": "Inflammation of the endometrial lining.",
+      "noteAnchor": "uterine-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-tf-004",
+      "familyId": "pelvic-inflammatory-disease-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "fallopian-tube-ectopic",
+      "objectiveId": "fallopian-tube-ectopic-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Pelvic inflammatory disease is described in the lecture as ovarian tumour derived from totipotent germ cells.",
+      "explanation": "False. Pelvic inflammatory disease is ascending infection involving female upper genital tract structures..",
+      "noteAnchor": "fallopian-tube-ectopic",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-tf-005",
+      "familyId": "germ-cell-tumour-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "ovarian-pathology",
+      "objectiveId": "ovarian-pathology-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Germ-cell tumour is described in the lecture as ovarian tumour derived from totipotent germ cells.",
+      "explanation": "Ovarian tumour derived from totipotent germ cells.",
+      "noteAnchor": "ovarian-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-tf-006",
+      "familyId": "partial-mole-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "pregnancy-trophoblastic-pathology",
+      "objectiveId": "pregnancy-trophoblastic-pathology-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Partial mole is described in the lecture as dilation and rupture of major ducts with chronic inflammation and fibrosis.",
+      "explanation": "False. Partial mole is usually triploid mole with focal villous disease and possible fetal parts..",
+      "noteAnchor": "pregnancy-trophoblastic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-tf-007",
+      "familyId": "fibroadenoma-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "benign-breast-pathology",
+      "objectiveId": "benign-breast-pathology-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Fibroadenoma is described in the lecture as common benign biphasic breast tumour of stroma and glands.",
+      "explanation": "Common benign biphasic breast tumour of stroma and glands.",
+      "noteAnchor": "benign-breast-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-tf-008",
+      "familyId": "her2-neu-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "breast-carcinoma",
+      "objectiveId": "breast-carcinoma-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "HER2/NEU is described in the lecture as vulvar intraepithelial neoplasia, a dysplastic precursor to squamous carcinoma.",
+      "explanation": "False. HER2/NEU is proto-oncogene whose overexpression is listed in breast-cancer pathogenesis..",
+      "noteAnchor": "breast-carcinoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-mr-001",
+      "familyId": "vulvar-pathology-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vulvar-pathology",
+      "objectiveId": "vulvar-pathology-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Vulvar inflammation and neoplasia.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "vulvar-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr1-1-most-vulvar-herpes-in-the-le",
+          "text": "Most vulvar herpes in the lecture is attributed to HSV-2; vesicles progress to pustules and painful ulcers.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr1-2-polycystic-ovarian-disease-p",
+          "text": "Polycystic ovarian disease produces multiple cystic follicles with excess androgens and oestrogens."
+        },
+        {
+          "id": "mr1-3-primary-syphilis-produces-a-",
+          "text": "Primary syphilis produces a painless chancre that heals without scarring in the source.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr1-4-acute-endometritis-is-descri",
+          "text": "Acute endometritis is described as an ascending cervical infection associated with pregnancy and abortion."
+        },
+        {
+          "id": "mr1-5-vulvitis-may-be-a-reactive-r",
+          "text": "Vulvitis may be a reactive response to an irritant or allergen and may also result from infection.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr1-1-most-vulvar-herpes-in-the-le",
+        "mr1-3-primary-syphilis-produces-a-",
+        "mr1-5-vulvitis-may-be-a-reactive-r"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-mr-002",
+      "familyId": "vaginal-pathology-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vaginal-pathology",
+      "objectiveId": "vaginal-pathology-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Vaginal inflammation and tumours.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "vaginal-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr2-1-risk-rises-with-age-especial",
+          "text": "Risk rises with age, especially after menopause; the source states most cases occur after age 50."
+        },
+        {
+          "id": "mr2-2-normal-commensals-may-become",
+          "text": "Normal commensals may become pathogenic in diabetes, after systemic antibiotics, with immunodeficiency, pregnancy or recent abortion.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr2-3-candida-albicans-vaginitis-i",
+          "text": "Candida albicans vaginitis is characterised by a curdy white discharge.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr2-4-vaginitis-commonly-produces-",
+          "text": "Vaginitis commonly produces vaginal discharge or leukorrhoea.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr2-5-follicular-and-luteal-cysts-",
+          "text": "Follicular and luteal cysts arise from unruptured follicles or follicles that rupture and immediately seal and are common physiologic variants."
+        }
+      ],
+      "correctOptionIds": [
+        "mr2-2-normal-commensals-may-become",
+        "mr2-3-candida-albicans-vaginitis-i",
+        "mr2-4-vaginitis-commonly-produces-"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-mr-003",
+      "familyId": "cervical-pathology-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "cervical-pathology",
+      "objectiveId": "cervical-pathology-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Cervicitis, HPV and cervical carcinoma.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "cervical-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr3-1-organisms-listed-include-chl",
+          "text": "Organisms listed include Chlamydia, Ureaplasma, Trichomonas, Candida, gonococcus, HSV-2 and certain HPV types.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr3-2-supernumerary-nipple-or-brea",
+          "text": "Supernumerary nipple or breast tissue may occur along the embryonic milk line and is subject to the same diseases as normal breast."
+        },
+        {
+          "id": "mr3-3-chronic-endometritis-is-asso",
+          "text": "Chronic endometritis is associated with pelvic inflammatory disease and intrauterine devices and shows plasma cells."
+        },
+        {
+          "id": "mr3-4-cervicitis-is-common-and-may",
+          "text": "Cervicitis is common and may produce purulent vaginal discharge.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr3-5-oncogenic-hpv-has-tropism-fo",
+          "text": "Oncogenic HPV has tropism for immature squamous cells of the transformation zone.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr3-1-organisms-listed-include-chl",
+        "mr3-4-cervicitis-is-common-and-may",
+        "mr3-5-oncogenic-hpv-has-tropism-fo"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-mr-004",
+      "familyId": "uterine-pathology-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "uterine-pathology",
+      "objectiveId": "uterine-pathology-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Endometrial and myometrial pathology.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "uterine-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr4-1-vulvitis-may-be-a-reactive-r",
+          "text": "Vulvitis may be a reactive response to an irritant or allergen and may also result from infection."
+        },
+        {
+          "id": "mr4-2-acute-endometritis-is-descri",
+          "text": "Acute endometritis is described as an ascending cervical infection associated with pregnancy and abortion.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr4-3-ascending-bacterial-infectio",
+          "text": "Ascending bacterial infection is more common and is associated with premature rupture of membranes."
+        },
+        {
+          "id": "mr4-4-adenomyosis-is-growth-of-bas",
+          "text": "Adenomyosis is growth of basal endometrium into myometrium, with glands and/or stroma between muscle bundles.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr4-5-chronic-endometritis-is-asso",
+          "text": "Chronic endometritis is associated with pelvic inflammatory disease and intrauterine devices and shows plasma cells.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr4-2-acute-endometritis-is-descri",
+        "mr4-4-adenomyosis-is-growth-of-bas",
+        "mr4-5-chronic-endometritis-is-asso"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-mr-005",
+      "familyId": "fallopian-tube-ectopic-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "fallopian-tube-ectopic",
+      "objectiveId": "fallopian-tube-ectopic-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Fallopian-tube inflammation and ectopic pregnancy.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "fallopian-tube-ectopic",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr5-1-cervicitis-is-common-and-may",
+          "text": "Cervicitis is common and may produce purulent vaginal discharge."
+        },
+        {
+          "id": "mr5-2-complications-include-tubo-o",
+          "text": "Complications include tubo-ovarian abscess and increased risk of tubal ectopic pregnancy.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr5-3-the-deck-lists-chlamydia-myc",
+          "text": "The deck lists Chlamydia, Mycoplasma hominis, coliforms and postpartum streptococci and staphylococci as major organisms as gonorrhoea declined.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr5-4-salpingitis-is-almost-always",
+          "text": "Salpingitis is almost always microbial and usually occurs as part of pelvic inflammatory disease.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr5-5-most-vulvar-herpes-in-the-le",
+          "text": "Most vulvar herpes in the lecture is attributed to HSV-2; vesicles progress to pustules and painful ulcers."
+        }
+      ],
+      "correctOptionIds": [
+        "mr5-2-complications-include-tubo-o",
+        "mr5-3-the-deck-lists-chlamydia-myc",
+        "mr5-4-salpingitis-is-almost-always"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-mr-006",
+      "familyId": "ovarian-pathology-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "ovarian-pathology",
+      "objectiveId": "ovarian-pathology-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Ovarian cysts and tumours.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "ovarian-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr6-1-chronic-endometritis-is-asso",
+          "text": "Chronic endometritis is associated with pelvic inflammatory disease and intrauterine devices and shows plasma cells."
+        },
+        {
+          "id": "mr6-2-follicular-and-luteal-cysts-",
+          "text": "Follicular and luteal cysts arise from unruptured follicles or follicles that rupture and immediately seal and are common physiologic variants.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr6-3-pcos-commonly-presents-after",
+          "text": "PCOS commonly presents after menarche with oligomenorrhoea, hirsutism, infertility and sometimes obesity.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr6-4-polycystic-ovarian-disease-p",
+          "text": "Polycystic ovarian disease produces multiple cystic follicles with excess androgens and oestrogens.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr6-5-salpingitis-is-almost-always",
+          "text": "Salpingitis is almost always microbial and usually occurs as part of pelvic inflammatory disease."
+        }
+      ],
+      "correctOptionIds": [
+        "mr6-2-follicular-and-luteal-cysts-",
+        "mr6-3-pcos-commonly-presents-after",
+        "mr6-4-polycystic-ovarian-disease-p"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-mr-007",
+      "familyId": "pregnancy-trophoblastic-pathology-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "pregnancy-trophoblastic-pathology",
+      "objectiveId": "pregnancy-trophoblastic-pathology-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Placental infection and gestational trophoblastic disease.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "pregnancy-trophoblastic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr7-1-ascending-bacterial-infectio",
+          "text": "Ascending bacterial infection is more common and is associated with premature rupture of membranes.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr7-2-placental-infections-reach-t",
+          "text": "Placental infections reach the placenta by ascending spread through the birth canal or haematogenous transplacental spread.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr7-3-supernumerary-nipple-or-brea",
+          "text": "Supernumerary nipple or breast tissue may occur along the embryonic milk line and is subject to the same diseases as normal breast."
+        },
+        {
+          "id": "mr7-4-new-nipple-inversion-can-res",
+          "text": "New nipple inversion can resemble the effect of an underlying cancer."
+        },
+        {
+          "id": "mr7-5-haematogenous-infection-ofte",
+          "text": "Haematogenous infection often affects placental villi and may produce villitis.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr7-1-ascending-bacterial-infectio",
+        "mr7-2-placental-infections-reach-t",
+        "mr7-5-haematogenous-infection-ofte"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-mr-008",
+      "familyId": "benign-breast-pathology-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "benign-breast-pathology",
+      "objectiveId": "benign-breast-pathology-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Benign and inflammatory breast disease.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "benign-breast-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr8-1-vulvitis-may-be-a-reactive-r",
+          "text": "Vulvitis may be a reactive response to an irritant or allergen and may also result from infection."
+        },
+        {
+          "id": "mr8-2-normal-commensals-may-become",
+          "text": "Normal commensals may become pathogenic in diabetes, after systemic antibiotics, with immunodeficiency, pregnancy or recent abortion."
+        },
+        {
+          "id": "mr8-3-new-nipple-inversion-can-res",
+          "text": "New nipple inversion can resemble the effect of an underlying cancer.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr8-4-galactocele-is-cystic-dilati",
+          "text": "Galactocele is cystic dilation of an obstructed lactational duct and may rupture and incite inflammation.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr8-5-supernumerary-nipple-or-brea",
+          "text": "Supernumerary nipple or breast tissue may occur along the embryonic milk line and is subject to the same diseases as normal breast.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr8-3-new-nipple-inversion-can-res",
+        "mr8-4-galactocele-is-cystic-dilati",
+        "mr8-5-supernumerary-nipple-or-brea"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-mr-009",
+      "familyId": "breast-carcinoma-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "breast-carcinoma",
+      "objectiveId": "breast-carcinoma-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Select all statements supported by the lecture section on Breast carcinoma.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "breast-carcinoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr9-1-the-lecture-states-that-abou",
+          "text": "The lecture states that about 2.3 million breast-cancer cases and 670,000 deaths occurred worldwide in 2022.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr9-2-risk-rises-with-age-especial",
+          "text": "Risk rises with age, especially after menopause; the source states most cases occur after age 50.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr9-3-geographic-differences-are-a",
+          "text": "Geographic differences are attributed mainly to environmental influences such as diet, reproductive patterns and nursing habits.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr9-4-the-deck-lists-chlamydia-myc",
+          "text": "The deck lists Chlamydia, Mycoplasma hominis, coliforms and postpartum streptococci and staphylococci as major organisms as gonorrhoea declined."
+        },
+        {
+          "id": "mr9-5-cervicitis-is-common-and-may",
+          "text": "Cervicitis is common and may produce purulent vaginal discharge."
+        }
+      ],
+      "correctOptionIds": [
+        "mr9-1-the-lecture-states-that-abou",
+        "mr9-2-risk-rises-with-age-especial",
+        "mr9-3-geographic-differences-are-a"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-mr-010",
+      "familyId": "vulvar-pathology-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vulvar-pathology",
+      "objectiveId": "vulvar-pathology-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Select all statements supported by the lecture section on Vulvar inflammation and neoplasia.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "vulvar-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr10-1-follicular-and-luteal-cysts-",
+          "text": "Follicular and luteal cysts arise from unruptured follicles or follicles that rupture and immediately seal and are common physiologic variants."
+        },
+        {
+          "id": "mr10-2-most-vulvar-herpes-in-the-le",
+          "text": "Most vulvar herpes in the lecture is attributed to HSV-2; vesicles progress to pustules and painful ulcers.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr10-3-risk-rises-with-age-especial",
+          "text": "Risk rises with age, especially after menopause; the source states most cases occur after age 50."
+        },
+        {
+          "id": "mr10-4-vulvitis-may-be-a-reactive-r",
+          "text": "Vulvitis may be a reactive response to an irritant or allergen and may also result from infection.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr10-5-primary-syphilis-produces-a-",
+          "text": "Primary syphilis produces a painless chancre that heals without scarring in the source.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr10-2-most-vulvar-herpes-in-the-le",
+        "mr10-4-vulvitis-may-be-a-reactive-r",
+        "mr10-5-primary-syphilis-produces-a-"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-ord-001",
+      "familyId": "vulvar-pathology-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vulvar-pathology",
+      "objectiveId": "vulvar-pathology-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Vulvar inflammation and neoplasia from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "vulvar-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-1-1",
+          "text": "persistent irritant, allergen or infection"
+        },
+        {
+          "id": "step-1-2",
+          "text": "vulvar inflammation and symptoms"
+        },
+        {
+          "id": "step-1-3",
+          "text": "repeated injury or chronic dermatosis"
+        },
+        {
+          "id": "step-1-4",
+          "text": "possible epithelial dysplasia in susceptible pathways"
+        }
+      ],
+      "correctOrder": [
+        "step-1-1",
+        "step-1-2",
+        "step-1-3",
+        "step-1-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-ord-002",
+      "familyId": "vaginal-pathology-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vaginal-pathology",
+      "objectiveId": "vaginal-pathology-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Vaginal inflammation and tumours from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "vaginal-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-2-1",
+          "text": "predisposing alteration of vaginal environment"
+        },
+        {
+          "id": "step-2-2",
+          "text": "overgrowth or acquisition of pathogen"
+        },
+        {
+          "id": "step-2-3",
+          "text": "mucosal inflammation"
+        },
+        {
+          "id": "step-2-4",
+          "text": "characteristic discharge and symptoms"
+        }
+      ],
+      "correctOrder": [
+        "step-2-1",
+        "step-2-2",
+        "step-2-3",
+        "step-2-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-ord-003",
+      "familyId": "uterine-pathology-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "uterine-pathology",
+      "objectiveId": "uterine-pathology-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Endometrial and myometrial pathology from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "uterine-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-3-1",
+          "text": "prolonged oestrogen relative to progestin"
+        },
+        {
+          "id": "step-3-2",
+          "text": "endometrial glandular hyperplasia"
+        },
+        {
+          "id": "step-3-3",
+          "text": "additional molecular change"
+        },
+        {
+          "id": "step-3-4",
+          "text": "endometrioid carcinoma"
+        }
+      ],
+      "correctOrder": [
+        "step-3-1",
+        "step-3-2",
+        "step-3-3",
+        "step-3-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-ord-004",
+      "familyId": "fallopian-tube-ectopic-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "fallopian-tube-ectopic",
+      "objectiveId": "fallopian-tube-ectopic-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Fallopian-tube inflammation and ectopic pregnancy from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "fallopian-tube-ectopic",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-4-1",
+          "text": "ascending genital infection"
+        },
+        {
+          "id": "step-4-2",
+          "text": "salpingitis"
+        },
+        {
+          "id": "step-4-3",
+          "text": "tubal injury and scarring"
+        },
+        {
+          "id": "step-4-4",
+          "text": "infertility and/or increased ectopic-pregnancy risk"
+        }
+      ],
+      "correctOrder": [
+        "step-4-1",
+        "step-4-2",
+        "step-4-3",
+        "step-4-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-ord-005",
+      "familyId": "ovarian-pathology-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "ovarian-pathology",
+      "objectiveId": "ovarian-pathology-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Ovarian cysts and tumours from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "ovarian-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-5-1",
+          "text": "chronic anovulatory follicular persistence"
+        },
+        {
+          "id": "step-5-2",
+          "text": "multiple subcortical cystic follicles"
+        },
+        {
+          "id": "step-5-3",
+          "text": "androgen/oestrogen excess"
+        },
+        {
+          "id": "step-5-4",
+          "text": "oligomenorrhoea, hirsutism and infertility"
+        }
+      ],
+      "correctOrder": [
+        "step-5-1",
+        "step-5-2",
+        "step-5-3",
+        "step-5-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-ord-006",
+      "familyId": "benign-breast-pathology-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "benign-breast-pathology",
+      "objectiveId": "benign-breast-pathology-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Arrange the source-based sequence for Benign and inflammatory breast disease from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "benign-breast-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-6-1",
+          "text": "duct obstruction during lactation"
+        },
+        {
+          "id": "step-6-2",
+          "text": "cystic milk accumulation"
+        },
+        {
+          "id": "step-6-3",
+          "text": "painful galactocele"
+        },
+        {
+          "id": "step-6-4",
+          "text": "possible rupture and inflammatory induration"
+        }
+      ],
+      "correctOrder": [
+        "step-6-1",
+        "step-6-2",
+        "step-6-3",
+        "step-6-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-ord-007",
+      "familyId": "breast-carcinoma-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "breast-carcinoma",
+      "objectiveId": "breast-carcinoma-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Arrange the source-based sequence for Breast carcinoma from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "breast-carcinoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-7-1",
+          "text": "genetic, hormonal and environmental influences"
+        },
+        {
+          "id": "step-7-2",
+          "text": "epithelial neoplastic change"
+        },
+        {
+          "id": "step-7-3",
+          "text": "carcinoma in situ"
+        },
+        {
+          "id": "step-7-4",
+          "text": "basement-membrane invasion"
+        },
+        {
+          "id": "step-7-5",
+          "text": "regional nodal or distant spread"
+        }
+      ],
+      "correctOrder": [
+        "step-7-1",
+        "step-7-2",
+        "step-7-3",
+        "step-7-4",
+        "step-7-5"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-match-001",
+      "familyId": "vulvar-pathology-matching-1",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vulvar-pathology",
+      "objectiveId": "vulvar-pathology-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "vulvar-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-1-1",
+          "text": "Vulvitis"
+        },
+        {
+          "id": "prompt-1-2",
+          "text": "Chancre"
+        },
+        {
+          "id": "prompt-1-3",
+          "text": "Molluscum contagiosum"
+        },
+        {
+          "id": "prompt-1-4",
+          "text": "Lichen sclerosus"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-1-1",
+          "text": "Inflammation of vulvar tissue due to irritation, allergy or infection."
+        },
+        {
+          "id": "choice-1-2",
+          "text": "Painless primary syphilitic ulcer in the source description."
+        },
+        {
+          "id": "choice-1-3",
+          "text": "Poxvirus infection producing smooth papules with cytoplasmic inclusions."
+        },
+        {
+          "id": "choice-1-4",
+          "text": "Vulvar dermatosis with epidermal thinning, pale skin and a small carcinoma risk."
+        }
+      ],
+      "correctMatches": {
+        "prompt-1-1": "choice-1-1",
+        "prompt-1-2": "choice-1-2",
+        "prompt-1-3": "choice-1-3",
+        "prompt-1-4": "choice-1-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-match-002",
+      "familyId": "vulvar-pathology-matching-2",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vulvar-pathology",
+      "objectiveId": "vulvar-pathology-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "vulvar-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-2-1",
+          "text": "Lichen simplex chronicus"
+        },
+        {
+          "id": "prompt-2-2",
+          "text": "Condyloma acuminatum"
+        },
+        {
+          "id": "prompt-2-3",
+          "text": "VIN"
+        },
+        {
+          "id": "prompt-2-4",
+          "text": "Leukorrhoea"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-2-1",
+          "text": "Hyperplastic white plaque caused by an itch-scratch cycle."
+        },
+        {
+          "id": "choice-2-2",
+          "text": "HPV-associated genital wart, commonly linked to types 6 and 11."
+        },
+        {
+          "id": "choice-2-3",
+          "text": "Vulvar intraepithelial neoplasia, a dysplastic precursor to squamous carcinoma."
+        },
+        {
+          "id": "choice-2-4",
+          "text": "Vaginal discharge associated with vaginitis."
+        }
+      ],
+      "correctMatches": {
+        "prompt-2-1": "choice-2-1",
+        "prompt-2-2": "choice-2-2",
+        "prompt-2-3": "choice-2-3",
+        "prompt-2-4": "choice-2-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-match-003",
+      "familyId": "vaginal-pathology-matching-3",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vaginal-pathology",
+      "objectiveId": "vaginal-pathology-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "vaginal-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-3-1",
+          "text": "Candida vaginitis"
+        },
+        {
+          "id": "prompt-3-2",
+          "text": "Trichomoniasis"
+        },
+        {
+          "id": "prompt-3-3",
+          "text": "Clear-cell adenocarcinoma"
+        },
+        {
+          "id": "prompt-3-4",
+          "text": "Sarcoma botryoides"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-3-1",
+          "text": "Fungal vaginitis characterised in the lecture by curdy white discharge."
+        },
+        {
+          "id": "choice-3-2",
+          "text": "Sexually transmitted parasitic vaginitis with watery grey-green discharge."
+        },
+        {
+          "id": "choice-3-3",
+          "text": "Rare vaginal malignancy associated with in-utero DES exposure."
+        },
+        {
+          "id": "choice-3-4",
+          "text": "Embryonal rhabdomyosarcoma forming a grape-like vaginal mass in young children."
+        }
+      ],
+      "correctMatches": {
+        "prompt-3-1": "choice-3-1",
+        "prompt-3-2": "choice-3-2",
+        "prompt-3-3": "choice-3-3",
+        "prompt-3-4": "choice-3-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-match-004",
+      "familyId": "vaginal-pathology-matching-4",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vaginal-pathology",
+      "objectiveId": "vaginal-pathology-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "vaginal-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-4-1",
+          "text": "Cambium layer"
+        },
+        {
+          "id": "prompt-4-2",
+          "text": "Transformation zone"
+        },
+        {
+          "id": "prompt-4-3",
+          "text": "CIN"
+        },
+        {
+          "id": "prompt-4-4",
+          "text": "LSIL"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-4-1",
+          "text": "Subepithelial condensation of malignant spindle cells in sarcoma botryoides."
+        },
+        {
+          "id": "choice-4-2",
+          "text": "Cervical region where immature squamous cells are targeted by oncogenic HPV."
+        },
+        {
+          "id": "choice-4-3",
+          "text": "Cervical intraepithelial neoplasia, a preinvasive dysplastic lesion."
+        },
+        {
+          "id": "choice-4-4",
+          "text": "Low-grade squamous intraepithelial lesion."
+        }
+      ],
+      "correctMatches": {
+        "prompt-4-1": "choice-4-1",
+        "prompt-4-2": "choice-4-2",
+        "prompt-4-3": "choice-4-3",
+        "prompt-4-4": "choice-4-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-match-005",
+      "familyId": "cervical-pathology-matching-5",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "cervical-pathology",
+      "objectiveId": "cervical-pathology-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "cervical-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-5-1",
+          "text": "HSIL"
+        },
+        {
+          "id": "prompt-5-2",
+          "text": "Papanicolaou smear"
+        },
+        {
+          "id": "prompt-5-3",
+          "text": "Persistent HPV infection"
+        },
+        {
+          "id": "prompt-5-4",
+          "text": "Endometritis"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-5-1",
+          "text": "High-grade squamous intraepithelial lesion."
+        },
+        {
+          "id": "choice-5-2",
+          "text": "Cytologic screening method used to detect cervical precursor lesions."
+        },
+        {
+          "id": "choice-5-3",
+          "text": "Failure to clear high-risk HPV, permitting progression to precursor lesions."
+        },
+        {
+          "id": "choice-5-4",
+          "text": "Inflammation of the endometrial lining."
+        }
+      ],
+      "correctMatches": {
+        "prompt-5-1": "choice-5-1",
+        "prompt-5-2": "choice-5-2",
+        "prompt-5-3": "choice-5-3",
+        "prompt-5-4": "choice-5-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-match-006",
+      "familyId": "uterine-pathology-matching-6",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "uterine-pathology",
+      "objectiveId": "uterine-pathology-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "uterine-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-6-1",
+          "text": "Adenomyosis"
+        },
+        {
+          "id": "prompt-6-2",
+          "text": "Endometriosis"
+        },
+        {
+          "id": "prompt-6-3",
+          "text": "Leiomyoma"
+        },
+        {
+          "id": "prompt-6-4",
+          "text": "Endometrial hyperplasia"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-6-1",
+          "text": "Basal endometrium located within myometrium."
+        },
+        {
+          "id": "choice-6-2",
+          "text": "Endometrial glands and stroma outside the uterus."
+        },
+        {
+          "id": "choice-6-3",
+          "text": "Benign smooth-muscle tumour of myometrium with a whorled cut surface."
+        },
+        {
+          "id": "choice-6-4",
+          "text": "Oestrogen-driven proliferation of endometrial glands."
+        }
+      ],
+      "correctMatches": {
+        "prompt-6-1": "choice-6-1",
+        "prompt-6-2": "choice-6-2",
+        "prompt-6-3": "choice-6-3",
+        "prompt-6-4": "choice-6-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-match-007",
+      "familyId": "uterine-pathology-matching-7",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "uterine-pathology",
+      "objectiveId": "uterine-pathology-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "uterine-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-7-1",
+          "text": "Endometrioid carcinoma"
+        },
+        {
+          "id": "prompt-7-2",
+          "text": "Serous carcinoma"
+        },
+        {
+          "id": "prompt-7-3",
+          "text": "Salpingitis"
+        },
+        {
+          "id": "prompt-7-4",
+          "text": "Pelvic inflammatory disease"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-7-1",
+          "text": "Endometrial carcinoma associated in the source with oestrogen excess and hyperplasia."
+        },
+        {
+          "id": "choice-7-2",
+          "text": "High-atypia papillary endometrial carcinoma arising in an atrophic background."
+        },
+        {
+          "id": "choice-7-3",
+          "text": "Inflammation of the fallopian tube, usually microbial and associated with PID."
+        },
+        {
+          "id": "choice-7-4",
+          "text": "Ascending infection involving female upper genital tract structures."
+        }
+      ],
+      "correctMatches": {
+        "prompt-7-1": "choice-7-1",
+        "prompt-7-2": "choice-7-2",
+        "prompt-7-3": "choice-7-3",
+        "prompt-7-4": "choice-7-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-match-008",
+      "familyId": "fallopian-tube-ectopic-matching-8",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "fallopian-tube-ectopic",
+      "objectiveId": "fallopian-tube-ectopic-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "fallopian-tube-ectopic",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-8-1",
+          "text": "Tubo-ovarian abscess"
+        },
+        {
+          "id": "prompt-8-2",
+          "text": "Ectopic pregnancy"
+        },
+        {
+          "id": "prompt-8-3",
+          "text": "Haematosalpinx"
+        },
+        {
+          "id": "prompt-8-4",
+          "text": "Follicular cyst"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-8-1",
+          "text": "Suppurative collection involving tube and ovary."
+        },
+        {
+          "id": "choice-8-2",
+          "text": "Implantation of a fertilised ovum outside the uterine cavity."
+        },
+        {
+          "id": "choice-8-3",
+          "text": "Blood accumulation within a fallopian tube."
+        },
+        {
+          "id": "choice-8-4",
+          "text": "Functional cyst arising from an unruptured Graafian follicle."
+        }
+      ],
+      "correctMatches": {
+        "prompt-8-1": "choice-8-1",
+        "prompt-8-2": "choice-8-2",
+        "prompt-8-3": "choice-8-3",
+        "prompt-8-4": "choice-8-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-em-001",
+      "familyId": "vulvar-pathology-extended-1",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vulvar-pathology",
+      "objectiveId": "vulvar-pathology-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "vulvar-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-1-1",
+          "text": "Molluscum contagiosum"
+        },
+        {
+          "id": "option-1-2",
+          "text": "Lichen sclerosus"
+        },
+        {
+          "id": "option-1-3",
+          "text": "Lichen simplex chronicus"
+        },
+        {
+          "id": "option-1-4",
+          "text": "Condyloma acuminatum"
+        },
+        {
+          "id": "option-1-5",
+          "text": "VIN"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-1-1",
+          "text": "Poxvirus infection producing smooth papules with cytoplasmic inclusions."
+        },
+        {
+          "id": "stem-1-2",
+          "text": "Vulvar dermatosis with epidermal thinning, pale skin and a small carcinoma risk."
+        }
+      ],
+      "correctAnswers": {
+        "stem-1-1": "option-1-1",
+        "stem-1-2": "option-1-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-em-002",
+      "familyId": "vaginal-pathology-extended-2",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vaginal-pathology",
+      "objectiveId": "vaginal-pathology-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "vaginal-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-2-1",
+          "text": "Leukorrhoea"
+        },
+        {
+          "id": "option-2-2",
+          "text": "Candida vaginitis"
+        },
+        {
+          "id": "option-2-3",
+          "text": "Trichomoniasis"
+        },
+        {
+          "id": "option-2-4",
+          "text": "Clear-cell adenocarcinoma"
+        },
+        {
+          "id": "option-2-5",
+          "text": "Sarcoma botryoides"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-2-1",
+          "text": "Vaginal discharge associated with vaginitis."
+        },
+        {
+          "id": "stem-2-2",
+          "text": "Fungal vaginitis characterised in the lecture by curdy white discharge."
+        }
+      ],
+      "correctAnswers": {
+        "stem-2-1": "option-2-1",
+        "stem-2-2": "option-2-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-em-003",
+      "familyId": "vaginal-pathology-extended-3",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vaginal-pathology",
+      "objectiveId": "vaginal-pathology-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "vaginal-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-3-1",
+          "text": "Cambium layer"
+        },
+        {
+          "id": "option-3-2",
+          "text": "Transformation zone"
+        },
+        {
+          "id": "option-3-3",
+          "text": "CIN"
+        },
+        {
+          "id": "option-3-4",
+          "text": "LSIL"
+        },
+        {
+          "id": "option-3-5",
+          "text": "HSIL"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-3-1",
+          "text": "Subepithelial condensation of malignant spindle cells in sarcoma botryoides."
+        },
+        {
+          "id": "stem-3-2",
+          "text": "Cervical region where immature squamous cells are targeted by oncogenic HPV."
+        }
+      ],
+      "correctAnswers": {
+        "stem-3-1": "option-3-1",
+        "stem-3-2": "option-3-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-em-004",
+      "familyId": "cervical-pathology-extended-4",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "cervical-pathology",
+      "objectiveId": "cervical-pathology-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "cervical-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-4-1",
+          "text": "Papanicolaou smear"
+        },
+        {
+          "id": "option-4-2",
+          "text": "Persistent HPV infection"
+        },
+        {
+          "id": "option-4-3",
+          "text": "Endometritis"
+        },
+        {
+          "id": "option-4-4",
+          "text": "Adenomyosis"
+        },
+        {
+          "id": "option-4-5",
+          "text": "Endometriosis"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-4-1",
+          "text": "Cytologic screening method used to detect cervical precursor lesions."
+        },
+        {
+          "id": "stem-4-2",
+          "text": "Failure to clear high-risk HPV, permitting progression to precursor lesions."
+        }
+      ],
+      "correctAnswers": {
+        "stem-4-1": "option-4-1",
+        "stem-4-2": "option-4-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-em-005",
+      "familyId": "uterine-pathology-extended-5",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "uterine-pathology",
+      "objectiveId": "uterine-pathology-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "uterine-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-5-1",
+          "text": "Leiomyoma"
+        },
+        {
+          "id": "option-5-2",
+          "text": "Endometrial hyperplasia"
+        },
+        {
+          "id": "option-5-3",
+          "text": "Endometrioid carcinoma"
+        },
+        {
+          "id": "option-5-4",
+          "text": "Serous carcinoma"
+        },
+        {
+          "id": "option-5-5",
+          "text": "Salpingitis"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-5-1",
+          "text": "Benign smooth-muscle tumour of myometrium with a whorled cut surface."
+        },
+        {
+          "id": "stem-5-2",
+          "text": "Oestrogen-driven proliferation of endometrial glands."
+        }
+      ],
+      "correctAnswers": {
+        "stem-5-1": "option-5-1",
+        "stem-5-2": "option-5-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-em-006",
+      "familyId": "fallopian-tube-ectopic-extended-6",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "fallopian-tube-ectopic",
+      "objectiveId": "fallopian-tube-ectopic-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "fallopian-tube-ectopic",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-6-1",
+          "text": "Pelvic inflammatory disease"
+        },
+        {
+          "id": "option-6-2",
+          "text": "Tubo-ovarian abscess"
+        },
+        {
+          "id": "option-6-3",
+          "text": "Ectopic pregnancy"
+        },
+        {
+          "id": "option-6-4",
+          "text": "Haematosalpinx"
+        },
+        {
+          "id": "option-6-5",
+          "text": "Follicular cyst"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-6-1",
+          "text": "Ascending infection involving female upper genital tract structures."
+        },
+        {
+          "id": "stem-6-2",
+          "text": "Suppurative collection involving tube and ovary."
+        }
+      ],
+      "correctAnswers": {
+        "stem-6-1": "option-6-1",
+        "stem-6-2": "option-6-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-em-007",
+      "familyId": "ovarian-pathology-extended-7",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "ovarian-pathology",
+      "objectiveId": "ovarian-pathology-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "ovarian-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-7-1",
+          "text": "Polycystic ovarian disease"
+        },
+        {
+          "id": "option-7-2",
+          "text": "Surface epithelial tumour"
+        },
+        {
+          "id": "option-7-3",
+          "text": "Germ-cell tumour"
+        },
+        {
+          "id": "option-7-4",
+          "text": "Sex cord–stromal tumour"
+        },
+        {
+          "id": "option-7-5",
+          "text": "Serous cystadenoma"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-7-1",
+          "text": "Disorder with multiple cystic follicles, androgen/oestrogen excess and chronic anovulatory features."
+        },
+        {
+          "id": "stem-7-2",
+          "text": "Ovarian neoplasm derived from coelomic-type surface epithelium."
+        }
+      ],
+      "correctAnswers": {
+        "stem-7-1": "option-7-1",
+        "stem-7-2": "option-7-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-hot-001",
+      "familyId": "female-genital-tract-map-ovary",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vulvar-pathology",
+      "objectiveId": "vulvar-pathology-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Ovary on the answer-neutral diagram.",
+      "explanation": "The correct region is Ovary.",
+      "noteAnchor": "vulvar-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/female-genital-tract-map.svg",
+        "alt": "Female genital-tract anatomy map",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "ovary",
+          "label": "Ovary",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.12,
+          "y": 0.18,
+          "width": 0.16,
+          "height": 0.16
+        },
+        {
+          "id": "tube",
+          "label": "Fallopian tube",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.27,
+          "y": 0.2,
+          "width": 0.2,
+          "height": 0.1
+        },
+        {
+          "id": "uterus",
+          "label": "Uterus",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.39,
+          "y": 0.3,
+          "width": 0.22,
+          "height": 0.28
+        },
+        {
+          "id": "cervix",
+          "label": "Cervix",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.45,
+          "y": 0.58,
+          "width": 0.12,
+          "height": 0.12
+        },
+        {
+          "id": "vagina",
+          "label": "Vagina",
+          "interactionLabel": "Region 5",
+          "marker": "5",
+          "x": 0.44,
+          "y": 0.7,
+          "width": 0.14,
+          "height": 0.18
+        }
+      ],
+      "correctRegionIds": [
+        "ovary"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-hot-002",
+      "familyId": "female-genital-tract-map-tube",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vaginal-pathology",
+      "objectiveId": "vaginal-pathology-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Fallopian tube on the answer-neutral diagram.",
+      "explanation": "The correct region is Fallopian tube.",
+      "noteAnchor": "vaginal-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/female-genital-tract-map.svg",
+        "alt": "Female genital-tract anatomy map",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "ovary",
+          "label": "Ovary",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.12,
+          "y": 0.18,
+          "width": 0.16,
+          "height": 0.16
+        },
+        {
+          "id": "tube",
+          "label": "Fallopian tube",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.27,
+          "y": 0.2,
+          "width": 0.2,
+          "height": 0.1
+        },
+        {
+          "id": "uterus",
+          "label": "Uterus",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.39,
+          "y": 0.3,
+          "width": 0.22,
+          "height": 0.28
+        },
+        {
+          "id": "cervix",
+          "label": "Cervix",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.45,
+          "y": 0.58,
+          "width": 0.12,
+          "height": 0.12
+        },
+        {
+          "id": "vagina",
+          "label": "Vagina",
+          "interactionLabel": "Region 5",
+          "marker": "5",
+          "x": 0.44,
+          "y": 0.7,
+          "width": 0.14,
+          "height": 0.18
+        }
+      ],
+      "correctRegionIds": [
+        "tube"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-hot-003",
+      "familyId": "cervical-progression-map-transformation-zone",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "cervical-pathology",
+      "objectiveId": "cervical-pathology-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Transformation zone on the answer-neutral diagram.",
+      "explanation": "The correct region is Transformation zone.",
+      "noteAnchor": "cervical-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/cervical-progression-map.svg",
+        "alt": "HPV-related cervical progression",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "transformation-zone",
+          "label": "Transformation zone",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.05,
+          "y": 0.28,
+          "width": 0.2,
+          "height": 0.38
+        },
+        {
+          "id": "lsil",
+          "label": "LSIL",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.29,
+          "y": 0.28,
+          "width": 0.18,
+          "height": 0.38
+        },
+        {
+          "id": "hsil",
+          "label": "HSIL",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.51,
+          "y": 0.28,
+          "width": 0.18,
+          "height": 0.38
+        },
+        {
+          "id": "invasive",
+          "label": "Invasive carcinoma",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.73,
+          "y": 0.28,
+          "width": 0.22,
+          "height": 0.38
+        }
+      ],
+      "correctRegionIds": [
+        "transformation-zone"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-hot-004",
+      "familyId": "molar-pregnancy-map-complete-mole",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "uterine-pathology",
+      "objectiveId": "uterine-pathology-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Complete mole on the answer-neutral diagram.",
+      "explanation": "The correct region is Complete mole.",
+      "noteAnchor": "uterine-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/molar-pregnancy-map.svg",
+        "alt": "Complete and partial hydatidiform mole",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "complete-mole",
+          "label": "Complete mole",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.08,
+          "y": 0.18,
+          "width": 0.38,
+          "height": 0.62
+        },
+        {
+          "id": "partial-mole",
+          "label": "Partial mole",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.54,
+          "y": 0.18,
+          "width": 0.38,
+          "height": 0.62
+        }
+      ],
+      "correctRegionIds": [
+        "complete-mole"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-hot-005",
+      "familyId": "breast-lesion-boundary-map-normal-duct",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "fallopian-tube-ectopic",
+      "objectiveId": "fallopian-tube-ectopic-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Normal duct with myoepithelium on the answer-neutral diagram.",
+      "explanation": "The correct region is Normal duct with myoepithelium.",
+      "noteAnchor": "fallopian-tube-ectopic",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/breast-lesion-boundary-map.svg",
+        "alt": "Breast in-situ and invasive boundaries",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "normal-duct",
+          "label": "Normal duct with myoepithelium",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.05,
+          "y": 0.2,
+          "width": 0.25,
+          "height": 0.58
+        },
+        {
+          "id": "in-situ",
+          "label": "Carcinoma in situ",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.37,
+          "y": 0.2,
+          "width": 0.25,
+          "height": 0.58
+        },
+        {
+          "id": "invasive",
+          "label": "Invasive carcinoma",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.7,
+          "y": 0.2,
+          "width": 0.25,
+          "height": 0.58
+        }
+      ],
+      "correctRegionIds": [
+        "normal-duct"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-label-001",
+      "familyId": "female-genital-tract-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "uterine-pathology",
+      "objectiveId": "uterine-pathology-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "uterine-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/female-genital-tract-map.svg",
+        "alt": "Female genital-tract anatomy map",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-1-1",
+          "label": "Target 1",
+          "x": 0.2,
+          "y": 0.26
+        },
+        {
+          "id": "target-1-2",
+          "label": "Target 2",
+          "x": 0.37,
+          "y": 0.25
+        },
+        {
+          "id": "target-1-3",
+          "label": "Target 3",
+          "x": 0.5,
+          "y": 0.44
+        },
+        {
+          "id": "target-1-4",
+          "label": "Target 4",
+          "x": 0.51,
+          "y": 0.6399999999999999
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-1-1",
+          "text": "Ovary"
+        },
+        {
+          "id": "label-1-2",
+          "text": "Fallopian tube"
+        },
+        {
+          "id": "label-1-3",
+          "text": "Uterus"
+        },
+        {
+          "id": "label-1-4",
+          "text": "Cervix"
+        }
+      ],
+      "correctLabels": {
+        "target-1-1": "label-1-1",
+        "target-1-2": "label-1-2",
+        "target-1-3": "label-1-3",
+        "target-1-4": "label-1-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-label-002",
+      "familyId": "cervical-progression-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "fallopian-tube-ectopic",
+      "objectiveId": "fallopian-tube-ectopic-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "fallopian-tube-ectopic",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/cervical-progression-map.svg",
+        "alt": "HPV-related cervical progression",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-2-1",
+          "label": "Target 1",
+          "x": 0.15000000000000002,
+          "y": 0.47000000000000003
+        },
+        {
+          "id": "target-2-2",
+          "label": "Target 2",
+          "x": 0.38,
+          "y": 0.47000000000000003
+        },
+        {
+          "id": "target-2-3",
+          "label": "Target 3",
+          "x": 0.6,
+          "y": 0.47000000000000003
+        },
+        {
+          "id": "target-2-4",
+          "label": "Target 4",
+          "x": 0.84,
+          "y": 0.47000000000000003
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-2-1",
+          "text": "Transformation zone"
+        },
+        {
+          "id": "label-2-2",
+          "text": "LSIL"
+        },
+        {
+          "id": "label-2-3",
+          "text": "HSIL"
+        },
+        {
+          "id": "label-2-4",
+          "text": "Invasive carcinoma"
+        }
+      ],
+      "correctLabels": {
+        "target-2-1": "label-2-1",
+        "target-2-2": "label-2-2",
+        "target-2-3": "label-2-3",
+        "target-2-4": "label-2-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-label-003",
+      "familyId": "molar-pregnancy-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "ovarian-pathology",
+      "objectiveId": "ovarian-pathology-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "ovarian-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/molar-pregnancy-map.svg",
+        "alt": "Complete and partial hydatidiform mole",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-3-1",
+          "label": "Target 1",
+          "x": 0.27,
+          "y": 0.49
+        },
+        {
+          "id": "target-3-2",
+          "label": "Target 2",
+          "x": 0.73,
+          "y": 0.49
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-3-1",
+          "text": "Complete mole"
+        },
+        {
+          "id": "label-3-2",
+          "text": "Partial mole"
+        }
+      ],
+      "correctLabels": {
+        "target-3-1": "label-3-1",
+        "target-3-2": "label-3-2"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-label-004",
+      "familyId": "breast-lesion-boundary-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "pregnancy-trophoblastic-pathology",
+      "objectiveId": "pregnancy-trophoblastic-pathology-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "pregnancy-trophoblastic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/breast-lesion-boundary-map.svg",
+        "alt": "Breast in-situ and invasive boundaries",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-4-1",
+          "label": "Target 1",
+          "x": 0.175,
+          "y": 0.49
+        },
+        {
+          "id": "target-4-2",
+          "label": "Target 2",
+          "x": 0.495,
+          "y": 0.49
+        },
+        {
+          "id": "target-4-3",
+          "label": "Target 3",
+          "x": 0.825,
+          "y": 0.49
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-4-1",
+          "text": "Normal duct with myoepithelium"
+        },
+        {
+          "id": "label-4-2",
+          "text": "Carcinoma in situ"
+        },
+        {
+          "id": "label-4-3",
+          "text": "Invasive carcinoma"
+        }
+      ],
+      "correctLabels": {
+        "target-4-1": "label-4-1",
+        "target-4-2": "label-4-2",
+        "target-4-3": "label-4-3"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sa-001",
+      "familyId": "chancre-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "vulvar-pathology",
+      "objectiveId": "vulvar-pathology-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "foundation",
+      "stem": "Give the lecture term for this description: Painless primary syphilitic ulcer in the source description.",
+      "explanation": "Chancre",
+      "noteAnchor": "vulvar-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Chancre",
+        "chancre"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sa-002",
+      "familyId": "adenomyosis-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "uterine-pathology",
+      "objectiveId": "uterine-pathology-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "foundation",
+      "stem": "Give the lecture term for this description: Basal endometrium located within myometrium.",
+      "explanation": "Adenomyosis",
+      "noteAnchor": "uterine-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Adenomyosis",
+        "adenomyosis"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sa-003",
+      "familyId": "villitis-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "pregnancy-trophoblastic-pathology",
+      "objectiveId": "pregnancy-trophoblastic-pathology-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "intermediate",
+      "stem": "Give the lecture term for this description: Inflammation of placental villi, often after haematogenous infection.",
+      "explanation": "Villitis",
+      "noteAnchor": "pregnancy-trophoblastic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Villitis",
+        "villitis"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-sa-004",
+      "familyId": "her2-neu-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "breast-carcinoma",
+      "objectiveId": "breast-carcinoma-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "intermediate",
+      "stem": "Give the lecture term for this description: Proto-oncogene whose overexpression is listed in breast-cancer pathogenesis.",
+      "explanation": "HER2/NEU",
+      "noteAnchor": "breast-carcinoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "HER2/NEU",
+        "her2 neu"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-open-001",
+      "familyId": "female-genital-pregnancy-breast-pathology-synthesis-1",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "breast-carcinoma",
+      "objectiveId": "breast-carcinoma-apply",
+      "format": "open_response",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "create",
+      "difficulty": "advanced",
+      "stem": "Construct a source-based diagnostic comparison for a woman presenting with abnormal vaginal bleeding, beginning with cervix and endometrium and ending with the key precursor and invasive lesions.",
+      "explanation": "A strong answer follows the rubric and stays within the supplied lecture evidence.",
+      "noteAnchor": "breast-carcinoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 900,
+      "sampleAnswer": "Organise the answer by normal structure, mechanism, morphology, presentation, complications and explicit source limits.",
+      "rubric": [
+        "Include cervicitis and HPV transformation-zone infection.",
+        "Explain LSIL/HSIL/CIN and screening.",
+        "Compare endometrial hyperplasia, endometrioid and serous carcinoma.",
+        "Use symptoms and morphology from the deck.",
+        "Do not import unsupported staging or treatment detail."
+      ],
+      "autoGraded": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-female-open-002",
+      "familyId": "female-genital-pregnancy-breast-pathology-synthesis-2",
+      "courseId": "systemic-pathology",
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "sectionId": "benign-breast-pathology",
+      "objectiveId": "benign-breast-pathology-apply",
+      "format": "open_response",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "create",
+      "difficulty": "advanced",
+      "stem": "Compare the major benign breast masses in the lecture with breast carcinoma and explain why several benign lesions can mimic malignancy.",
+      "explanation": "A strong answer follows the rubric and stays within the supplied lecture evidence.",
+      "noteAnchor": "benign-breast-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 900,
+      "sampleAnswer": "Organise the answer by normal structure, mechanism, morphology, presentation, complications and explicit source limits.",
+      "rubric": [
+        "Discuss fibroadenoma, phyllodes tumour, papilloma, sclerosing adenosis, duct ectasia and fat necrosis.",
+        "Use biphasic, myoepithelial and basement-membrane concepts.",
+        "Separate in-situ from invasive carcinoma.",
+        "Include clinical and mammographic clues without treating any single clue as diagnostic.",
+        "Retain source epidemiologic figures as lecture-specific."
+      ],
+      "autoGraded": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "genital-pathology-lecture",
+      "title": "Female and male Genital Pathology",
+      "locator": "Slides 1–65: vulva, vagina, cervix, uterus, tubes, ovaries, placental disease, gestational trophoblastic disease and female breast pathology.",
+      "kind": "lecture"
+    }
+  ],
+  "generatedAt": "2026-08-10T00:00:00Z"
+}

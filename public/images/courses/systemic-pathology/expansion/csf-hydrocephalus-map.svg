@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="CSF pathway and hydrocephalus sites">
+<rect width="1200" height="675" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="92" fill="#17324D"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="white">CSF pathway and hydrocephalus sites</text>
+<rect x="45" y="125" width="1110" height="500" rx="24" fill="white" stroke="#17324D" stroke-width="4"/>
+<rect x="156.0" y="205.0" width="288.6" height="100.0" rx="18" fill="#DCEAF7" stroke="#17324D" stroke-width="3"/>
+<circle cx="180.0" cy="229.0" r="16" fill="#17324D"/>
+<text x="180.0" y="235.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">1</text>
+<text x="300.3" y="263.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Lateral ventricle</text>
+<rect x="477.9" y="235.0" width="222.0" height="60.0" rx="18" fill="#F4E3C1" stroke="#17324D" stroke-width="3"/>
+<circle cx="501.9" cy="259.0" r="16" fill="#17324D"/>
+<text x="501.9" y="265.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">2</text>
+<text x="588.9" y="273.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Third ventricle</text>
+<rect x="566.7" y="320.0" width="88.8" height="90.0" rx="18" fill="#E1F0E5" stroke="#17324D" stroke-width="3"/>
+<circle cx="590.7" cy="344.0" r="16" fill="#17324D"/>
+<text x="590.7" y="350.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">3</text>
+<text x="611.1" y="373.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Cerebral aqueduct</text>
+<rect x="489.0" y="430.0" width="244.2" height="70.0" rx="18" fill="#E9DFF3" stroke="#17324D" stroke-width="3"/>
+<circle cx="513.0" cy="454.0" r="16" fill="#17324D"/>
+<text x="513.0" y="460.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">4</text>
+<text x="611.1" y="473.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Fourth ventricle</text>
+<rect x="822.0" y="205.0" width="244.2" height="290.0" rx="18" fill="#F6DCDD" stroke="#17324D" stroke-width="3"/>
+<circle cx="846.0" cy="229.0" r="16" fill="#17324D"/>
+<text x="846.0" y="235.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">5</text>
+<text x="944.1" y="358.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Subarachnoid space</text>
+<text x="600" y="650" text-anchor="middle" font-family="Arial" font-size="17" fill="#526273">Original answer-neutral teaching diagram • Systemic Pathology expansion</text>
+</svg>

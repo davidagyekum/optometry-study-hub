@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Lymph-node zones and lymph flow">
+<rect width="1200" height="675" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="92" fill="#17324D"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="white">Lymph-node zones and lymph flow</text>
+<rect x="45" y="125" width="1110" height="500" rx="24" fill="white" stroke="#17324D" stroke-width="4"/>
+<rect x="156.0" y="195.0" width="888.0" height="90.0" rx="18" fill="#DCEAF7" stroke="#17324D" stroke-width="3"/>
+<circle cx="180.0" cy="219.0" r="16" fill="#17324D"/>
+<text x="180.0" y="225.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">1</text>
+<text x="600.0" y="248.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Cortex</text>
+<rect x="222.6" y="300.0" width="754.8" height="90.0" rx="18" fill="#F4E3C1" stroke="#17324D" stroke-width="3"/>
+<circle cx="246.6" cy="324.0" r="16" fill="#17324D"/>
+<text x="246.6" y="330.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">2</text>
+<text x="600.0" y="353.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Paracortex</text>
+<rect x="300.3" y="410.0" width="599.4" height="100.0" rx="18" fill="#E1F0E5" stroke="#17324D" stroke-width="3"/>
+<circle cx="324.3" cy="434.0" r="16" fill="#17324D"/>
+<text x="324.3" y="440.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">3</text>
+<text x="600.0" y="468.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Medulla</text>
+<rect x="511.2" y="525.0" width="177.6" height="50.0" rx="18" fill="#E9DFF3" stroke="#17324D" stroke-width="3"/>
+<circle cx="535.2" cy="549.0" r="16" fill="#17324D"/>
+<text x="535.2" y="555.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">4</text>
+<text x="600.0" y="558.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Hilum/efferent region</text>
+<text x="600" y="650" text-anchor="middle" font-family="Arial" font-size="17" fill="#526273">Original answer-neutral teaching diagram • Systemic Pathology expansion</text>
+</svg>

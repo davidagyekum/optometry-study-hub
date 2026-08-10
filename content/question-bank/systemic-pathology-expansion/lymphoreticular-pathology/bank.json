@@ -1,0 +1,4847 @@
+{
+  "schemaVersion": 1,
+  "id": "lymphoreticular-pathology-extension-bank",
+  "title": "Systemic Pathology expansion: Lymphoreticular Pathology candidate bank",
+  "courseIds": [
+    "systemic-pathology"
+  ],
+  "objectives": [
+    {
+      "schemaVersion": 1,
+      "id": "lymph-system-overview-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-system-overview",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Lymphoreticular system overview.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "lymph-system-overview",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lymph-system-overview-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-system-overview",
+      "statement": "Apply the lecture evidence in Lymphoreticular system overview to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "lymph-system-overview",
+        "application"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lymph-node-architecture-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-node-architecture",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Normal lymph-node architecture and flow.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "lymph-node-architecture",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lymph-node-architecture-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-node-architecture",
+      "statement": "Apply the lecture evidence in Normal lymph-node architecture and flow to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "lymph-node-architecture",
+        "application"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "spleen-thymus-normal-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-normal",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Normal spleen and thymus.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "spleen-thymus-normal",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "spleen-thymus-normal-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-normal",
+      "statement": "Apply the lecture evidence in Normal spleen and thymus to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "spleen-thymus-normal",
+        "application"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "reactive-lymphadenitis-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "reactive-lymphadenitis",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Reactive and acute nonspecific lymphadenitis.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "reactive-lymphadenitis",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "reactive-lymphadenitis-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "reactive-lymphadenitis",
+      "statement": "Apply the lecture evidence in Reactive and acute nonspecific lymphadenitis to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "reactive-lymphadenitis",
+        "application"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "chronic-lymphadenitis-patterns-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "chronic-lymphadenitis-patterns",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Chronic lymphadenitis patterns.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "chronic-lymphadenitis-patterns",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "chronic-lymphadenitis-patterns-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "chronic-lymphadenitis-patterns",
+      "statement": "Apply the lecture evidence in Chronic lymphadenitis patterns to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "chronic-lymphadenitis-patterns",
+        "application"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "hiv-lymphadenopathy-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "hiv-lymphadenopathy",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in HIV/AIDS-related lymphadenopathy.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "hiv-lymphadenopathy",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "hiv-lymphadenopathy-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "hiv-lymphadenopathy",
+      "statement": "Apply the lecture evidence in HIV/AIDS-related lymphadenopathy to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "hiv-lymphadenopathy",
+        "application"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "hodgkin-lymphoma-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "hodgkin-lymphoma",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Hodgkin lymphoma.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "hodgkin-lymphoma",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "hodgkin-lymphoma-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "hodgkin-lymphoma",
+      "statement": "Apply the lecture evidence in Hodgkin lymphoma to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "hodgkin-lymphoma",
+        "application"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "non-hodgkin-lymphoma-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "non-hodgkin-lymphoma",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Non-Hodgkin lymphomas.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "non-hodgkin-lymphoma",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "non-hodgkin-lymphoma-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "non-hodgkin-lymphoma",
+      "statement": "Apply the lecture evidence in Non-Hodgkin lymphomas to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "non-hodgkin-lymphoma",
+        "application"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "burkitt-lymphoma-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "burkitt-lymphoma",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Burkitt lymphoma.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "burkitt-lymphoma",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "burkitt-lymphoma-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "burkitt-lymphoma",
+      "statement": "Apply the lecture evidence in Burkitt lymphoma to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "burkitt-lymphoma",
+        "application"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "spleen-thymus-disorders-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-disorders",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Disorders of spleen and thymus.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "spleen-thymus-disorders",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "spleen-thymus-disorders-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-disorders",
+      "statement": "Apply the lecture evidence in Disorders of spleen and thymus to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "lymphoreticular-pathology",
+        "spleen-thymus-disorders",
+        "application"
+      ],
+      "sourceIds": [
+        "lymphoreticular-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-001",
+      "familyId": "lymphoreticular-system",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-system-overview",
+      "objectiveId": "lymph-system-overview-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Lymphoreticular system?",
+      "explanation": "Network of lymphoid organs, lymphatic vessels and immune cells involved in defence and fluid balance.",
+      "noteAnchor": "lymph-system-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o1-1-thymic-follicular-hyperplasi",
+          "text": "Thymic enlargement with medullary lymphoid follicles or germinal centres."
+        },
+        {
+          "id": "o1-2-myc-translocation",
+          "text": "Chromosomal rearrangement involving chromosome 8 and commonly the immunoglobulin heavy-chain locus on chromosome 14."
+        },
+        {
+          "id": "o1-3-lymphoreticular-system",
+          "text": "Network of lymphoid organs, lymphatic vessels and immune cells involved in defence and fluid balance.",
+          "rationale": "Correct: Network of lymphoid organs, lymphatic vessels and immune cells involved in defence and fluid balance."
+        },
+        {
+          "id": "o1-4-regressive-follicular-hyperp",
+          "text": "Reactive follicular pattern showing breakdown or regression."
+        }
+      ],
+      "correctOptionId": "o1-3-lymphoreticular-system"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-002",
+      "familyId": "secondary-lymphoid-organ",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-system-overview",
+      "objectiveId": "lymph-system-overview-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Secondary lymphoid organ?",
+      "explanation": "Site where lymphocytes encounter antigen and undergo antigen-driven activation.",
+      "noteAnchor": "lymph-system-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o2-1-paracortical-hyperplasia",
+          "text": "Expansion of the T-cell zone with activated immunoblasts."
+        },
+        {
+          "id": "o2-2-high-endothelial-venule",
+          "text": "Specialised vessel through which circulating lymphocytes enter the node."
+        },
+        {
+          "id": "o2-3-reactive-germinal-centre",
+          "text": "Enlarged antigen-stimulated follicular centre with active proliferation."
+        },
+        {
+          "id": "o2-4-secondary-lymphoid-organ",
+          "text": "Site where lymphocytes encounter antigen and undergo antigen-driven activation.",
+          "rationale": "Correct: Site where lymphocytes encounter antigen and undergo antigen-driven activation."
+        }
+      ],
+      "correctOptionId": "o2-4-secondary-lymphoid-organ"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-003",
+      "familyId": "cortex",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-node-architecture",
+      "objectiveId": "lymph-node-architecture-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Cortex?",
+      "explanation": "Outer lymph-node compartment containing B-cell follicles.",
+      "noteAnchor": "lymph-node-architecture",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o3-1-pals",
+          "text": "Periarteriolar lymphoid sheath, the splenic T-cell zone."
+        },
+        {
+          "id": "o3-2-cortex",
+          "text": "Outer lymph-node compartment containing B-cell follicles.",
+          "rationale": "Correct: Outer lymph-node compartment containing B-cell follicles."
+        },
+        {
+          "id": "o3-3-acute-nonspecific-lymphadeni",
+          "text": "Reactive acute nodal inflammation whose morphology is not specific to one cause."
+        },
+        {
+          "id": "o3-4-popcorn-cell",
+          "text": "Lymphocytic and histiocytic variant with a multilobated nucleus."
+        }
+      ],
+      "correctOptionId": "o3-2-cortex"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-004",
+      "familyId": "medullary-sinus",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-node-architecture",
+      "objectiveId": "lymph-node-architecture-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Medullary sinus?",
+      "explanation": "Channel through which filtered lymph flows.",
+      "noteAnchor": "lymph-node-architecture",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o4-1-reed-sternberg-cell",
+          "text": "Characteristic giant neoplastic cell with prominent nucleoli in Hodgkin lymphoma."
+        },
+        {
+          "id": "o4-2-extranodal-disease",
+          "text": "Lymphoma arising in or involving tissue outside lymph nodes."
+        },
+        {
+          "id": "o4-3-medullary-sinus",
+          "text": "Channel through which filtered lymph flows.",
+          "rationale": "Correct: Channel through which filtered lymph flows."
+        },
+        {
+          "id": "o4-4-small-lymphocytic-lymphoma",
+          "text": "Indolent B-cell lymphoma related to chronic lymphocytic leukaemia in the source classification."
+        }
+      ],
+      "correctOptionId": "o4-3-medullary-sinus"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-005",
+      "familyId": "primary-follicle",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-node-architecture",
+      "objectiveId": "lymph-node-architecture-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Primary follicle?",
+      "explanation": "Follicle without a germinal centre, composed mainly of naïve B cells.",
+      "noteAnchor": "lymph-node-architecture",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o5-1-endemic-burkitt-lymphoma",
+          "text": "African form often involving jaw or abdominal organs and strongly associated with EBV in the lecture."
+        },
+        {
+          "id": "o5-2-cord-of-billroth",
+          "text": "Reticular-cell cord of the red pulp."
+        },
+        {
+          "id": "o5-3-primary-follicle",
+          "text": "Follicle without a germinal centre, composed mainly of naïve B cells.",
+          "rationale": "Correct: Follicle without a germinal centre, composed mainly of naïve B cells."
+        },
+        {
+          "id": "o5-4-thymic-carcinoma",
+          "text": "Cytologically and biologically malignant thymic epithelial tumour in the source classification."
+        }
+      ],
+      "correctOptionId": "o5-3-primary-follicle"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-006",
+      "familyId": "tingible-body-macrophage",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-node-architecture",
+      "objectiveId": "lymph-node-architecture-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Tingible-body macrophage?",
+      "explanation": "Germinal-centre macrophage containing phagocytosed nuclear debris.",
+      "noteAnchor": "lymph-node-architecture",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o6-1-tingible-body-macrophage",
+          "text": "Germinal-centre macrophage containing phagocytosed nuclear debris.",
+          "rationale": "Correct: Germinal-centre macrophage containing phagocytosed nuclear debris."
+        },
+        {
+          "id": "o6-2-cd21",
+          "text": "Complement receptor type 2 used by EBV to bind B cells."
+        },
+        {
+          "id": "o6-3-paracortical-hyperplasia",
+          "text": "Expansion of the T-cell zone with activated immunoblasts."
+        },
+        {
+          "id": "o6-4-persistent-generalised-lymph",
+          "text": "Sustained enlargement of multiple nodal groups."
+        }
+      ],
+      "correctOptionId": "o6-1-tingible-body-macrophage"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-007",
+      "familyId": "red-pulp",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-normal",
+      "objectiveId": "spleen-thymus-normal-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Red pulp?",
+      "explanation": "Splenic compartment that filters blood and removes aged red cells.",
+      "noteAnchor": "spleen-thymus-normal",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o7-1-regressive-follicular-hyperp",
+          "text": "Reactive follicular pattern showing breakdown or regression."
+        },
+        {
+          "id": "o7-2-cd21",
+          "text": "Complement receptor type 2 used by EBV to bind B cells."
+        },
+        {
+          "id": "o7-3-red-pulp",
+          "text": "Splenic compartment that filters blood and removes aged red cells.",
+          "rationale": "Correct: Splenic compartment that filters blood and removes aged red cells."
+        },
+        {
+          "id": "o7-4-leukaemic-phase",
+          "text": "Spread of a lymphoma into blood and bone marrow."
+        }
+      ],
+      "correctOptionId": "o7-3-red-pulp"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-008",
+      "familyId": "hassall-corpuscle",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-normal",
+      "objectiveId": "spleen-thymus-normal-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Hassall corpuscle?",
+      "explanation": "Concentric whorl of degenerating epithelial cells in thymic medulla.",
+      "noteAnchor": "spleen-thymus-normal",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o8-1-hassall-corpuscle",
+          "text": "Concentric whorl of degenerating epithelial cells in thymic medulla.",
+          "rationale": "Correct: Concentric whorl of degenerating epithelial cells in thymic medulla."
+        },
+        {
+          "id": "o8-2-suppurative-inflammation",
+          "text": "Neutrophil-rich inflammation that may form pus or an abscess."
+        },
+        {
+          "id": "o8-3-starry-sky-pattern",
+          "text": "Pale macrophages scattered among sheets of dark tumour cells."
+        },
+        {
+          "id": "o8-4-primary-lymphoid-organ",
+          "text": "Site where lymphocytes are produced or mature, represented in the lecture by bone marrow and thymus."
+        }
+      ],
+      "correctOptionId": "o8-1-hassall-corpuscle"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-009",
+      "familyId": "negative-selection",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-normal",
+      "objectiveId": "spleen-thymus-normal-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Negative selection?",
+      "explanation": "Medullary elimination of autoreactive T cells.",
+      "noteAnchor": "spleen-thymus-normal",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o9-1-secondary-lymphoid-organ",
+          "text": "Site where lymphocytes encounter antigen and undergo antigen-driven activation."
+        },
+        {
+          "id": "o9-2-hypersplenism",
+          "text": "Excessive removal of circulating blood cells by an enlarged spleen."
+        },
+        {
+          "id": "o9-3-negative-selection",
+          "text": "Medullary elimination of autoreactive T cells.",
+          "rationale": "Correct: Medullary elimination of autoreactive T cells."
+        },
+        {
+          "id": "o9-4-kaposi-sarcoma",
+          "text": "Malignant vascular lesion listed as a possible nodal lesion in HIV/AIDS."
+        }
+      ],
+      "correctOptionId": "o9-3-negative-selection"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-010",
+      "familyId": "lymphadenopathy",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "reactive-lymphadenitis",
+      "objectiveId": "reactive-lymphadenitis-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Lymphadenopathy?",
+      "explanation": "Enlargement of one or more lymph nodes.",
+      "noteAnchor": "reactive-lymphadenitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o10-1-hassall-corpuscle",
+          "text": "Concentric whorl of degenerating epithelial cells in thymic medulla."
+        },
+        {
+          "id": "o10-2-small-lymphocytic-lymphoma",
+          "text": "Indolent B-cell lymphoma related to chronic lymphocytic leukaemia in the source classification."
+        },
+        {
+          "id": "o10-3-lmp1-lmp2",
+          "text": "EBV latent membrane proteins discussed as survival signals in the lecture."
+        },
+        {
+          "id": "o10-4-lymphadenopathy",
+          "text": "Enlargement of one or more lymph nodes.",
+          "rationale": "Correct: Enlargement of one or more lymph nodes."
+        }
+      ],
+      "correctOptionId": "o10-4-lymphadenopathy"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-011",
+      "familyId": "suppurative-inflammation",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "reactive-lymphadenitis",
+      "objectiveId": "reactive-lymphadenitis-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Suppurative inflammation?",
+      "explanation": "Neutrophil-rich inflammation that may form pus or an abscess.",
+      "noteAnchor": "reactive-lymphadenitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o11-1-medullary-sinus",
+          "text": "Channel through which filtered lymph flows."
+        },
+        {
+          "id": "o11-2-immunoblast",
+          "text": "Large activated proliferating lymphoid cell."
+        },
+        {
+          "id": "o11-3-suppurative-inflammation",
+          "text": "Neutrophil-rich inflammation that may form pus or an abscess.",
+          "rationale": "Correct: Neutrophil-rich inflammation that may form pus or an abscess."
+        },
+        {
+          "id": "o11-4-negative-selection",
+          "text": "Medullary elimination of autoreactive T cells."
+        }
+      ],
+      "correctOptionId": "o11-3-suppurative-inflammation"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-012",
+      "familyId": "paracortical-hyperplasia",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "chronic-lymphadenitis-patterns",
+      "objectiveId": "chronic-lymphadenitis-patterns-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Paracortical hyperplasia?",
+      "explanation": "Expansion of the T-cell zone with activated immunoblasts.",
+      "noteAnchor": "chronic-lymphadenitis-patterns",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o12-1-paracortical-hyperplasia",
+          "text": "Expansion of the T-cell zone with activated immunoblasts.",
+          "rationale": "Correct: Expansion of the T-cell zone with activated immunoblasts."
+        },
+        {
+          "id": "o12-2-reactive-germinal-centre",
+          "text": "Enlarged antigen-stimulated follicular centre with active proliferation."
+        },
+        {
+          "id": "o12-3-lmp1-lmp2",
+          "text": "EBV latent membrane proteins discussed as survival signals in the lecture."
+        },
+        {
+          "id": "o12-4-cortex",
+          "text": "Outer lymph-node compartment containing B-cell follicles."
+        }
+      ],
+      "correctOptionId": "o12-1-paracortical-hyperplasia"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-013",
+      "familyId": "granulomatous-lymphadenitis",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "chronic-lymphadenitis-patterns",
+      "objectiveId": "chronic-lymphadenitis-patterns-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Granulomatous lymphadenitis?",
+      "explanation": "Nodal inflammation dominated by granulomas.",
+      "noteAnchor": "chronic-lymphadenitis-patterns",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o13-1-malt",
+          "text": "Mucosa-associated lymphoid tissue."
+        },
+        {
+          "id": "o13-2-hassall-corpuscle",
+          "text": "Concentric whorl of degenerating epithelial cells in thymic medulla."
+        },
+        {
+          "id": "o13-3-paracortex",
+          "text": "T-cell-rich compartment containing high endothelial venules."
+        },
+        {
+          "id": "o13-4-granulomatous-lymphadenitis",
+          "text": "Nodal inflammation dominated by granulomas.",
+          "rationale": "Correct: Nodal inflammation dominated by granulomas."
+        }
+      ],
+      "correctOptionId": "o13-4-granulomatous-lymphadenitis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-014",
+      "familyId": "immunoblast",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "chronic-lymphadenitis-patterns",
+      "objectiveId": "chronic-lymphadenitis-patterns-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Immunoblast?",
+      "explanation": "Large activated proliferating lymphoid cell.",
+      "noteAnchor": "chronic-lymphadenitis-patterns",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o14-1-secondary-follicle",
+          "text": "Antigen-stimulated follicle containing a germinal centre."
+        },
+        {
+          "id": "o14-2-follicular-involution",
+          "text": "Loss and collapse of follicular architecture."
+        },
+        {
+          "id": "o14-3-primary-lymphoid-organ",
+          "text": "Site where lymphocytes are produced or mature, represented in the lecture by bone marrow and thymus."
+        },
+        {
+          "id": "o14-4-immunoblast",
+          "text": "Large activated proliferating lymphoid cell.",
+          "rationale": "Correct: Large activated proliferating lymphoid cell."
+        }
+      ],
+      "correctOptionId": "o14-4-immunoblast"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-015",
+      "familyId": "follicular-involution",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "hiv-lymphadenopathy",
+      "objectiveId": "hiv-lymphadenopathy-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Follicular involution?",
+      "explanation": "Loss and collapse of follicular architecture.",
+      "noteAnchor": "hiv-lymphadenopathy",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o15-1-hypersplenism",
+          "text": "Excessive removal of circulating blood cells by an enlarged spleen."
+        },
+        {
+          "id": "o15-2-diffuse-large-b-cell-lymphom",
+          "text": "Aggressive B-cell lymphoma presented as potentially curable with combination chemotherapy."
+        },
+        {
+          "id": "o15-3-acute-nonspecific-lymphadeni",
+          "text": "Reactive acute nodal inflammation whose morphology is not specific to one cause."
+        },
+        {
+          "id": "o15-4-follicular-involution",
+          "text": "Loss and collapse of follicular architecture.",
+          "rationale": "Correct: Loss and collapse of follicular architecture."
+        }
+      ],
+      "correctOptionId": "o15-4-follicular-involution"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-016",
+      "familyId": "reed-sternberg-cell",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "hodgkin-lymphoma",
+      "objectiveId": "hodgkin-lymphoma-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Reed–Sternberg cell?",
+      "explanation": "Characteristic giant neoplastic cell with prominent nucleoli in Hodgkin lymphoma.",
+      "noteAnchor": "hodgkin-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o16-1-reed-sternberg-cell",
+          "text": "Characteristic giant neoplastic cell with prominent nucleoli in Hodgkin lymphoma.",
+          "rationale": "Correct: Characteristic giant neoplastic cell with prominent nucleoli in Hodgkin lymphoma."
+        },
+        {
+          "id": "o16-2-regressive-follicular-hyperp",
+          "text": "Reactive follicular pattern showing breakdown or regression."
+        },
+        {
+          "id": "o16-3-cord-of-billroth",
+          "text": "Reticular-cell cord of the red pulp."
+        },
+        {
+          "id": "o16-4-thymoma",
+          "text": "Tumour derived from thymic epithelial cells."
+        }
+      ],
+      "correctOptionId": "o16-1-reed-sternberg-cell"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-017",
+      "familyId": "lacunar-cell",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "hodgkin-lymphoma",
+      "objectiveId": "hodgkin-lymphoma-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Lacunar cell?",
+      "explanation": "Reed–Sternberg variant associated with an artefactual clear space around the cell.",
+      "noteAnchor": "hodgkin-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o17-1-extranodal-disease",
+          "text": "Lymphoma arising in or involving tissue outside lymph nodes."
+        },
+        {
+          "id": "o17-2-blood-thymus-barrier",
+          "text": "Cortical barrier limiting developing thymocyte exposure to circulating antigen."
+        },
+        {
+          "id": "o17-3-lacunar-cell",
+          "text": "Reed–Sternberg variant associated with an artefactual clear space around the cell.",
+          "rationale": "Correct: Reed–Sternberg variant associated with an artefactual clear space around the cell."
+        },
+        {
+          "id": "o17-4-follicular-hyperplasia",
+          "text": "B-cell-zone expansion with reactive germinal centres."
+        }
+      ],
+      "correctOptionId": "o17-3-lacunar-cell"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-018",
+      "familyId": "contiguous-spread",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "hodgkin-lymphoma",
+      "objectiveId": "hodgkin-lymphoma-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Contiguous spread?",
+      "explanation": "Progression from one nodal group to the anatomically adjacent group.",
+      "noteAnchor": "hodgkin-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o18-1-contiguous-spread",
+          "text": "Progression from one nodal group to the anatomically adjacent group.",
+          "rationale": "Correct: Progression from one nodal group to the anatomically adjacent group."
+        },
+        {
+          "id": "o18-2-kaposi-sarcoma",
+          "text": "Malignant vascular lesion listed as a possible nodal lesion in HIV/AIDS."
+        },
+        {
+          "id": "o18-3-stave-cell",
+          "text": "Elongated endothelial cell lining a splenic sinusoid."
+        },
+        {
+          "id": "o18-4-pals",
+          "text": "Periarteriolar lymphoid sheath, the splenic T-cell zone."
+        }
+      ],
+      "correctOptionId": "o18-1-contiguous-spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-019",
+      "familyId": "leukaemic-phase",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "non-hodgkin-lymphoma",
+      "objectiveId": "non-hodgkin-lymphoma-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Leukaemic phase?",
+      "explanation": "Spread of a lymphoma into blood and bone marrow.",
+      "noteAnchor": "non-hodgkin-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o19-1-cd21",
+          "text": "Complement receptor type 2 used by EBV to bind B cells."
+        },
+        {
+          "id": "o19-2-positive-selection",
+          "text": "Cortical selection retaining T cells able to recognise self-MHC."
+        },
+        {
+          "id": "o19-3-medullary-sinus",
+          "text": "Channel through which filtered lymph flows."
+        },
+        {
+          "id": "o19-4-leukaemic-phase",
+          "text": "Spread of a lymphoma into blood and bone marrow.",
+          "rationale": "Correct: Spread of a lymphoma into blood and bone marrow."
+        }
+      ],
+      "correctOptionId": "o19-4-leukaemic-phase"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-020",
+      "familyId": "small-lymphocytic-lymphoma",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "non-hodgkin-lymphoma",
+      "objectiveId": "non-hodgkin-lymphoma-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Small lymphocytic lymphoma?",
+      "explanation": "Indolent B-cell lymphoma related to chronic lymphocytic leukaemia in the source classification.",
+      "noteAnchor": "non-hodgkin-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o20-1-red-pulp",
+          "text": "Splenic compartment that filters blood and removes aged red cells."
+        },
+        {
+          "id": "o20-2-primary-follicle",
+          "text": "Follicle without a germinal centre, composed mainly of naïve B cells."
+        },
+        {
+          "id": "o20-3-popcorn-cell",
+          "text": "Lymphocytic and histiocytic variant with a multilobated nucleus."
+        },
+        {
+          "id": "o20-4-small-lymphocytic-lymphoma",
+          "text": "Indolent B-cell lymphoma related to chronic lymphocytic leukaemia in the source classification.",
+          "rationale": "Correct: Indolent B-cell lymphoma related to chronic lymphocytic leukaemia in the source classification."
+        }
+      ],
+      "correctOptionId": "o20-4-small-lymphocytic-lymphoma"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-021",
+      "familyId": "burkitt-lymphoma",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "burkitt-lymphoma",
+      "objectiveId": "burkitt-lymphoma-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Burkitt lymphoma?",
+      "explanation": "Highly aggressive B-cell lymphoma with MYC rearrangement and characteristic morphology.",
+      "noteAnchor": "burkitt-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o21-1-cortex",
+          "text": "Outer lymph-node compartment containing B-cell follicles."
+        },
+        {
+          "id": "o21-2-cord-of-billroth",
+          "text": "Reticular-cell cord of the red pulp."
+        },
+        {
+          "id": "o21-3-burkitt-lymphoma",
+          "text": "Highly aggressive B-cell lymphoma with MYC rearrangement and characteristic morphology.",
+          "rationale": "Correct: Highly aggressive B-cell lymphoma with MYC rearrangement and characteristic morphology."
+        },
+        {
+          "id": "o21-4-hassall-corpuscle",
+          "text": "Concentric whorl of degenerating epithelial cells in thymic medulla."
+        }
+      ],
+      "correctOptionId": "o21-3-burkitt-lymphoma"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-022",
+      "familyId": "sporadic-burkitt-lymphoma",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "burkitt-lymphoma",
+      "objectiveId": "burkitt-lymphoma-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes Sporadic Burkitt lymphoma?",
+      "explanation": "Form often presenting with an intra-abdominal mass outside the endemic pattern.",
+      "noteAnchor": "burkitt-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o22-1-malt",
+          "text": "Mucosa-associated lymphoid tissue."
+        },
+        {
+          "id": "o22-2-sporadic-burkitt-lymphoma",
+          "text": "Form often presenting with an intra-abdominal mass outside the endemic pattern.",
+          "rationale": "Correct: Form often presenting with an intra-abdominal mass outside the endemic pattern."
+        },
+        {
+          "id": "o22-3-diffuse-large-b-cell-lymphom",
+          "text": "Aggressive B-cell lymphoma presented as potentially curable with combination chemotherapy."
+        },
+        {
+          "id": "o22-4-white-pulp",
+          "text": "Splenic lymphoid tissue surrounding arterial branches."
+        }
+      ],
+      "correctOptionId": "o22-2-sporadic-burkitt-lymphoma"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-023",
+      "familyId": "cd21",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "burkitt-lymphoma",
+      "objectiveId": "burkitt-lymphoma-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes CD21?",
+      "explanation": "Complement receptor type 2 used by EBV to bind B cells.",
+      "noteAnchor": "burkitt-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o23-1-stave-cell",
+          "text": "Elongated endothelial cell lining a splenic sinusoid."
+        },
+        {
+          "id": "o23-2-red-pulp",
+          "text": "Splenic compartment that filters blood and removes aged red cells."
+        },
+        {
+          "id": "o23-3-cd21",
+          "text": "Complement receptor type 2 used by EBV to bind B cells.",
+          "rationale": "Correct: Complement receptor type 2 used by EBV to bind B cells."
+        },
+        {
+          "id": "o23-4-lymphocyte-depletion",
+          "text": "Advanced reduction in nodal lymphocytes."
+        }
+      ],
+      "correctOptionId": "o23-3-cd21"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-024",
+      "familyId": "thymic-follicular-hyperplasia",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-disorders",
+      "objectiveId": "spleen-thymus-disorders-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes Thymic follicular hyperplasia?",
+      "explanation": "Thymic enlargement with medullary lymphoid follicles or germinal centres.",
+      "noteAnchor": "spleen-thymus-disorders",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o24-1-leukaemic-phase",
+          "text": "Spread of a lymphoma into blood and bone marrow."
+        },
+        {
+          "id": "o24-2-granulomatous-lymphadenitis",
+          "text": "Nodal inflammation dominated by granulomas."
+        },
+        {
+          "id": "o24-3-thymic-follicular-hyperplasi",
+          "text": "Thymic enlargement with medullary lymphoid follicles or germinal centres.",
+          "rationale": "Correct: Thymic enlargement with medullary lymphoid follicles or germinal centres."
+        },
+        {
+          "id": "o24-4-lymphoreticular-system",
+          "text": "Network of lymphoid organs, lymphatic vessels and immune cells involved in defence and fluid balance."
+        }
+      ],
+      "correctOptionId": "o24-3-thymic-follicular-hyperplasi"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sba-025",
+      "familyId": "thymic-carcinoma",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-disorders",
+      "objectiveId": "spleen-thymus-disorders-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes Thymic carcinoma?",
+      "explanation": "Cytologically and biologically malignant thymic epithelial tumour in the source classification.",
+      "noteAnchor": "spleen-thymus-disorders",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o25-1-burkitt-lymphoma",
+          "text": "Highly aggressive B-cell lymphoma with MYC rearrangement and characteristic morphology."
+        },
+        {
+          "id": "o25-2-thymic-carcinoma",
+          "text": "Cytologically and biologically malignant thymic epithelial tumour in the source classification.",
+          "rationale": "Correct: Cytologically and biologically malignant thymic epithelial tumour in the source classification."
+        },
+        {
+          "id": "o25-3-regressive-follicular-hyperp",
+          "text": "Reactive follicular pattern showing breakdown or regression."
+        },
+        {
+          "id": "o25-4-tingible-body-macrophage",
+          "text": "Germinal-centre macrophage containing phagocytosed nuclear debris."
+        }
+      ],
+      "correctOptionId": "o25-2-thymic-carcinoma"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-tf-001",
+      "familyId": "tertiary-lymphoid-tissue-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-system-overview",
+      "objectiveId": "lymph-system-overview-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Tertiary lymphoid tissue is described in the lecture as acquired lymphoid tissue developing in chronically stimulated non-lymphoid sites.",
+      "explanation": "Acquired lymphoid tissue developing in chronically stimulated non-lymphoid sites.",
+      "noteAnchor": "lymph-system-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-tf-002",
+      "familyId": "secondary-follicle-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-node-architecture",
+      "objectiveId": "lymph-node-architecture-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Secondary follicle is described in the lecture as concentric whorl of degenerating epithelial cells in thymic medulla.",
+      "explanation": "False. Secondary follicle is antigen-stimulated follicle containing a germinal centre..",
+      "noteAnchor": "lymph-node-architecture",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-tf-003",
+      "familyId": "positive-selection-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-normal",
+      "objectiveId": "spleen-thymus-normal-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Positive selection is described in the lecture as cortical selection retaining T cells able to recognise self-MHC.",
+      "explanation": "Cortical selection retaining T cells able to recognise self-MHC.",
+      "noteAnchor": "spleen-thymus-normal",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-tf-004",
+      "familyId": "follicular-hyperplasia-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "chronic-lymphadenitis-patterns",
+      "objectiveId": "chronic-lymphadenitis-patterns-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Follicular hyperplasia is described in the lecture as reactive follicular pattern showing breakdown or regression.",
+      "explanation": "False. Follicular hyperplasia is b-cell-zone expansion with reactive germinal centres..",
+      "noteAnchor": "chronic-lymphadenitis-patterns",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-tf-005",
+      "familyId": "lymphocyte-depletion-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "hiv-lymphadenopathy",
+      "objectiveId": "hiv-lymphadenopathy-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Lymphocyte depletion is described in the lecture as advanced reduction in nodal lymphocytes.",
+      "explanation": "Advanced reduction in nodal lymphocytes.",
+      "noteAnchor": "hiv-lymphadenopathy",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-tf-006",
+      "familyId": "non-hodgkin-lymphoma-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "non-hodgkin-lymphoma",
+      "objectiveId": "non-hodgkin-lymphoma-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Non-Hodgkin lymphoma is described in the lecture as african form often involving jaw or abdominal organs and strongly associated with EBV in the lecture.",
+      "explanation": "False. Non-Hodgkin lymphoma is heterogeneous group of lymphoid neoplasms lacking the defining Hodgkin pattern..",
+      "noteAnchor": "non-hodgkin-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-tf-007",
+      "familyId": "sporadic-burkitt-lymphoma-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "burkitt-lymphoma",
+      "objectiveId": "burkitt-lymphoma-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Sporadic Burkitt lymphoma is described in the lecture as form often presenting with an intra-abdominal mass outside the endemic pattern.",
+      "explanation": "Form often presenting with an intra-abdominal mass outside the endemic pattern.",
+      "noteAnchor": "burkitt-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-tf-008",
+      "familyId": "thymic-carcinoma-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-disorders",
+      "objectiveId": "spleen-thymus-disorders-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Thymic carcinoma is described in the lecture as t-cell-rich compartment containing high endothelial venules.",
+      "explanation": "False. Thymic carcinoma is cytologically and biologically malignant thymic epithelial tumour in the source classification..",
+      "noteAnchor": "spleen-thymus-disorders",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-mr-001",
+      "familyId": "lymph-system-overview-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-system-overview",
+      "objectiveId": "lymph-system-overview-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Lymphoreticular system overview.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "lymph-system-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr1-1-major-components-listed-are-",
+          "text": "Major components listed are bone marrow, thymus, lymph nodes, spleen, tonsils, mucosa-associated lymphoid tissue and lymphatic vessels.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr1-2-primary-lymphoid-organs-are-",
+          "text": "Primary lymphoid organs are sites of lymphocyte production and maturation; the lecture lists bone marrow and thymus.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr1-3-acute-nonspecific-lymphadeni",
+          "text": "Acute nonspecific lymphadenitis may involve one draining nodal group or may be generalised in systemic infection or inflammation."
+        },
+        {
+          "id": "mr1-4-secondary-lymphoid-organs-ar",
+          "text": "Secondary lymphoid organs are sites where lymphocytes encounter antigen and undergo antigen-driven proliferation and differentiation.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr1-5-the-nodal-spectrum-begins-wi",
+          "text": "The nodal spectrum begins with severe follicular hyperplasia."
+        }
+      ],
+      "correctOptionIds": [
+        "mr1-1-major-components-listed-are-",
+        "mr1-2-primary-lymphoid-organs-are-",
+        "mr1-4-secondary-lymphoid-organs-ar"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-mr-002",
+      "familyId": "lymph-node-architecture-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-node-architecture",
+      "objectiveId": "lymph-node-architecture-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Normal lymph-node architecture and flow.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "lymph-node-architecture",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr2-1-the-cortex-contains-primary-",
+          "text": "The cortex contains primary and secondary lymphoid follicles and is the main B-lymphocyte zone.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr2-2-the-paracortex-lies-between-",
+          "text": "The paracortex lies between cortex and medulla, is rich in T lymphocytes and contains high endothelial venules.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr2-3-the-sporadic-form-is-describ",
+          "text": "The sporadic form is described in older children and adults and commonly presents with an intra-abdominal mass."
+        },
+        {
+          "id": "mr2-4-the-capsule-is-dense-connect",
+          "text": "The capsule is dense connective tissue and trabeculae extend inward for structural support.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr2-5-the-lecture-states-that-pers",
+          "text": "The lecture states that persistent generalised lymphadenopathy occurs in 60% of HIV/AIDS patients."
+        }
+      ],
+      "correctOptionIds": [
+        "mr2-1-the-cortex-contains-primary-",
+        "mr2-2-the-paracortex-lies-between-",
+        "mr2-4-the-capsule-is-dense-connect"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-mr-003",
+      "familyId": "spleen-thymus-normal-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-normal",
+      "objectiveId": "spleen-thymus-normal-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Normal spleen and thymus.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "spleen-thymus-normal",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr3-1-non-hodgkin-lymphomas-spread",
+          "text": "Non-Hodgkin lymphomas spread in a haphazard fashion, commonly involve extranodal sites and may enter a leukaemic phase."
+        },
+        {
+          "id": "mr3-2-the-spleen-is-enclosed-by-a-",
+          "text": "The spleen is enclosed by a fibrous capsule with trabeculae.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr3-3-the-cortex-contains-primary-",
+          "text": "The cortex contains primary and secondary lymphoid follicles and is the main B-lymphocyte zone."
+        },
+        {
+          "id": "mr3-4-white-pulp-surrounds-branche",
+          "text": "White pulp surrounds branches of the splenic artery and is responsible for immune function.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr3-5-the-periarteriolar-lymphoid-",
+          "text": "The periarteriolar lymphoid sheath is the T-cell zone around the central artery.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr3-2-the-spleen-is-enclosed-by-a-",
+        "mr3-4-white-pulp-surrounds-branche",
+        "mr3-5-the-periarteriolar-lymphoid-"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-mr-004",
+      "familyId": "reactive-lymphadenitis-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "reactive-lymphadenitis",
+      "objectiveId": "reactive-lymphadenitis-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Reactive and acute nonspecific lymphadenitis.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "reactive-lymphadenitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr4-1-massive-splenomegaly-is-defi",
+          "text": "Massive splenomegaly is defined in the lecture as a spleen over 1000 g and includes myeloproliferative disorders, chronic lymphocytic and hairy-cell leukaemias, lymphomas, malaria, Gaucher disease and rare primary splenic tumours."
+        },
+        {
+          "id": "mr4-2-acute-nonspecific-lymphadeni",
+          "text": "Acute nonspecific lymphadenitis may involve one draining nodal group or may be generalised in systemic infection or inflammation.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr4-3-the-nodal-spectrum-begins-wi",
+          "text": "The nodal spectrum begins with severe follicular hyperplasia."
+        },
+        {
+          "id": "mr4-4-histology-shows-large-germin",
+          "text": "Histology shows large germinal centres with numerous mitotic figures.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr4-5-inflamed-nodes-are-swollen-g",
+          "text": "Inflamed nodes are swollen, grey-red and engorged.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr4-2-acute-nonspecific-lymphadeni",
+        "mr4-4-histology-shows-large-germin",
+        "mr4-5-inflamed-nodes-are-swollen-g"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-mr-005",
+      "familyId": "chronic-lymphadenitis-patterns-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "chronic-lymphadenitis-patterns",
+      "objectiveId": "chronic-lymphadenitis-patterns-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Chronic lymphadenitis patterns.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "chronic-lymphadenitis-patterns",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr5-1-reactive-follicles-contain-a",
+          "text": "Reactive follicles contain activated B cells, scattered T cells, tingible-body macrophages and follicular dendritic cells.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr5-2-the-capsule-is-dense-connect",
+          "text": "The capsule is dense connective tissue and trabeculae extend inward for structural support."
+        },
+        {
+          "id": "mr5-3-the-sporadic-form-is-describ",
+          "text": "The sporadic form is described in older children and adults and commonly presents with an intra-abdominal mass."
+        },
+        {
+          "id": "mr5-4-follicular-hyperplasia-occur",
+          "text": "Follicular hyperplasia occurs with processes that activate B cells and produce a germinal-centre reaction.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr5-5-the-lecture-lists-rheumatoid",
+          "text": "The lecture lists rheumatoid arthritis, toxoplasmosis and early HIV infection as causes of follicular hyperplasia.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr5-1-reactive-follicles-contain-a",
+        "mr5-4-follicular-hyperplasia-occur",
+        "mr5-5-the-lecture-lists-rheumatoid"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-mr-006",
+      "familyId": "hiv-lymphadenopathy-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "hiv-lymphadenopathy",
+      "objectiveId": "hiv-lymphadenopathy-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on HIV/AIDS-related lymphadenopathy.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "hiv-lymphadenopathy",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr6-1-the-cortex-contains-primary-",
+          "text": "The cortex contains primary and secondary lymphoid follicles and is the main B-lymphocyte zone."
+        },
+        {
+          "id": "mr6-2-regressive-follicular-hyperp",
+          "text": "Regressive follicular hyperplasia may follow.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr6-3-acute-nonspecific-lymphadeni",
+          "text": "Acute nonspecific lymphadenitis may involve one draining nodal group or may be generalised in systemic infection or inflammation."
+        },
+        {
+          "id": "mr6-4-the-lecture-states-that-pers",
+          "text": "The lecture states that persistent generalised lymphadenopathy occurs in 60% of HIV/AIDS patients.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr6-5-the-nodal-spectrum-begins-wi",
+          "text": "The nodal spectrum begins with severe follicular hyperplasia.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr6-2-regressive-follicular-hyperp",
+        "mr6-4-the-lecture-states-that-pers",
+        "mr6-5-the-nodal-spectrum-begins-wi"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-mr-007",
+      "familyId": "hodgkin-lymphoma-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "hodgkin-lymphoma",
+      "objectiveId": "hodgkin-lymphoma-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Hodgkin lymphoma.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "hodgkin-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr7-1-hodgkin-lymphoma-is-mainly-a",
+          "text": "Hodgkin lymphoma is mainly a nodal disease and spreads to anatomically contiguous nodal chains.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr7-2-reactive-follicles-contain-a",
+          "text": "Reactive follicles contain activated B cells, scattered T cells, tingible-body macrophages and follicular dendritic cells."
+        },
+        {
+          "id": "mr7-3-most-cells-in-the-lesion-are",
+          "text": "Most cells in the lesion are non-neoplastic inflammatory cells; Hodgkin/Reed–Sternberg cells and variants are sparse.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr7-4-the-lecture-states-that-pers",
+          "text": "The lecture states that persistent generalised lymphadenopathy occurs in 60% of HIV/AIDS patients."
+        },
+        {
+          "id": "mr7-5-the-classical-reed-sternberg",
+          "text": "The classical Reed–Sternberg cell is described as binucleate or bilobed with prominent eosinophilic nucleoli and perinucleolar clearing, producing an owl-eye appearance.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr7-1-hodgkin-lymphoma-is-mainly-a",
+        "mr7-3-most-cells-in-the-lesion-are",
+        "mr7-5-the-classical-reed-sternberg"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-mr-008",
+      "familyId": "non-hodgkin-lymphoma-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "non-hodgkin-lymphoma",
+      "objectiveId": "non-hodgkin-lymphoma-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Non-Hodgkin lymphomas.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "non-hodgkin-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr8-1-diffuse-large-b-cell-lymphom",
+          "text": "Diffuse large B-cell lymphoma is given as an aggressive but potentially curable intermediate-grade example treated with CHOP.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr8-2-the-lecture-describes-low-gr",
+          "text": "The lecture describes low-grade lymphomas as indolent but often incurable, with leukaemic phases more common than in high-grade disease.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr8-3-the-sporadic-form-is-describ",
+          "text": "The sporadic form is described in older children and adults and commonly presents with an intra-abdominal mass."
+        },
+        {
+          "id": "mr8-4-the-endemic-form-occurs-in-t",
+          "text": "The endemic form occurs in tropical Africa and commonly involves the jaw or abdominal organs."
+        },
+        {
+          "id": "mr8-5-non-hodgkin-lymphomas-spread",
+          "text": "Non-Hodgkin lymphomas spread in a haphazard fashion, commonly involve extranodal sites and may enter a leukaemic phase.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr8-1-diffuse-large-b-cell-lymphom",
+        "mr8-2-the-lecture-describes-low-gr",
+        "mr8-5-non-hodgkin-lymphomas-spread"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-mr-009",
+      "familyId": "burkitt-lymphoma-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "burkitt-lymphoma",
+      "objectiveId": "burkitt-lymphoma-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Select all statements supported by the lecture section on Burkitt lymphoma.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "burkitt-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr9-1-the-source-gives-a-peak-age-",
+          "text": "The source gives a peak age of 5–9 years for endemic Burkitt lymphoma and a male predominance.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr9-2-major-components-listed-are-",
+          "text": "Major components listed are bone marrow, thymus, lymph nodes, spleen, tonsils, mucosa-associated lymphoid tissue and lymphatic vessels."
+        },
+        {
+          "id": "mr9-3-the-cortex-contains-primary-",
+          "text": "The cortex contains primary and secondary lymphoid follicles and is the main B-lymphocyte zone."
+        },
+        {
+          "id": "mr9-4-the-sporadic-form-is-describ",
+          "text": "The sporadic form is described in older children and adults and commonly presents with an intra-abdominal mass.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr9-5-the-endemic-form-occurs-in-t",
+          "text": "The endemic form occurs in tropical Africa and commonly involves the jaw or abdominal organs.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr9-1-the-source-gives-a-peak-age-",
+        "mr9-4-the-sporadic-form-is-describ",
+        "mr9-5-the-endemic-form-occurs-in-t"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-mr-010",
+      "familyId": "spleen-thymus-disorders-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-disorders",
+      "objectiveId": "spleen-thymus-disorders-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Select all statements supported by the lecture section on Disorders of spleen and thymus.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "spleen-thymus-disorders",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr10-1-reactive-follicles-contain-a",
+          "text": "Reactive follicles contain activated B cells, scattered T cells, tingible-body macrophages and follicular dendritic cells."
+        },
+        {
+          "id": "mr10-2-massive-splenomegaly-is-defi",
+          "text": "Massive splenomegaly is defined in the lecture as a spleen over 1000 g and includes myeloproliferative disorders, chronic lymphocytic and hairy-cell leukaemias, lymphomas, malaria, Gaucher disease and rare primary splenic tumours.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr10-3-mild-splenomegaly-is-defined",
+          "text": "Mild splenomegaly is defined as less than 500 g and includes acute splenitis, acute congestion, infectious mononucleosis, septicaemia, SLE and intra-abdominal infections.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr10-4-moderate-splenomegaly-is-def",
+          "text": "Moderate splenomegaly is defined as 500–1000 g and includes chronic congestion, acute leukaemia, haemolytic disorders, amyloidosis, storage disease and chronic infection or inflammation.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr10-5-the-spleen-is-enclosed-by-a-",
+          "text": "The spleen is enclosed by a fibrous capsule with trabeculae."
+        }
+      ],
+      "correctOptionIds": [
+        "mr10-2-massive-splenomegaly-is-defi",
+        "mr10-3-mild-splenomegaly-is-defined",
+        "mr10-4-moderate-splenomegaly-is-def"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-ord-001",
+      "familyId": "lymph-system-overview-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-system-overview",
+      "objectiveId": "lymph-system-overview-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Lymphoreticular system overview from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "lymph-system-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-1-1",
+          "text": "lymphocyte production or maturation"
+        },
+        {
+          "id": "step-1-2",
+          "text": "migration to peripheral lymphoid tissue"
+        },
+        {
+          "id": "step-1-3",
+          "text": "antigen encounter"
+        },
+        {
+          "id": "step-1-4",
+          "text": "proliferation and differentiation"
+        }
+      ],
+      "correctOrder": [
+        "step-1-1",
+        "step-1-2",
+        "step-1-3",
+        "step-1-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-ord-002",
+      "familyId": "spleen-thymus-normal-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-normal",
+      "objectiveId": "spleen-thymus-normal-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Normal spleen and thymus from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "spleen-thymus-normal",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-2-1",
+          "text": "thymocyte entry near corticomedullary junction"
+        },
+        {
+          "id": "step-2-2",
+          "text": "cortical maturation and positive selection"
+        },
+        {
+          "id": "step-2-3",
+          "text": "medullary negative selection"
+        },
+        {
+          "id": "step-2-4",
+          "text": "exit of selected mature T cells"
+        }
+      ],
+      "correctOrder": [
+        "step-2-1",
+        "step-2-2",
+        "step-2-3",
+        "step-2-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-ord-003",
+      "familyId": "reactive-lymphadenitis-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "reactive-lymphadenitis",
+      "objectiveId": "reactive-lymphadenitis-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Reactive and acute nonspecific lymphadenitis from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "reactive-lymphadenitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-3-1",
+          "text": "draining infection or systemic inflammation"
+        },
+        {
+          "id": "step-3-2",
+          "text": "nodal immune activation and swelling"
+        },
+        {
+          "id": "step-3-3",
+          "text": "germinal-centre expansion and/or neutrophil influx"
+        },
+        {
+          "id": "step-3-4",
+          "text": "resolution or abscess/scarring"
+        }
+      ],
+      "correctOrder": [
+        "step-3-1",
+        "step-3-2",
+        "step-3-3",
+        "step-3-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-ord-004",
+      "familyId": "chronic-lymphadenitis-patterns-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "chronic-lymphadenitis-patterns",
+      "objectiveId": "chronic-lymphadenitis-patterns-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Chronic lymphadenitis patterns from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "chronic-lymphadenitis-patterns",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-4-1",
+          "text": "antigenic stimulus"
+        },
+        {
+          "id": "step-4-2",
+          "text": "activation of the dominant B-cell, T-cell or sinus macrophage compartment"
+        },
+        {
+          "id": "step-4-3",
+          "text": "architectural hyperplasia"
+        },
+        {
+          "id": "step-4-4",
+          "text": "pattern-based differential diagnosis"
+        }
+      ],
+      "correctOrder": [
+        "step-4-1",
+        "step-4-2",
+        "step-4-3",
+        "step-4-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-ord-005",
+      "familyId": "hodgkin-lymphoma-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "hodgkin-lymphoma",
+      "objectiveId": "hodgkin-lymphoma-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Hodgkin lymphoma from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "hodgkin-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-5-1",
+          "text": "failed germinal-centre B-cell immunoglobulin rearrangement"
+        },
+        {
+          "id": "step-5-2",
+          "text": "escape from apoptosis"
+        },
+        {
+          "id": "step-5-3",
+          "text": "Hodgkin/Reed–Sternberg cell survival"
+        },
+        {
+          "id": "step-5-4",
+          "text": "cytokine recruitment of reactive inflammatory cells"
+        }
+      ],
+      "correctOrder": [
+        "step-5-1",
+        "step-5-2",
+        "step-5-3",
+        "step-5-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-ord-006",
+      "familyId": "burkitt-lymphoma-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "burkitt-lymphoma",
+      "objectiveId": "burkitt-lymphoma-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Arrange the source-based sequence for Burkitt lymphoma from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "burkitt-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-6-1",
+          "text": "EBV exposure and B-cell infection in the source model"
+        },
+        {
+          "id": "step-6-2",
+          "text": "impaired T-cell control in endemic settings"
+        },
+        {
+          "id": "step-6-3",
+          "text": "MYC-rearranged clonal B-cell expansion"
+        },
+        {
+          "id": "step-6-4",
+          "text": "rapidly growing jaw, abdominal or other mass"
+        }
+      ],
+      "correctOrder": [
+        "step-6-1",
+        "step-6-2",
+        "step-6-3",
+        "step-6-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-ord-007",
+      "familyId": "spleen-thymus-disorders-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-disorders",
+      "objectiveId": "spleen-thymus-disorders-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Arrange the source-based sequence for Disorders of spleen and thymus from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "spleen-thymus-disorders",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-7-1",
+          "text": "chronic splenic enlargement"
+        },
+        {
+          "id": "step-7-2",
+          "text": "increased sequestration or removal of blood cells"
+        },
+        {
+          "id": "step-7-3",
+          "text": "anaemia and/or leukopenia and/or thrombocytopenia"
+        },
+        {
+          "id": "step-7-4",
+          "text": "clinical hypersplenism"
+        }
+      ],
+      "correctOrder": [
+        "step-7-1",
+        "step-7-2",
+        "step-7-3",
+        "step-7-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-match-001",
+      "familyId": "lymph-system-overview-matching-1",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-system-overview",
+      "objectiveId": "lymph-system-overview-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "lymph-system-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-1-1",
+          "text": "Lymphoreticular system"
+        },
+        {
+          "id": "prompt-1-2",
+          "text": "Primary lymphoid organ"
+        },
+        {
+          "id": "prompt-1-3",
+          "text": "Secondary lymphoid organ"
+        },
+        {
+          "id": "prompt-1-4",
+          "text": "Tertiary lymphoid tissue"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-1-1",
+          "text": "Network of lymphoid organs, lymphatic vessels and immune cells involved in defence and fluid balance."
+        },
+        {
+          "id": "choice-1-2",
+          "text": "Site where lymphocytes are produced or mature, represented in the lecture by bone marrow and thymus."
+        },
+        {
+          "id": "choice-1-3",
+          "text": "Site where lymphocytes encounter antigen and undergo antigen-driven activation."
+        },
+        {
+          "id": "choice-1-4",
+          "text": "Acquired lymphoid tissue developing in chronically stimulated non-lymphoid sites."
+        }
+      ],
+      "correctMatches": {
+        "prompt-1-1": "choice-1-1",
+        "prompt-1-2": "choice-1-2",
+        "prompt-1-3": "choice-1-3",
+        "prompt-1-4": "choice-1-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-match-002",
+      "familyId": "lymph-system-overview-matching-2",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-system-overview",
+      "objectiveId": "lymph-system-overview-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "lymph-system-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-2-1",
+          "text": "MALT"
+        },
+        {
+          "id": "prompt-2-2",
+          "text": "Cortex"
+        },
+        {
+          "id": "prompt-2-3",
+          "text": "Paracortex"
+        },
+        {
+          "id": "prompt-2-4",
+          "text": "Medullary cord"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-2-1",
+          "text": "Mucosa-associated lymphoid tissue."
+        },
+        {
+          "id": "choice-2-2",
+          "text": "Outer lymph-node compartment containing B-cell follicles."
+        },
+        {
+          "id": "choice-2-3",
+          "text": "T-cell-rich compartment containing high endothelial venules."
+        },
+        {
+          "id": "choice-2-4",
+          "text": "Cellular strand containing B cells, plasma cells and macrophages."
+        }
+      ],
+      "correctMatches": {
+        "prompt-2-1": "choice-2-1",
+        "prompt-2-2": "choice-2-2",
+        "prompt-2-3": "choice-2-3",
+        "prompt-2-4": "choice-2-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-match-003",
+      "familyId": "lymph-node-architecture-matching-3",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-node-architecture",
+      "objectiveId": "lymph-node-architecture-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "lymph-node-architecture",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-3-1",
+          "text": "Medullary sinus"
+        },
+        {
+          "id": "prompt-3-2",
+          "text": "High endothelial venule"
+        },
+        {
+          "id": "prompt-3-3",
+          "text": "Primary follicle"
+        },
+        {
+          "id": "prompt-3-4",
+          "text": "Secondary follicle"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-3-1",
+          "text": "Channel through which filtered lymph flows."
+        },
+        {
+          "id": "choice-3-2",
+          "text": "Specialised vessel through which circulating lymphocytes enter the node."
+        },
+        {
+          "id": "choice-3-3",
+          "text": "Follicle without a germinal centre, composed mainly of naïve B cells."
+        },
+        {
+          "id": "choice-3-4",
+          "text": "Antigen-stimulated follicle containing a germinal centre."
+        }
+      ],
+      "correctMatches": {
+        "prompt-3-1": "choice-3-1",
+        "prompt-3-2": "choice-3-2",
+        "prompt-3-3": "choice-3-3",
+        "prompt-3-4": "choice-3-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-match-004",
+      "familyId": "lymph-node-architecture-matching-4",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-node-architecture",
+      "objectiveId": "lymph-node-architecture-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "lymph-node-architecture",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-4-1",
+          "text": "Tingible-body macrophage"
+        },
+        {
+          "id": "prompt-4-2",
+          "text": "White pulp"
+        },
+        {
+          "id": "prompt-4-3",
+          "text": "PALS"
+        },
+        {
+          "id": "prompt-4-4",
+          "text": "Red pulp"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-4-1",
+          "text": "Germinal-centre macrophage containing phagocytosed nuclear debris."
+        },
+        {
+          "id": "choice-4-2",
+          "text": "Splenic lymphoid tissue surrounding arterial branches."
+        },
+        {
+          "id": "choice-4-3",
+          "text": "Periarteriolar lymphoid sheath, the splenic T-cell zone."
+        },
+        {
+          "id": "choice-4-4",
+          "text": "Splenic compartment that filters blood and removes aged red cells."
+        }
+      ],
+      "correctMatches": {
+        "prompt-4-1": "choice-4-1",
+        "prompt-4-2": "choice-4-2",
+        "prompt-4-3": "choice-4-3",
+        "prompt-4-4": "choice-4-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-match-005",
+      "familyId": "spleen-thymus-normal-matching-5",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-normal",
+      "objectiveId": "spleen-thymus-normal-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "spleen-thymus-normal",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-5-1",
+          "text": "Cord of Billroth"
+        },
+        {
+          "id": "prompt-5-2",
+          "text": "Stave cell"
+        },
+        {
+          "id": "prompt-5-3",
+          "text": "Hassall corpuscle"
+        },
+        {
+          "id": "prompt-5-4",
+          "text": "Positive selection"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-5-1",
+          "text": "Reticular-cell cord of the red pulp."
+        },
+        {
+          "id": "choice-5-2",
+          "text": "Elongated endothelial cell lining a splenic sinusoid."
+        },
+        {
+          "id": "choice-5-3",
+          "text": "Concentric whorl of degenerating epithelial cells in thymic medulla."
+        },
+        {
+          "id": "choice-5-4",
+          "text": "Cortical selection retaining T cells able to recognise self-MHC."
+        }
+      ],
+      "correctMatches": {
+        "prompt-5-1": "choice-5-1",
+        "prompt-5-2": "choice-5-2",
+        "prompt-5-3": "choice-5-3",
+        "prompt-5-4": "choice-5-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-match-006",
+      "familyId": "spleen-thymus-normal-matching-6",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-normal",
+      "objectiveId": "spleen-thymus-normal-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "spleen-thymus-normal",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-6-1",
+          "text": "Negative selection"
+        },
+        {
+          "id": "prompt-6-2",
+          "text": "Blood-thymus barrier"
+        },
+        {
+          "id": "prompt-6-3",
+          "text": "Lymphadenopathy"
+        },
+        {
+          "id": "prompt-6-4",
+          "text": "Lymphadenitis"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-6-1",
+          "text": "Medullary elimination of autoreactive T cells."
+        },
+        {
+          "id": "choice-6-2",
+          "text": "Cortical barrier limiting developing thymocyte exposure to circulating antigen."
+        },
+        {
+          "id": "choice-6-3",
+          "text": "Enlargement of one or more lymph nodes."
+        },
+        {
+          "id": "choice-6-4",
+          "text": "Inflammation with enlargement of a lymph node."
+        }
+      ],
+      "correctMatches": {
+        "prompt-6-1": "choice-6-1",
+        "prompt-6-2": "choice-6-2",
+        "prompt-6-3": "choice-6-3",
+        "prompt-6-4": "choice-6-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-match-007",
+      "familyId": "reactive-lymphadenitis-matching-7",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "reactive-lymphadenitis",
+      "objectiveId": "reactive-lymphadenitis-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "reactive-lymphadenitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-7-1",
+          "text": "Acute nonspecific lymphadenitis"
+        },
+        {
+          "id": "prompt-7-2",
+          "text": "Suppurative inflammation"
+        },
+        {
+          "id": "prompt-7-3",
+          "text": "Reactive germinal centre"
+        },
+        {
+          "id": "prompt-7-4",
+          "text": "Follicular hyperplasia"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-7-1",
+          "text": "Reactive acute nodal inflammation whose morphology is not specific to one cause."
+        },
+        {
+          "id": "choice-7-2",
+          "text": "Neutrophil-rich inflammation that may form pus or an abscess."
+        },
+        {
+          "id": "choice-7-3",
+          "text": "Enlarged antigen-stimulated follicular centre with active proliferation."
+        },
+        {
+          "id": "choice-7-4",
+          "text": "B-cell-zone expansion with reactive germinal centres."
+        }
+      ],
+      "correctMatches": {
+        "prompt-7-1": "choice-7-1",
+        "prompt-7-2": "choice-7-2",
+        "prompt-7-3": "choice-7-3",
+        "prompt-7-4": "choice-7-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-match-008",
+      "familyId": "chronic-lymphadenitis-patterns-matching-8",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "chronic-lymphadenitis-patterns",
+      "objectiveId": "chronic-lymphadenitis-patterns-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "chronic-lymphadenitis-patterns",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-8-1",
+          "text": "Paracortical hyperplasia"
+        },
+        {
+          "id": "prompt-8-2",
+          "text": "Sinus histiocytosis"
+        },
+        {
+          "id": "prompt-8-3",
+          "text": "Granulomatous lymphadenitis"
+        },
+        {
+          "id": "prompt-8-4",
+          "text": "Dermatopathic lymphadenopathy"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-8-1",
+          "text": "Expansion of the T-cell zone with activated immunoblasts."
+        },
+        {
+          "id": "choice-8-2",
+          "text": "Prominent distended nodal sinuses containing many macrophages."
+        },
+        {
+          "id": "choice-8-3",
+          "text": "Nodal inflammation dominated by granulomas."
+        },
+        {
+          "id": "choice-8-4",
+          "text": "Reactive nodal pattern associated with chronic skin disease and pigment/lipid-laden cells."
+        }
+      ],
+      "correctMatches": {
+        "prompt-8-1": "choice-8-1",
+        "prompt-8-2": "choice-8-2",
+        "prompt-8-3": "choice-8-3",
+        "prompt-8-4": "choice-8-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-em-001",
+      "familyId": "lymph-system-overview-extended-1",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-system-overview",
+      "objectiveId": "lymph-system-overview-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "lymph-system-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-1-1",
+          "text": "Secondary lymphoid organ"
+        },
+        {
+          "id": "option-1-2",
+          "text": "Tertiary lymphoid tissue"
+        },
+        {
+          "id": "option-1-3",
+          "text": "MALT"
+        },
+        {
+          "id": "option-1-4",
+          "text": "Cortex"
+        },
+        {
+          "id": "option-1-5",
+          "text": "Paracortex"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-1-1",
+          "text": "Site where lymphocytes encounter antigen and undergo antigen-driven activation."
+        },
+        {
+          "id": "stem-1-2",
+          "text": "Acquired lymphoid tissue developing in chronically stimulated non-lymphoid sites."
+        }
+      ],
+      "correctAnswers": {
+        "stem-1-1": "option-1-1",
+        "stem-1-2": "option-1-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-em-002",
+      "familyId": "lymph-node-architecture-extended-2",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-node-architecture",
+      "objectiveId": "lymph-node-architecture-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "lymph-node-architecture",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-2-1",
+          "text": "Medullary cord"
+        },
+        {
+          "id": "option-2-2",
+          "text": "Medullary sinus"
+        },
+        {
+          "id": "option-2-3",
+          "text": "High endothelial venule"
+        },
+        {
+          "id": "option-2-4",
+          "text": "Primary follicle"
+        },
+        {
+          "id": "option-2-5",
+          "text": "Secondary follicle"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-2-1",
+          "text": "Cellular strand containing B cells, plasma cells and macrophages."
+        },
+        {
+          "id": "stem-2-2",
+          "text": "Channel through which filtered lymph flows."
+        }
+      ],
+      "correctAnswers": {
+        "stem-2-1": "option-2-1",
+        "stem-2-2": "option-2-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-em-003",
+      "familyId": "lymph-node-architecture-extended-3",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-node-architecture",
+      "objectiveId": "lymph-node-architecture-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "lymph-node-architecture",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-3-1",
+          "text": "Tingible-body macrophage"
+        },
+        {
+          "id": "option-3-2",
+          "text": "White pulp"
+        },
+        {
+          "id": "option-3-3",
+          "text": "PALS"
+        },
+        {
+          "id": "option-3-4",
+          "text": "Red pulp"
+        },
+        {
+          "id": "option-3-5",
+          "text": "Cord of Billroth"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-3-1",
+          "text": "Germinal-centre macrophage containing phagocytosed nuclear debris."
+        },
+        {
+          "id": "stem-3-2",
+          "text": "Splenic lymphoid tissue surrounding arterial branches."
+        }
+      ],
+      "correctAnswers": {
+        "stem-3-1": "option-3-1",
+        "stem-3-2": "option-3-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-em-004",
+      "familyId": "spleen-thymus-normal-extended-4",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-normal",
+      "objectiveId": "spleen-thymus-normal-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "spleen-thymus-normal",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-4-1",
+          "text": "Stave cell"
+        },
+        {
+          "id": "option-4-2",
+          "text": "Hassall corpuscle"
+        },
+        {
+          "id": "option-4-3",
+          "text": "Positive selection"
+        },
+        {
+          "id": "option-4-4",
+          "text": "Negative selection"
+        },
+        {
+          "id": "option-4-5",
+          "text": "Blood-thymus barrier"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-4-1",
+          "text": "Elongated endothelial cell lining a splenic sinusoid."
+        },
+        {
+          "id": "stem-4-2",
+          "text": "Concentric whorl of degenerating epithelial cells in thymic medulla."
+        }
+      ],
+      "correctAnswers": {
+        "stem-4-1": "option-4-1",
+        "stem-4-2": "option-4-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-em-005",
+      "familyId": "reactive-lymphadenitis-extended-5",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "reactive-lymphadenitis",
+      "objectiveId": "reactive-lymphadenitis-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "reactive-lymphadenitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-5-1",
+          "text": "Lymphadenopathy"
+        },
+        {
+          "id": "option-5-2",
+          "text": "Lymphadenitis"
+        },
+        {
+          "id": "option-5-3",
+          "text": "Acute nonspecific lymphadenitis"
+        },
+        {
+          "id": "option-5-4",
+          "text": "Suppurative inflammation"
+        },
+        {
+          "id": "option-5-5",
+          "text": "Reactive germinal centre"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-5-1",
+          "text": "Enlargement of one or more lymph nodes."
+        },
+        {
+          "id": "stem-5-2",
+          "text": "Inflammation with enlargement of a lymph node."
+        }
+      ],
+      "correctAnswers": {
+        "stem-5-1": "option-5-1",
+        "stem-5-2": "option-5-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-em-006",
+      "familyId": "chronic-lymphadenitis-patterns-extended-6",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "chronic-lymphadenitis-patterns",
+      "objectiveId": "chronic-lymphadenitis-patterns-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "chronic-lymphadenitis-patterns",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-6-1",
+          "text": "Follicular hyperplasia"
+        },
+        {
+          "id": "option-6-2",
+          "text": "Paracortical hyperplasia"
+        },
+        {
+          "id": "option-6-3",
+          "text": "Sinus histiocytosis"
+        },
+        {
+          "id": "option-6-4",
+          "text": "Granulomatous lymphadenitis"
+        },
+        {
+          "id": "option-6-5",
+          "text": "Dermatopathic lymphadenopathy"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-6-1",
+          "text": "B-cell-zone expansion with reactive germinal centres."
+        },
+        {
+          "id": "stem-6-2",
+          "text": "Expansion of the T-cell zone with activated immunoblasts."
+        }
+      ],
+      "correctAnswers": {
+        "stem-6-1": "option-6-1",
+        "stem-6-2": "option-6-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-em-007",
+      "familyId": "chronic-lymphadenitis-patterns-extended-7",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "chronic-lymphadenitis-patterns",
+      "objectiveId": "chronic-lymphadenitis-patterns-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "chronic-lymphadenitis-patterns",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-7-1",
+          "text": "Immunoblast"
+        },
+        {
+          "id": "option-7-2",
+          "text": "Persistent generalised lymphadenopathy"
+        },
+        {
+          "id": "option-7-3",
+          "text": "Regressive follicular hyperplasia"
+        },
+        {
+          "id": "option-7-4",
+          "text": "Follicular involution"
+        },
+        {
+          "id": "option-7-5",
+          "text": "Lymphocyte depletion"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-7-1",
+          "text": "Large activated proliferating lymphoid cell."
+        },
+        {
+          "id": "stem-7-2",
+          "text": "Sustained enlargement of multiple nodal groups."
+        }
+      ],
+      "correctAnswers": {
+        "stem-7-1": "option-7-1",
+        "stem-7-2": "option-7-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-hot-001",
+      "familyId": "lymph-node-zones-cortex",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-system-overview",
+      "objectiveId": "lymph-system-overview-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Cortex on the answer-neutral diagram.",
+      "explanation": "The correct region is Cortex.",
+      "noteAnchor": "lymph-system-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/lymph-node-zones.svg",
+        "alt": "Lymph-node zones and lymph flow",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "cortex",
+          "label": "Cortex",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.1,
+          "y": 0.14,
+          "width": 0.8,
+          "height": 0.18
+        },
+        {
+          "id": "paracortex",
+          "label": "Paracortex",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.16,
+          "y": 0.35,
+          "width": 0.68,
+          "height": 0.18
+        },
+        {
+          "id": "medulla",
+          "label": "Medulla",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.23,
+          "y": 0.57,
+          "width": 0.54,
+          "height": 0.2
+        },
+        {
+          "id": "hilum",
+          "label": "Hilum/efferent region",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.42,
+          "y": 0.8,
+          "width": 0.16,
+          "height": 0.1
+        }
+      ],
+      "correctRegionIds": [
+        "cortex"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-hot-002",
+      "familyId": "lymph-node-zones-paracortex",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-node-architecture",
+      "objectiveId": "lymph-node-architecture-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Paracortex on the answer-neutral diagram.",
+      "explanation": "The correct region is Paracortex.",
+      "noteAnchor": "lymph-node-architecture",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/lymph-node-zones.svg",
+        "alt": "Lymph-node zones and lymph flow",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "cortex",
+          "label": "Cortex",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.1,
+          "y": 0.14,
+          "width": 0.8,
+          "height": 0.18
+        },
+        {
+          "id": "paracortex",
+          "label": "Paracortex",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.16,
+          "y": 0.35,
+          "width": 0.68,
+          "height": 0.18
+        },
+        {
+          "id": "medulla",
+          "label": "Medulla",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.23,
+          "y": 0.57,
+          "width": 0.54,
+          "height": 0.2
+        },
+        {
+          "id": "hilum",
+          "label": "Hilum/efferent region",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.42,
+          "y": 0.8,
+          "width": 0.16,
+          "height": 0.1
+        }
+      ],
+      "correctRegionIds": [
+        "paracortex"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-hot-003",
+      "familyId": "spleen-pulp-map-white-pulp",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-normal",
+      "objectiveId": "spleen-thymus-normal-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as White pulp on the answer-neutral diagram.",
+      "explanation": "The correct region is White pulp.",
+      "noteAnchor": "spleen-thymus-normal",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/spleen-pulp-map.svg",
+        "alt": "Spleen white pulp, marginal zone and red pulp",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "white-pulp",
+          "label": "White pulp",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.22,
+          "y": 0.22,
+          "width": 0.24,
+          "height": 0.28
+        },
+        {
+          "id": "marginal-zone",
+          "label": "Marginal zone",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.18,
+          "y": 0.18,
+          "width": 0.32,
+          "height": 0.36
+        },
+        {
+          "id": "red-pulp",
+          "label": "Red pulp",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.56,
+          "y": 0.18,
+          "width": 0.3,
+          "height": 0.58
+        }
+      ],
+      "correctRegionIds": [
+        "white-pulp"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-hot-004",
+      "familyId": "thymus-lobule-map-cortex",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "reactive-lymphadenitis",
+      "objectiveId": "reactive-lymphadenitis-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Cortex on the answer-neutral diagram.",
+      "explanation": "The correct region is Cortex.",
+      "noteAnchor": "reactive-lymphadenitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/thymus-lobule-map.svg",
+        "alt": "Thymic cortex, medulla and Hassall corpuscle",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "cortex",
+          "label": "Cortex",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.12,
+          "y": 0.16,
+          "width": 0.76,
+          "height": 0.24
+        },
+        {
+          "id": "medulla",
+          "label": "Medulla",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.23,
+          "y": 0.46,
+          "width": 0.54,
+          "height": 0.34
+        },
+        {
+          "id": "hassall-corpuscle",
+          "label": "Hassall corpuscle",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.45,
+          "y": 0.57,
+          "width": 0.12,
+          "height": 0.12
+        }
+      ],
+      "correctRegionIds": [
+        "cortex"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-hot-005",
+      "familyId": "lymphoma-pattern-map-contiguous",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "chronic-lymphadenitis-patterns",
+      "objectiveId": "chronic-lymphadenitis-patterns-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Contiguous nodal spread on the answer-neutral diagram.",
+      "explanation": "The correct region is Contiguous nodal spread.",
+      "noteAnchor": "chronic-lymphadenitis-patterns",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/lymphoma-pattern-map.svg",
+        "alt": "Hodgkin, non-Hodgkin and Burkitt patterns",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "contiguous",
+          "label": "Contiguous nodal spread",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.05,
+          "y": 0.18,
+          "width": 0.26,
+          "height": 0.6
+        },
+        {
+          "id": "extranodal",
+          "label": "Haphazard/extranodal spread",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.37,
+          "y": 0.18,
+          "width": 0.26,
+          "height": 0.6
+        },
+        {
+          "id": "starry-sky",
+          "label": "Starry-sky morphology",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.69,
+          "y": 0.18,
+          "width": 0.26,
+          "height": 0.6
+        }
+      ],
+      "correctRegionIds": [
+        "contiguous"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-label-001",
+      "familyId": "lymph-node-zones-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "reactive-lymphadenitis",
+      "objectiveId": "reactive-lymphadenitis-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "reactive-lymphadenitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/lymph-node-zones.svg",
+        "alt": "Lymph-node zones and lymph flow",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-1-1",
+          "label": "Target 1",
+          "x": 0.5,
+          "y": 0.23
+        },
+        {
+          "id": "target-1-2",
+          "label": "Target 2",
+          "x": 0.5,
+          "y": 0.43999999999999995
+        },
+        {
+          "id": "target-1-3",
+          "label": "Target 3",
+          "x": 0.5,
+          "y": 0.6699999999999999
+        },
+        {
+          "id": "target-1-4",
+          "label": "Target 4",
+          "x": 0.5,
+          "y": 0.8500000000000001
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-1-1",
+          "text": "Cortex"
+        },
+        {
+          "id": "label-1-2",
+          "text": "Paracortex"
+        },
+        {
+          "id": "label-1-3",
+          "text": "Medulla"
+        },
+        {
+          "id": "label-1-4",
+          "text": "Hilum/efferent region"
+        }
+      ],
+      "correctLabels": {
+        "target-1-1": "label-1-1",
+        "target-1-2": "label-1-2",
+        "target-1-3": "label-1-3",
+        "target-1-4": "label-1-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-label-002",
+      "familyId": "spleen-pulp-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "chronic-lymphadenitis-patterns",
+      "objectiveId": "chronic-lymphadenitis-patterns-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "chronic-lymphadenitis-patterns",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/spleen-pulp-map.svg",
+        "alt": "Spleen white pulp, marginal zone and red pulp",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-2-1",
+          "label": "Target 1",
+          "x": 0.33999999999999997,
+          "y": 0.36
+        },
+        {
+          "id": "target-2-2",
+          "label": "Target 2",
+          "x": 0.33999999999999997,
+          "y": 0.36
+        },
+        {
+          "id": "target-2-3",
+          "label": "Target 3",
+          "x": 0.7100000000000001,
+          "y": 0.47
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-2-1",
+          "text": "White pulp"
+        },
+        {
+          "id": "label-2-2",
+          "text": "Marginal zone"
+        },
+        {
+          "id": "label-2-3",
+          "text": "Red pulp"
+        }
+      ],
+      "correctLabels": {
+        "target-2-1": "label-2-1",
+        "target-2-2": "label-2-2",
+        "target-2-3": "label-2-3"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-label-003",
+      "familyId": "thymus-lobule-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "hiv-lymphadenopathy",
+      "objectiveId": "hiv-lymphadenopathy-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "hiv-lymphadenopathy",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/thymus-lobule-map.svg",
+        "alt": "Thymic cortex, medulla and Hassall corpuscle",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-3-1",
+          "label": "Target 1",
+          "x": 0.5,
+          "y": 0.28
+        },
+        {
+          "id": "target-3-2",
+          "label": "Target 2",
+          "x": 0.5,
+          "y": 0.63
+        },
+        {
+          "id": "target-3-3",
+          "label": "Target 3",
+          "x": 0.51,
+          "y": 0.6299999999999999
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-3-1",
+          "text": "Cortex"
+        },
+        {
+          "id": "label-3-2",
+          "text": "Medulla"
+        },
+        {
+          "id": "label-3-3",
+          "text": "Hassall corpuscle"
+        }
+      ],
+      "correctLabels": {
+        "target-3-1": "label-3-1",
+        "target-3-2": "label-3-2",
+        "target-3-3": "label-3-3"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-label-004",
+      "familyId": "lymphoma-pattern-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "hodgkin-lymphoma",
+      "objectiveId": "hodgkin-lymphoma-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "hodgkin-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/lymphoma-pattern-map.svg",
+        "alt": "Hodgkin, non-Hodgkin and Burkitt patterns",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-4-1",
+          "label": "Target 1",
+          "x": 0.18,
+          "y": 0.48
+        },
+        {
+          "id": "target-4-2",
+          "label": "Target 2",
+          "x": 0.5,
+          "y": 0.48
+        },
+        {
+          "id": "target-4-3",
+          "label": "Target 3",
+          "x": 0.82,
+          "y": 0.48
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-4-1",
+          "text": "Contiguous nodal spread"
+        },
+        {
+          "id": "label-4-2",
+          "text": "Haphazard/extranodal spread"
+        },
+        {
+          "id": "label-4-3",
+          "text": "Starry-sky morphology"
+        }
+      ],
+      "correctLabels": {
+        "target-4-1": "label-4-1",
+        "target-4-2": "label-4-2",
+        "target-4-3": "label-4-3"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sa-001",
+      "familyId": "primary-lymphoid-organ-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "lymph-system-overview",
+      "objectiveId": "lymph-system-overview-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "foundation",
+      "stem": "Give the lecture term for this description: Site where lymphocytes are produced or mature, represented in the lecture by bone marrow and thymus.",
+      "explanation": "Primary lymphoid organ",
+      "noteAnchor": "lymph-system-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Primary lymphoid organ",
+        "primary lymphoid organ"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sa-002",
+      "familyId": "blood-thymus-barrier-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-normal",
+      "objectiveId": "spleen-thymus-normal-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "foundation",
+      "stem": "Give the lecture term for this description: Cortical barrier limiting developing thymocyte exposure to circulating antigen.",
+      "explanation": "Blood-thymus barrier",
+      "noteAnchor": "spleen-thymus-normal",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Blood-thymus barrier",
+        "blood thymus barrier"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sa-003",
+      "familyId": "lacunar-cell-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "hodgkin-lymphoma",
+      "objectiveId": "hodgkin-lymphoma-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "intermediate",
+      "stem": "Give the lecture term for this description: Reed–Sternberg variant associated with an artefactual clear space around the cell.",
+      "explanation": "Lacunar cell",
+      "noteAnchor": "hodgkin-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Lacunar cell",
+        "lacunar cell"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-sa-004",
+      "familyId": "thymic-carcinoma-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-disorders",
+      "objectiveId": "spleen-thymus-disorders-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "intermediate",
+      "stem": "Give the lecture term for this description: Cytologically and biologically malignant thymic epithelial tumour in the source classification.",
+      "explanation": "Thymic carcinoma",
+      "noteAnchor": "spleen-thymus-disorders",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Thymic carcinoma",
+        "thymic carcinoma"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-open-001",
+      "familyId": "lymphoreticular-pathology-synthesis-1",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "spleen-thymus-disorders",
+      "objectiveId": "spleen-thymus-disorders-apply",
+      "format": "open_response",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "create",
+      "difficulty": "advanced",
+      "stem": "A patient has persistent lymph-node enlargement. Build a source-based framework that distinguishes a reactive node from Hodgkin lymphoma, non-Hodgkin lymphoma and Burkitt lymphoma.",
+      "explanation": "A strong answer follows the rubric and stays within the supplied lecture evidence.",
+      "noteAnchor": "spleen-thymus-disorders",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 900,
+      "sampleAnswer": "Organise the answer by normal structure, mechanism, morphology, presentation, complications and explicit source limits.",
+      "rubric": [
+        "Use normal nodal architecture as the baseline.",
+        "Compare reactive follicular, paracortical and sinus patterns.",
+        "State the defining Hodgkin/Reed–Sternberg pattern and contiguous spread.",
+        "Contrast non-Hodgkin haphazard/extranodal/leukaemic behaviour.",
+        "Include Burkitt MYC, clinical distribution and starry-sky morphology.",
+        "Identify source ambiguities rather than silently correcting them."
+      ],
+      "autoGraded": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-lymph-open-002",
+      "familyId": "lymphoreticular-pathology-synthesis-2",
+      "courseId": "systemic-pathology",
+      "moduleId": "lymphoreticular-pathology",
+      "sectionId": "burkitt-lymphoma",
+      "objectiveId": "burkitt-lymphoma-apply",
+      "format": "open_response",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "create",
+      "difficulty": "advanced",
+      "stem": "Explain how the normal spleen and thymus support immune function, then relate their structure to hypersplenism, thymic hyperplasia and thymoma.",
+      "explanation": "A strong answer follows the rubric and stays within the supplied lecture evidence.",
+      "noteAnchor": "burkitt-lymphoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "lymphoreticular-pathology-lecture",
+          "title": "Lymphoreticular pathology",
+          "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 900,
+      "sampleAnswer": "Organise the answer by normal structure, mechanism, morphology, presentation, complications and explicit source limits.",
+      "rubric": [
+        "Describe white pulp, red pulp, marginal zone and filtration.",
+        "Describe thymic cortex, medulla, selection and blood-thymus barrier.",
+        "Explain the mechanism and blood-count consequences of hypersplenism.",
+        "Describe follicular hyperplasia associations and thymoma categories in the lecture.",
+        "Preserve the source classification boundary."
+      ],
+      "autoGraded": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "lymphoreticular-pathology-lecture",
+      "title": "Lymphoreticular pathology",
+      "locator": "Slides 1–73: lymphoid organs, lymph-node/spleen/thymus anatomy, reactive lymphadenitis, HIV lymphadenopathy, Hodgkin and non-Hodgkin lymphomas, Burkitt lymphoma, splenic and thymic disorders.",
+      "kind": "lecture"
+    }
+  ],
+  "generatedAt": "2026-08-10T00:00:00Z"
+}

@@ -1,0 +1,10 @@
+{
+  "courseId": "systemic-pathology",
+  "moduleId": "lymphoreticular-pathology",
+  "experienceId": "lymphoreticular-pathology-extension",
+  "routeSegment": "lymphoreticular-pathology-practice",
+  "flagName": "NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_EXPANSION",
+  "defaultEnabled": false,
+  "automaticBlueprintId": "lymphoreticular-pathology-practice-50-v1",
+  "writtenBlueprintId": "lymphoreticular-pathology-written-v1"
+}

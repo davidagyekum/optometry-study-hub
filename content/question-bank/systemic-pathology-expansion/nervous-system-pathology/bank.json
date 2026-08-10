@@ -1,0 +1,4929 @@
+{
+  "schemaVersion": 1,
+  "id": "nervous-system-pathology-extension-bank",
+  "title": "Systemic Pathology expansion: Pathology of the Nervous System candidate bank",
+  "courseIds": [
+    "systemic-pathology"
+  ],
+  "objectives": [
+    {
+      "schemaVersion": 1,
+      "id": "cns-supporting-cells-meninges-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-supporting-cells-meninges",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Supporting cells and meningeal context.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "cns-supporting-cells-meninges",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "cns-supporting-cells-meninges-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-supporting-cells-meninges",
+      "statement": "Apply the lecture evidence in Supporting cells and meningeal context to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "cns-supporting-cells-meninges",
+        "application"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "hydrocephalus-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "hydrocephalus",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Hydrocephalus.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "hydrocephalus",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "hydrocephalus-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "hydrocephalus",
+      "statement": "Apply the lecture evidence in Hydrocephalus to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "hydrocephalus",
+        "application"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "cns-infection-routes-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-infection-routes",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Routes and patterns of CNS infection.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "cns-infection-routes",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "cns-infection-routes-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-infection-routes",
+      "statement": "Apply the lecture evidence in Routes and patterns of CNS infection to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "cns-infection-routes",
+        "application"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "meningitis-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "meningitis",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Acute and chronic meningitis.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "meningitis",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "meningitis-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "meningitis",
+      "statement": "Apply the lecture evidence in Acute and chronic meningitis to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "meningitis",
+        "application"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "encephalitis-brain-abscess-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "encephalitis-brain-abscess",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Parenchymal infection and brain abscess.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "encephalitis-brain-abscess",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "encephalitis-brain-abscess-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "encephalitis-brain-abscess",
+      "statement": "Apply the lecture evidence in Parenchymal infection and brain abscess to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "encephalitis-brain-abscess",
+        "application"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "cerebrovascular-disease-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cerebrovascular-disease",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Ischaemic cerebrovascular disease.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "cerebrovascular-disease",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "cerebrovascular-disease-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cerebrovascular-disease",
+      "statement": "Apply the lecture evidence in Ischaemic cerebrovascular disease to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "cerebrovascular-disease",
+        "application"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "intracranial-haemorrhage-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "intracranial-haemorrhage",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Spontaneous intracranial haemorrhage.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "intracranial-haemorrhage",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "intracranial-haemorrhage-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "intracranial-haemorrhage",
+      "statement": "Apply the lecture evidence in Spontaneous intracranial haemorrhage to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "intracranial-haemorrhage",
+        "application"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "traumatic-brain-injury-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "traumatic-brain-injury",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Traumatic haemorrhage and parenchymal injury.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "traumatic-brain-injury",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "traumatic-brain-injury-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "traumatic-brain-injury",
+      "statement": "Apply the lecture evidence in Traumatic haemorrhage and parenchymal injury to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "traumatic-brain-injury",
+        "application"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "gliomas-medulloblastoma-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "gliomas-medulloblastoma",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Gliomas and medulloblastoma.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "gliomas-medulloblastoma",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "gliomas-medulloblastoma-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "gliomas-medulloblastoma",
+      "statement": "Apply the lecture evidence in Gliomas and medulloblastoma to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "gliomas-medulloblastoma",
+        "application"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "other-cns-tumours-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "other-cns-tumours",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Other primary and metastatic CNS tumours.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "other-cns-tumours",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "other-cns-tumours-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "other-cns-tumours",
+      "statement": "Apply the lecture evidence in Other primary and metastatic CNS tumours to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "nervous-system-pathology",
+        "other-cns-tumours",
+        "application"
+      ],
+      "sourceIds": [
+        "nervous-system-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-001",
+      "familyId": "astrocyte",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-supporting-cells-meninges",
+      "objectiveId": "cns-supporting-cells-meninges-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Astrocyte?",
+      "explanation": "CNS supporting cell named in the introductory slides and linked later to astrocytic gliomas.",
+      "noteAnchor": "cns-supporting-cells-meninges",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o1-1-laceration",
+          "text": "Tearing and fragmentation of brain tissue after trauma."
+        },
+        {
+          "id": "o1-2-berry-aneurysm",
+          "text": "Saccular aneurysm arising at an intracranial arterial bifurcation."
+        },
+        {
+          "id": "o1-3-haemorrhagic-diathesis",
+          "text": "Bleeding tendency capable of producing mixed intracranial haemorrhage."
+        },
+        {
+          "id": "o1-4-astrocyte",
+          "text": "CNS supporting cell named in the introductory slides and linked later to astrocytic gliomas.",
+          "rationale": "Correct: CNS supporting cell named in the introductory slides and linked later to astrocytic gliomas."
+        }
+      ],
+      "correctOptionId": "o1-4-astrocyte"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-002",
+      "familyId": "ependymal-cell",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-supporting-cells-meninges",
+      "objectiveId": "cns-supporting-cells-meninges-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Ependymal cell?",
+      "explanation": "Cell lining the ventricular system and linked later to ependymoma.",
+      "noteAnchor": "cns-supporting-cells-meninges",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o2-1-tuberculous-meningitis",
+          "text": "Chronic bacterial meningitis with lymphocytic CSF and possible ZN-positive bacilli."
+        },
+        {
+          "id": "o2-2-ependymoma",
+          "text": "Tumour derived from ependymal cells."
+        },
+        {
+          "id": "o2-3-ependymal-cell",
+          "text": "Cell lining the ventricular system and linked later to ependymoma.",
+          "rationale": "Correct: Cell lining the ventricular system and linked later to ependymoma."
+        },
+        {
+          "id": "o2-4-concussion",
+          "text": "Transient neurologic dysfunction after closed head injury without major gross lesion."
+        }
+      ],
+      "correctOptionId": "o2-3-ependymal-cell"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-003",
+      "familyId": "hydrocephalus",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "hydrocephalus",
+      "objectiveId": "hydrocephalus-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Hydrocephalus?",
+      "explanation": "Excess CSF volume associated with ventricular enlargement and usually raised pressure.",
+      "noteAnchor": "hydrocephalus",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o3-1-hydrocephalus",
+          "text": "Excess CSF volume associated with ventricular enlargement and usually raised pressure.",
+          "rationale": "Correct: Excess CSF volume associated with ventricular enlargement and usually raised pressure."
+        },
+        {
+          "id": "o3-2-acute-pyogenic-meningitis",
+          "text": "Neutrophil-rich bacterial infection of pia-arachnoid and subarachnoid CSF."
+        },
+        {
+          "id": "o3-3-germinoma",
+          "text": "Intracranial germ-cell tumour analogous to seminoma/dysgerminoma."
+        },
+        {
+          "id": "o3-4-global-hypoxic-ischaemic-enc",
+          "text": "Diffuse brain injury from generalised reduction in blood flow or oxygenation."
+        }
+      ],
+      "correctOptionId": "o3-1-hydrocephalus"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-004",
+      "familyId": "communicating-hydrocephalus",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "hydrocephalus",
+      "objectiveId": "hydrocephalus-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Communicating hydrocephalus?",
+      "explanation": "Ventricular enlargement with continued communication between ventricular and spinal CSF spaces.",
+      "noteAnchor": "hydrocephalus",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o4-1-astrocyte",
+          "text": "CNS supporting cell named in the introductory slides and linked later to astrocytic gliomas."
+        },
+        {
+          "id": "o4-2-haemorrhagic-diathesis",
+          "text": "Bleeding tendency capable of producing mixed intracranial haemorrhage."
+        },
+        {
+          "id": "o4-3-communicating-hydrocephalus",
+          "text": "Ventricular enlargement with continued communication between ventricular and spinal CSF spaces.",
+          "rationale": "Correct: Ventricular enlargement with continued communication between ventricular and spinal CSF spaces."
+        },
+        {
+          "id": "o4-4-subarachnoid-haemorrhage",
+          "text": "Bleeding into subarachnoid space, commonly after aneurysm rupture."
+        }
+      ],
+      "correctOptionId": "o4-3-communicating-hydrocephalus"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-005",
+      "familyId": "secondary-hydrocephalus",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "hydrocephalus",
+      "objectiveId": "hydrocephalus-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Secondary hydrocephalus?",
+      "explanation": "Compensatory CSF enlargement after loss of brain tissue in the lecture.",
+      "noteAnchor": "hydrocephalus",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o5-1-secondary-hydrocephalus",
+          "text": "Compensatory CSF enlargement after loss of brain tissue in the lecture.",
+          "rationale": "Correct: Compensatory CSF enlargement after loss of brain tissue in the lecture."
+        },
+        {
+          "id": "o5-2-leptomeningitis",
+          "text": "Inflammation involving pia and arachnoid."
+        },
+        {
+          "id": "o5-3-intracerebral-haemorrhage",
+          "text": "Bleeding into brain parenchyma, commonly hypertensive."
+        },
+        {
+          "id": "o5-4-fibrin-web",
+          "text": "Web-like clot that may form when chronic-meningitis CSF stands."
+        }
+      ],
+      "correctOptionId": "o5-1-secondary-hydrocephalus"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-006",
+      "familyId": "direct-implantation",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-infection-routes",
+      "objectiveId": "cns-infection-routes-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Direct implantation?",
+      "explanation": "Introduction of organisms after trauma or a structural defect.",
+      "noteAnchor": "cns-infection-routes",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o6-1-diffuse-axonal-injury",
+          "text": "Severe traumatic axonal injury mentioned as a complication of concussion."
+        },
+        {
+          "id": "o6-2-ependymal-cell",
+          "text": "Cell lining the ventricular system and linked later to ependymoma."
+        },
+        {
+          "id": "o6-3-direct-implantation",
+          "text": "Introduction of organisms after trauma or a structural defect.",
+          "rationale": "Correct: Introduction of organisms after trauma or a structural defect."
+        },
+        {
+          "id": "o6-4-secondary-hydrocephalus",
+          "text": "Compensatory CSF enlargement after loss of brain tissue in the lecture."
+        }
+      ],
+      "correctOptionId": "o6-3-direct-implantation"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-007",
+      "familyId": "pachymeningitis",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-infection-routes",
+      "objectiveId": "cns-infection-routes-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Pachymeningitis?",
+      "explanation": "Inflammation involving dura mater.",
+      "noteAnchor": "cns-infection-routes",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o7-1-global-hypoxic-ischaemic-enc",
+          "text": "Diffuse brain injury from generalised reduction in blood flow or oxygenation."
+        },
+        {
+          "id": "o7-2-laceration",
+          "text": "Tearing and fragmentation of brain tissue after trauma."
+        },
+        {
+          "id": "o7-3-pachymeningitis",
+          "text": "Inflammation involving dura mater.",
+          "rationale": "Correct: Inflammation involving dura mater."
+        },
+        {
+          "id": "o7-4-neurosyphilis",
+          "text": "Parenchymal nervous-system involvement by syphilis listed in the lecture."
+        }
+      ],
+      "correctOptionId": "o7-3-pachymeningitis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-008",
+      "familyId": "encephalitis",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-infection-routes",
+      "objectiveId": "cns-infection-routes-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Encephalitis?",
+      "explanation": "Inflammation or infection of brain parenchyma.",
+      "noteAnchor": "cns-infection-routes",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o8-1-encephalitis",
+          "text": "Inflammation or infection of brain parenchyma.",
+          "rationale": "Correct: Inflammation or infection of brain parenchyma."
+        },
+        {
+          "id": "o8-2-fibrin-web",
+          "text": "Web-like clot that may form when chronic-meningitis CSF stands."
+        },
+        {
+          "id": "o8-3-subarachnoid-haemorrhage",
+          "text": "Bleeding into subarachnoid space, commonly after aneurysm rupture."
+        },
+        {
+          "id": "o8-4-oligodendroglioma",
+          "text": "Glioma derived from oligodendroglial lineage."
+        }
+      ],
+      "correctOptionId": "o8-1-encephalitis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-009",
+      "familyId": "aseptic-meningitis",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "meningitis",
+      "objectiveId": "meningitis-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Aseptic meningitis?",
+      "explanation": "Acute lymphocytic meningitis, commonly viral, with sterile bacterial culture.",
+      "noteAnchor": "meningitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o9-1-glioma",
+          "text": "Neuroectodermal tumour arising from CNS supporting-cell lineages."
+        },
+        {
+          "id": "o9-2-aseptic-meningitis",
+          "text": "Acute lymphocytic meningitis, commonly viral, with sterile bacterial culture.",
+          "rationale": "Correct: Acute lymphocytic meningitis, commonly viral, with sterile bacterial culture."
+        },
+        {
+          "id": "o9-3-non-communicating-hydrocepha",
+          "text": "Ventricular obstruction preventing CSF passage to subarachnoid space."
+        },
+        {
+          "id": "o9-4-glioblastoma-multiforme",
+          "text": "Poorly differentiated high-grade astrocytic tumour named in the lecture."
+        }
+      ],
+      "correctOptionId": "o9-2-aseptic-meningitis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-010",
+      "familyId": "fibrin-web",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "meningitis",
+      "objectiveId": "meningitis-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Fibrin web?",
+      "explanation": "Web-like clot that may form when chronic-meningitis CSF stands.",
+      "noteAnchor": "meningitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o10-1-fibrin-web",
+          "text": "Web-like clot that may form when chronic-meningitis CSF stands.",
+          "rationale": "Correct: Web-like clot that may form when chronic-meningitis CSF stands."
+        },
+        {
+          "id": "o10-2-parasagittal",
+          "text": "Location adjacent to falx and major venous sinuses."
+        },
+        {
+          "id": "o10-3-hydrocephalus",
+          "text": "Excess CSF volume associated with ventricular enlargement and usually raised pressure."
+        },
+        {
+          "id": "o10-4-aqueduct-stenosis",
+          "text": "Congenital narrowing causing obstructive hydrocephalus."
+        }
+      ],
+      "correctOptionId": "o10-1-fibrin-web"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-011",
+      "familyId": "cerebritis",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "encephalitis-brain-abscess",
+      "objectiveId": "encephalitis-brain-abscess-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Cerebritis?",
+      "explanation": "Bacterial inflammation of brain parenchyma that may precede abscess.",
+      "noteAnchor": "encephalitis-brain-abscess",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o11-1-meningioma",
+          "text": "Usually benign tumour arising from arachnoid cap cells."
+        },
+        {
+          "id": "o11-2-cerebritis",
+          "text": "Bacterial inflammation of brain parenchyma that may precede abscess.",
+          "rationale": "Correct: Bacterial inflammation of brain parenchyma that may precede abscess."
+        },
+        {
+          "id": "o11-3-microaneurysm",
+          "text": "Small-vessel aneurysmal dilation associated with hypertensive haemorrhage in the source."
+        },
+        {
+          "id": "o11-4-aqueduct-stenosis",
+          "text": "Congenital narrowing causing obstructive hydrocephalus."
+        }
+      ],
+      "correctOptionId": "o11-2-cerebritis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-012",
+      "familyId": "liquefactive-necrosis",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "encephalitis-brain-abscess",
+      "objectiveId": "encephalitis-brain-abscess-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Liquefactive necrosis?",
+      "explanation": "Tissue digestion producing a liquid necrotic centre.",
+      "noteAnchor": "encephalitis-brain-abscess",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o12-1-intracerebral-haemorrhage",
+          "text": "Bleeding into brain parenchyma, commonly hypertensive."
+        },
+        {
+          "id": "o12-2-liquefactive-necrosis",
+          "text": "Tissue digestion producing a liquid necrotic centre.",
+          "rationale": "Correct: Tissue digestion producing a liquid necrotic centre."
+        },
+        {
+          "id": "o12-3-encephalitis",
+          "text": "Inflammation or infection of brain parenchyma."
+        },
+        {
+          "id": "o12-4-subdural-haematoma",
+          "text": "Venous blood collection associated with torn bridging veins."
+        }
+      ],
+      "correctOptionId": "o12-2-liquefactive-necrosis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-013",
+      "familyId": "global-hypoxic-ischaemic-encephalopathy",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cerebrovascular-disease",
+      "objectiveId": "cerebrovascular-disease-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Global hypoxic-ischaemic encephalopathy?",
+      "explanation": "Diffuse brain injury from generalised reduction in blood flow or oxygenation.",
+      "noteAnchor": "cerebrovascular-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o13-1-global-hypoxic-ischaemic-enc",
+          "text": "Diffuse brain injury from generalised reduction in blood flow or oxygenation.",
+          "rationale": "Correct: Diffuse brain injury from generalised reduction in blood flow or oxygenation."
+        },
+        {
+          "id": "o13-2-oligodendrocyte",
+          "text": "CNS supporting cell linked later to oligodendroglioma."
+        },
+        {
+          "id": "o13-3-epidural-haematoma",
+          "text": "Arterial blood collection between skull and dura, commonly from middle meningeal artery."
+        },
+        {
+          "id": "o13-4-meningioma",
+          "text": "Usually benign tumour arising from arachnoid cap cells."
+        }
+      ],
+      "correctOptionId": "o13-1-global-hypoxic-ischaemic-enc"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-014",
+      "familyId": "stroke",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cerebrovascular-disease",
+      "objectiveId": "cerebrovascular-disease-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Stroke?",
+      "explanation": "Focal neurologic deficit associated with cerebrovascular injury.",
+      "noteAnchor": "cerebrovascular-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o14-1-stroke",
+          "text": "Focal neurologic deficit associated with cerebrovascular injury.",
+          "rationale": "Correct: Focal neurologic deficit associated with cerebrovascular injury."
+        },
+        {
+          "id": "o14-2-primary-cns-lymphoma",
+          "text": "Lymphoma arising primarily in CNS, associated with immunosuppression in the lecture."
+        },
+        {
+          "id": "o14-3-haemangioblastoma",
+          "text": "Rare intracranial tumour of uncertain origin highlighted in young adults."
+        },
+        {
+          "id": "o14-4-diffuse-axonal-injury",
+          "text": "Severe traumatic axonal injury mentioned as a complication of concussion."
+        }
+      ],
+      "correctOptionId": "o14-1-stroke"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-015",
+      "familyId": "venous-infarction",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cerebrovascular-disease",
+      "objectiveId": "cerebrovascular-disease-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Venous infarction?",
+      "explanation": "Infarction produced by obstruction of cerebral venous drainage.",
+      "noteAnchor": "cerebrovascular-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o15-1-aseptic-meningitis",
+          "text": "Acute lymphocytic meningitis, commonly viral, with sterile bacterial culture."
+        },
+        {
+          "id": "o15-2-subdural-haematoma",
+          "text": "Venous blood collection associated with torn bridging veins."
+        },
+        {
+          "id": "o15-3-venous-infarction",
+          "text": "Infarction produced by obstruction of cerebral venous drainage.",
+          "rationale": "Correct: Infarction produced by obstruction of cerebral venous drainage."
+        },
+        {
+          "id": "o15-4-encephalitis",
+          "text": "Inflammation or infection of brain parenchyma."
+        }
+      ],
+      "correctOptionId": "o15-3-venous-infarction"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-016",
+      "familyId": "subarachnoid-haemorrhage",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "intracranial-haemorrhage",
+      "objectiveId": "intracranial-haemorrhage-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Subarachnoid haemorrhage?",
+      "explanation": "Bleeding into subarachnoid space, commonly after aneurysm rupture.",
+      "noteAnchor": "intracranial-haemorrhage",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o16-1-parasagittal",
+          "text": "Location adjacent to falx and major venous sinuses."
+        },
+        {
+          "id": "o16-2-subarachnoid-haemorrhage",
+          "text": "Bleeding into subarachnoid space, commonly after aneurysm rupture.",
+          "rationale": "Correct: Bleeding into subarachnoid space, commonly after aneurysm rupture."
+        },
+        {
+          "id": "o16-3-brain-abscess",
+          "text": "Localised pus-filled area of liquefactive necrosis in brain."
+        },
+        {
+          "id": "o16-4-meningioma",
+          "text": "Usually benign tumour arising from arachnoid cap cells."
+        }
+      ],
+      "correctOptionId": "o16-2-subarachnoid-haemorrhage"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-017",
+      "familyId": "haemorrhagic-diathesis",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "intracranial-haemorrhage",
+      "objectiveId": "intracranial-haemorrhage-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Haemorrhagic diathesis?",
+      "explanation": "Bleeding tendency capable of producing mixed intracranial haemorrhage.",
+      "noteAnchor": "intracranial-haemorrhage",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o17-1-haemorrhagic-diathesis",
+          "text": "Bleeding tendency capable of producing mixed intracranial haemorrhage.",
+          "rationale": "Correct: Bleeding tendency capable of producing mixed intracranial haemorrhage."
+        },
+        {
+          "id": "o17-2-meningioma",
+          "text": "Usually benign tumour arising from arachnoid cap cells."
+        },
+        {
+          "id": "o17-3-germinoma",
+          "text": "Intracranial germ-cell tumour analogous to seminoma/dysgerminoma."
+        },
+        {
+          "id": "o17-4-astrocyte",
+          "text": "CNS supporting cell named in the introductory slides and linked later to astrocytic gliomas."
+        }
+      ],
+      "correctOptionId": "o17-1-haemorrhagic-diathesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-018",
+      "familyId": "subdural-haematoma",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "traumatic-brain-injury",
+      "objectiveId": "traumatic-brain-injury-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Subdural haematoma?",
+      "explanation": "Venous blood collection associated with torn bridging veins.",
+      "noteAnchor": "traumatic-brain-injury",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o18-1-transient-ischaemic-attack",
+          "text": "Transient focal deficit associated with cerebrovascular insufficiency."
+        },
+        {
+          "id": "o18-2-cryptococcal-meningitis",
+          "text": "Chronic fungal meningitis with capsulated organisms demonstrable by India ink or mucicarmine."
+        },
+        {
+          "id": "o18-3-subdural-haematoma",
+          "text": "Venous blood collection associated with torn bridging veins.",
+          "rationale": "Correct: Venous blood collection associated with torn bridging veins."
+        },
+        {
+          "id": "o18-4-parasagittal",
+          "text": "Location adjacent to falx and major venous sinuses."
+        }
+      ],
+      "correctOptionId": "o18-3-subdural-haematoma"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-019",
+      "familyId": "diffuse-axonal-injury",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "traumatic-brain-injury",
+      "objectiveId": "traumatic-brain-injury-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Diffuse axonal injury?",
+      "explanation": "Severe traumatic axonal injury mentioned as a complication of concussion.",
+      "noteAnchor": "traumatic-brain-injury",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o19-1-neurosyphilis",
+          "text": "Parenchymal nervous-system involvement by syphilis listed in the lecture."
+        },
+        {
+          "id": "o19-2-meningioma",
+          "text": "Usually benign tumour arising from arachnoid cap cells."
+        },
+        {
+          "id": "o19-3-csf-pleocytosis",
+          "text": "Increased white cells in cerebrospinal fluid."
+        },
+        {
+          "id": "o19-4-diffuse-axonal-injury",
+          "text": "Severe traumatic axonal injury mentioned as a complication of concussion.",
+          "rationale": "Correct: Severe traumatic axonal injury mentioned as a complication of concussion."
+        }
+      ],
+      "correctOptionId": "o19-4-diffuse-axonal-injury"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-020",
+      "familyId": "glioma",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "gliomas-medulloblastoma",
+      "objectiveId": "gliomas-medulloblastoma-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Glioma?",
+      "explanation": "Neuroectodermal tumour arising from CNS supporting-cell lineages.",
+      "noteAnchor": "gliomas-medulloblastoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o20-1-stroke",
+          "text": "Focal neurologic deficit associated with cerebrovascular injury."
+        },
+        {
+          "id": "o20-2-glioma",
+          "text": "Neuroectodermal tumour arising from CNS supporting-cell lineages.",
+          "rationale": "Correct: Neuroectodermal tumour arising from CNS supporting-cell lineages."
+        },
+        {
+          "id": "o20-3-microaneurysm",
+          "text": "Small-vessel aneurysmal dilation associated with hypertensive haemorrhage in the source."
+        },
+        {
+          "id": "o20-4-contusion",
+          "text": "Focal bruising of brain parenchyma after blunt trauma."
+        }
+      ],
+      "correctOptionId": "o20-2-glioma"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-021",
+      "familyId": "glioblastoma-multiforme",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "gliomas-medulloblastoma",
+      "objectiveId": "gliomas-medulloblastoma-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Glioblastoma multiforme?",
+      "explanation": "Poorly differentiated high-grade astrocytic tumour named in the lecture.",
+      "noteAnchor": "gliomas-medulloblastoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o21-1-neural-spread",
+          "text": "Movement of infection along a nerve."
+        },
+        {
+          "id": "o21-2-glioblastoma-multiforme",
+          "text": "Poorly differentiated high-grade astrocytic tumour named in the lecture.",
+          "rationale": "Correct: Poorly differentiated high-grade astrocytic tumour named in the lecture."
+        },
+        {
+          "id": "o21-3-hydrocephalus",
+          "text": "Excess CSF volume associated with ventricular enlargement and usually raised pressure."
+        },
+        {
+          "id": "o21-4-berry-aneurysm",
+          "text": "Saccular aneurysm arising at an intracranial arterial bifurcation."
+        }
+      ],
+      "correctOptionId": "o21-2-glioblastoma-multiforme"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-022",
+      "familyId": "ependymoma",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "gliomas-medulloblastoma",
+      "objectiveId": "gliomas-medulloblastoma-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes Ependymoma?",
+      "explanation": "Tumour derived from ependymal cells.",
+      "noteAnchor": "gliomas-medulloblastoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o22-1-non-communicating-hydrocepha",
+          "text": "Ventricular obstruction preventing CSF passage to subarachnoid space."
+        },
+        {
+          "id": "o22-2-primary-cns-lymphoma",
+          "text": "Lymphoma arising primarily in CNS, associated with immunosuppression in the lecture."
+        },
+        {
+          "id": "o22-3-cryptococcal-meningitis",
+          "text": "Chronic fungal meningitis with capsulated organisms demonstrable by India ink or mucicarmine."
+        },
+        {
+          "id": "o22-4-ependymoma",
+          "text": "Tumour derived from ependymal cells.",
+          "rationale": "Correct: Tumour derived from ependymal cells."
+        }
+      ],
+      "correctOptionId": "o22-4-ependymoma"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-023",
+      "familyId": "haemangioblastoma",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "other-cns-tumours",
+      "objectiveId": "other-cns-tumours-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes Haemangioblastoma?",
+      "explanation": "Rare intracranial tumour of uncertain origin highlighted in young adults.",
+      "noteAnchor": "other-cns-tumours",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o23-1-secondary-hydrocephalus",
+          "text": "Compensatory CSF enlargement after loss of brain tissue in the lecture."
+        },
+        {
+          "id": "o23-2-leptomeningitis",
+          "text": "Inflammation involving pia and arachnoid."
+        },
+        {
+          "id": "o23-3-intracerebral-haemorrhage",
+          "text": "Bleeding into brain parenchyma, commonly hypertensive."
+        },
+        {
+          "id": "o23-4-haemangioblastoma",
+          "text": "Rare intracranial tumour of uncertain origin highlighted in young adults.",
+          "rationale": "Correct: Rare intracranial tumour of uncertain origin highlighted in young adults."
+        }
+      ],
+      "correctOptionId": "o23-4-haemangioblastoma"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-024",
+      "familyId": "meningioma",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "other-cns-tumours",
+      "objectiveId": "other-cns-tumours-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes Meningioma?",
+      "explanation": "Usually benign tumour arising from arachnoid cap cells.",
+      "noteAnchor": "other-cns-tumours",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o24-1-brain-abscess",
+          "text": "Localised pus-filled area of liquefactive necrosis in brain."
+        },
+        {
+          "id": "o24-2-meningioma",
+          "text": "Usually benign tumour arising from arachnoid cap cells.",
+          "rationale": "Correct: Usually benign tumour arising from arachnoid cap cells."
+        },
+        {
+          "id": "o24-3-dura-mater",
+          "text": "Outer meningeal covering identified by the lecture."
+        },
+        {
+          "id": "o24-4-glioma",
+          "text": "Neuroectodermal tumour arising from CNS supporting-cell lineages."
+        }
+      ],
+      "correctOptionId": "o24-2-meningioma"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sba-025",
+      "familyId": "metastatic-brain-tumour",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "other-cns-tumours",
+      "objectiveId": "other-cns-tumours-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes Metastatic brain tumour?",
+      "explanation": "Secondary CNS tumour spread from a systemic primary.",
+      "noteAnchor": "other-cns-tumours",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o25-1-glioblastoma-multiforme",
+          "text": "Poorly differentiated high-grade astrocytic tumour named in the lecture."
+        },
+        {
+          "id": "o25-2-csf-pleocytosis",
+          "text": "Increased white cells in cerebrospinal fluid."
+        },
+        {
+          "id": "o25-3-non-communicating-hydrocepha",
+          "text": "Ventricular obstruction preventing CSF passage to subarachnoid space."
+        },
+        {
+          "id": "o25-4-metastatic-brain-tumour",
+          "text": "Secondary CNS tumour spread from a systemic primary.",
+          "rationale": "Correct: Secondary CNS tumour spread from a systemic primary."
+        }
+      ],
+      "correctOptionId": "o25-4-metastatic-brain-tumour"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-tf-001",
+      "familyId": "dura-mater-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-supporting-cells-meninges",
+      "objectiveId": "cns-supporting-cells-meninges-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Dura mater is described in the lecture as outer meningeal covering identified by the lecture.",
+      "explanation": "Outer meningeal covering identified by the lecture.",
+      "noteAnchor": "cns-supporting-cells-meninges",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-tf-002",
+      "familyId": "haematogenous-spread-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-infection-routes",
+      "objectiveId": "cns-infection-routes-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Haematogenous spread is described in the lecture as neutrophil-rich bacterial infection of pia-arachnoid and subarachnoid CSF.",
+      "explanation": "False. Haematogenous spread is entry of infection through the bloodstream..",
+      "noteAnchor": "cns-infection-routes",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-tf-003",
+      "familyId": "aseptic-meningitis-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "meningitis",
+      "objectiveId": "meningitis-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Aseptic meningitis is described in the lecture as acute lymphocytic meningitis, commonly viral, with sterile bacterial culture.",
+      "explanation": "Acute lymphocytic meningitis, commonly viral, with sterile bacterial culture.",
+      "noteAnchor": "meningitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-tf-004",
+      "familyId": "liquefactive-necrosis-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "encephalitis-brain-abscess",
+      "objectiveId": "encephalitis-brain-abscess-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Liquefactive necrosis is described in the lecture as infarction produced by obstruction of cerebral venous drainage.",
+      "explanation": "False. Liquefactive necrosis is tissue digestion producing a liquid necrotic centre..",
+      "noteAnchor": "encephalitis-brain-abscess",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-tf-005",
+      "familyId": "intracerebral-haemorrhage-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "intracranial-haemorrhage",
+      "objectiveId": "intracranial-haemorrhage-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Intracerebral haemorrhage is described in the lecture as bleeding into brain parenchyma, commonly hypertensive.",
+      "explanation": "Bleeding into brain parenchyma, commonly hypertensive.",
+      "noteAnchor": "intracranial-haemorrhage",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-tf-006",
+      "familyId": "concussion-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "traumatic-brain-injury",
+      "objectiveId": "traumatic-brain-injury-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Concussion is described in the lecture as glioma derived from oligodendroglial lineage.",
+      "explanation": "False. Concussion is transient neurologic dysfunction after closed head injury without major gross lesion..",
+      "noteAnchor": "traumatic-brain-injury",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-tf-007",
+      "familyId": "ependymoma-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "gliomas-medulloblastoma",
+      "objectiveId": "gliomas-medulloblastoma-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Ependymoma is described in the lecture as tumour derived from ependymal cells.",
+      "explanation": "Tumour derived from ependymal cells.",
+      "noteAnchor": "gliomas-medulloblastoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-tf-008",
+      "familyId": "metastatic-brain-tumour-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "other-cns-tumours",
+      "objectiveId": "other-cns-tumours-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Metastatic brain tumour is described in the lecture as ventricular obstruction preventing CSF passage to subarachnoid space.",
+      "explanation": "False. Metastatic brain tumour is secondary CNS tumour spread from a systemic primary..",
+      "noteAnchor": "other-cns-tumours",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-mr-001",
+      "familyId": "cns-supporting-cells-meninges-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-supporting-cells-meninges",
+      "objectiveId": "cns-supporting-cells-meninges-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Supporting cells and meningeal context.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "cns-supporting-cells-meninges",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr1-1-the-introductory-slides-iden",
+          "text": "The introductory slides identify ependymal cells as a ventricular-lining cell type.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr1-2-local-vascular-obstruction-p",
+          "text": "Local vascular obstruction produces cerebral infarction."
+        },
+        {
+          "id": "mr1-3-the-introductory-slides-iden",
+          "text": "The introductory slides identify oligodendrocytes as a CNS supporting-cell type.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr1-4-acute-pyogenic-meningitis-in",
+          "text": "Acute pyogenic meningitis infects pia-arachnoid and CSF in the subarachnoid space."
+        },
+        {
+          "id": "mr1-5-the-introductory-slides-iden",
+          "text": "The introductory slides identify astrocytes as a CNS supporting-cell type.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr1-1-the-introductory-slides-iden",
+        "mr1-3-the-introductory-slides-iden",
+        "mr1-5-the-introductory-slides-iden"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-mr-002",
+      "familyId": "hydrocephalus-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "hydrocephalus",
+      "objectiveId": "hydrocephalus-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Hydrocephalus.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "hydrocephalus",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr2-1-generalised-reduction-in-blo",
+          "text": "Generalised reduction in blood flow produces global hypoxic-ischaemic encephalopathy."
+        },
+        {
+          "id": "mr2-2-primary-hydrocephalus-result",
+          "text": "Primary hydrocephalus results from actual CSF-volume increase with raised intracranial pressure.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr2-3-hydrocephalus-is-increased-c",
+          "text": "Hydrocephalus is increased CSF volume within the skull with dilatation of the ventricles in most cases.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr2-4-internal-hydrocephalus-refer",
+          "text": "Internal hydrocephalus refers to ventricular dilatation, while external hydrocephalus is a localised subarachnoid CSF collection in the lecture.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr2-5-primary-cns-tumours-are-the-",
+          "text": "Primary CNS tumours are the second commonest cancer group in children under 15 after leukaemia in the source."
+        }
+      ],
+      "correctOptionIds": [
+        "mr2-2-primary-hydrocephalus-result",
+        "mr2-3-hydrocephalus-is-increased-c",
+        "mr2-4-internal-hydrocephalus-refer"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-mr-003",
+      "familyId": "cns-infection-routes-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-infection-routes",
+      "objectiveId": "cns-infection-routes-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Routes and patterns of CNS infection.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "cns-infection-routes",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr3-1-bloodstream-spread-is-usuall",
+          "text": "Bloodstream spread is usually arterial but may be retrograde venous.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr3-2-direct-implantation-may-foll",
+          "text": "Direct implantation may follow skull fracture or defects in bony and meningeal coverings.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr3-3-internal-hydrocephalus-refer",
+          "text": "Internal hydrocephalus refers to ventricular dilatation, while external hydrocephalus is a localised subarachnoid CSF collection in the lecture."
+        },
+        {
+          "id": "mr3-4-local-extension-may-occur-fr",
+          "text": "Local extension may occur from otitis media or frontal and mastoid sinusitis.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr3-5-epidural-haematoma-accumulat",
+          "text": "Epidural haematoma accumulates between skull and dura after skull fracture, most commonly from middle meningeal artery rupture."
+        }
+      ],
+      "correctOptionIds": [
+        "mr3-1-bloodstream-spread-is-usuall",
+        "mr3-2-direct-implantation-may-foll",
+        "mr3-4-local-extension-may-occur-fr"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-mr-004",
+      "familyId": "meningitis-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "meningitis",
+      "objectiveId": "meningitis-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Acute and chronic meningitis.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "meningitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr4-1-the-source-links-e-coli-to-n",
+          "text": "The source links E. coli to neonates, Haemophilus influenzae to infants and children, meningococcus to adolescents/young adults and epidemics, and pneumococcus to extremes of age and trauma.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr4-2-local-vascular-obstruction-p",
+          "text": "Local vascular obstruction produces cerebral infarction."
+        },
+        {
+          "id": "mr4-3-acute-pyogenic-meningitis-in",
+          "text": "Acute pyogenic meningitis infects pia-arachnoid and CSF in the subarachnoid space.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr4-4-haemangioblastoma-is-a-tumou",
+          "text": "Haemangioblastoma is a tumour of uncertain origin, about 2% of intracranial tumours in the source, more common in young adult males."
+        },
+        {
+          "id": "mr4-5-grossly-pus-accumulates-in-s",
+          "text": "Grossly, pus accumulates in subarachnoid space, particularly in sulci and at the brain base, making CSF turbid or purulent.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr4-1-the-source-links-e-coli-to-n",
+        "mr4-3-acute-pyogenic-meningitis-in",
+        "mr4-5-grossly-pus-accumulates-in-s"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-mr-005",
+      "familyId": "encephalitis-brain-abscess-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "encephalitis-brain-abscess",
+      "objectiveId": "encephalitis-brain-abscess-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Parenchymal infection and brain abscess.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "encephalitis-brain-abscess",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr5-1-tuberculosis-and-neurosyphil",
+          "text": "Tuberculosis and neurosyphilis are the two primary bacterial brain-parenchymal involvements listed.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr5-2-bacterial-infection-of-brain",
+          "text": "Bacterial infection of brain substance is usually secondary to meningitis rather than primary.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr5-3-primary-cns-tumours-are-the-",
+          "text": "Primary CNS tumours are the second commonest cancer group in children under 15 after leukaemia in the source."
+        },
+        {
+          "id": "mr5-4-bacterial-cerebritis-can-pro",
+          "text": "Bacterial cerebritis can progress to brain abscess.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr5-5-hydrocephalus-is-increased-c",
+          "text": "Hydrocephalus is increased CSF volume within the skull with dilatation of the ventricles in most cases."
+        }
+      ],
+      "correctOptionIds": [
+        "mr5-1-tuberculosis-and-neurosyphil",
+        "mr5-2-bacterial-infection-of-brain",
+        "mr5-4-bacterial-cerebritis-can-pro"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-mr-006",
+      "familyId": "cerebrovascular-disease-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cerebrovascular-disease",
+      "objectiveId": "cerebrovascular-disease-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Ischaemic cerebrovascular disease.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "cerebrovascular-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr6-1-acute-pyogenic-meningitis-in",
+          "text": "Acute pyogenic meningitis infects pia-arachnoid and CSF in the subarachnoid space."
+        },
+        {
+          "id": "mr6-2-local-vascular-obstruction-p",
+          "text": "Local vascular obstruction produces cerebral infarction.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr6-3-internal-hydrocephalus-refer",
+          "text": "Internal hydrocephalus refers to ventricular dilatation, while external hydrocephalus is a localised subarachnoid CSF collection in the lecture."
+        },
+        {
+          "id": "mr6-4-generalised-reduction-in-blo",
+          "text": "Generalised reduction in blood flow produces global hypoxic-ischaemic encephalopathy.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr6-5-cerebral-infarction-is-a-loc",
+          "text": "Cerebral infarction is a localised area of tissue necrosis caused by arterial or venous occlusion.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr6-2-local-vascular-obstruction-p",
+        "mr6-4-generalised-reduction-in-blo",
+        "mr6-5-cerebral-infarction-is-a-loc"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-mr-007",
+      "familyId": "intracranial-haemorrhage-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "intracranial-haemorrhage",
+      "objectiveId": "intracranial-haemorrhage-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Spontaneous intracranial haemorrhage.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "intracranial-haemorrhage",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr7-1-middle-aged-hypertensive-pat",
+          "text": "Middle-aged hypertensive patients may have microaneurysms in small cerebral arteries that rupture.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr7-2-intracerebral-haemorrhage-is",
+          "text": "Intracerebral haemorrhage is usually hypertensive in origin.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr7-3-spontaneous-intracranial-hae",
+          "text": "Spontaneous intracranial haemorrhage is divided into intracerebral and subarachnoid haemorrhage.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr7-4-generalised-reduction-in-blo",
+          "text": "Generalised reduction in blood flow produces global hypoxic-ischaemic encephalopathy."
+        },
+        {
+          "id": "mr7-5-bacterial-cerebritis-can-pro",
+          "text": "Bacterial cerebritis can progress to brain abscess."
+        }
+      ],
+      "correctOptionIds": [
+        "mr7-1-middle-aged-hypertensive-pat",
+        "mr7-2-intracerebral-haemorrhage-is",
+        "mr7-3-spontaneous-intracranial-hae"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-mr-008",
+      "familyId": "traumatic-brain-injury-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "traumatic-brain-injury",
+      "objectiveId": "traumatic-brain-injury-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Traumatic haemorrhage and parenchymal injury.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "traumatic-brain-injury",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr8-1-without-early-drainage-progr",
+          "text": "Without early drainage, progressive loss of consciousness may occur.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr8-2-primary-cns-tumours-are-the-",
+          "text": "Primary CNS tumours are the second commonest cancer group in children under 15 after leukaemia in the source."
+        },
+        {
+          "id": "mr8-3-epidural-haematoma-accumulat",
+          "text": "Epidural haematoma accumulates between skull and dura after skull fracture, most commonly from middle meningeal artery rupture.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr8-4-arterial-epidural-blood-expa",
+          "text": "Arterial epidural blood expands rapidly, compresses dura and flattens underlying gyri.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr8-5-more-than-one-quarter-of-cns",
+          "text": "More than one quarter of CNS tumours are described as secondary metastases in patients with systemic cancer."
+        }
+      ],
+      "correctOptionIds": [
+        "mr8-1-without-early-drainage-progr",
+        "mr8-3-epidural-haematoma-accumulat",
+        "mr8-4-arterial-epidural-blood-expa"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-mr-009",
+      "familyId": "gliomas-medulloblastoma-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "gliomas-medulloblastoma",
+      "objectiveId": "gliomas-medulloblastoma-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Select all statements supported by the lecture section on Gliomas and medulloblastoma.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "gliomas-medulloblastoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr9-1-internal-hydrocephalus-refer",
+          "text": "Internal hydrocephalus refers to ventricular dilatation, while external hydrocephalus is a localised subarachnoid CSF collection in the lecture."
+        },
+        {
+          "id": "mr9-2-benign-and-malignant-cns-tum",
+          "text": "Benign and malignant CNS tumours can both cause neurologic impairment because of location.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr9-3-more-than-one-quarter-of-cns",
+          "text": "More than one quarter of CNS tumours are described as secondary metastases in patients with systemic cancer.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr9-4-primary-cns-tumours-are-the-",
+          "text": "Primary CNS tumours are the second commonest cancer group in children under 15 after leukaemia in the source.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr9-5-the-introductory-slides-iden",
+          "text": "The introductory slides identify astrocytes as a CNS supporting-cell type."
+        }
+      ],
+      "correctOptionIds": [
+        "mr9-2-benign-and-malignant-cns-tum",
+        "mr9-3-more-than-one-quarter-of-cns",
+        "mr9-4-primary-cns-tumours-are-the-"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-mr-010",
+      "familyId": "other-cns-tumours-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "other-cns-tumours",
+      "objectiveId": "other-cns-tumours-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Select all statements supported by the lecture section on Other primary and metastatic CNS tumours.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "other-cns-tumours",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr10-1-bloodstream-spread-is-usuall",
+          "text": "Bloodstream spread is usually arterial but may be retrograde venous."
+        },
+        {
+          "id": "mr10-2-its-incidence-is-described-a",
+          "text": "Its incidence is described as rising in AIDS and other immunosuppressed states and prognosis is poor.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr10-3-bacterial-cerebritis-can-pro",
+          "text": "Bacterial cerebritis can progress to brain abscess."
+        },
+        {
+          "id": "mr10-4-primary-cns-lymphoma-may-be-",
+          "text": "Primary CNS lymphoma may be part of disseminated non-Hodgkin lymphoma or may arise primarily in brain.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr10-5-haemangioblastoma-is-a-tumou",
+          "text": "Haemangioblastoma is a tumour of uncertain origin, about 2% of intracranial tumours in the source, more common in young adult males.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr10-2-its-incidence-is-described-a",
+        "mr10-4-primary-cns-lymphoma-may-be-",
+        "mr10-5-haemangioblastoma-is-a-tumou"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-ord-001",
+      "familyId": "cns-supporting-cells-meninges-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-supporting-cells-meninges",
+      "objectiveId": "cns-supporting-cells-meninges-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Supporting cells and meningeal context from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "cns-supporting-cells-meninges",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-1-1",
+          "text": "normal supporting-cell or meningeal compartment"
+        },
+        {
+          "id": "step-1-2",
+          "text": "specific injury or transformation"
+        },
+        {
+          "id": "step-1-3",
+          "text": "compartment-based pathology"
+        },
+        {
+          "id": "step-1-4",
+          "text": "clinical effect determined by site and pressure"
+        }
+      ],
+      "correctOrder": [
+        "step-1-1",
+        "step-1-2",
+        "step-1-3",
+        "step-1-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-ord-002",
+      "familyId": "cns-infection-routes-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-infection-routes",
+      "objectiveId": "cns-infection-routes-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Routes and patterns of CNS infection from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "cns-infection-routes",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-2-1",
+          "text": "infectious source"
+        },
+        {
+          "id": "step-2-2",
+          "text": "entry by blood, implantation, extension or nerve"
+        },
+        {
+          "id": "step-2-3",
+          "text": "meningeal and/or parenchymal spread"
+        },
+        {
+          "id": "step-2-4",
+          "text": "meningitis, encephalitis or meningoencephalitis"
+        }
+      ],
+      "correctOrder": [
+        "step-2-1",
+        "step-2-2",
+        "step-2-3",
+        "step-2-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-ord-003",
+      "familyId": "meningitis-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "meningitis",
+      "objectiveId": "meningitis-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Acute and chronic meningitis from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "meningitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-3-1",
+          "text": "organism reaches leptomeninges"
+        },
+        {
+          "id": "step-3-2",
+          "text": "subarachnoid inflammatory exudate"
+        },
+        {
+          "id": "step-3-3",
+          "text": "CSF biochemical and cellular change"
+        },
+        {
+          "id": "step-3-4",
+          "text": "neurologic symptoms and possible hydrocephalus"
+        }
+      ],
+      "correctOrder": [
+        "step-3-1",
+        "step-3-2",
+        "step-3-3",
+        "step-3-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-ord-004",
+      "familyId": "encephalitis-brain-abscess-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "encephalitis-brain-abscess",
+      "objectiveId": "encephalitis-brain-abscess-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Parenchymal infection and brain abscess from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "encephalitis-brain-abscess",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-4-1",
+          "text": "secondary bacterial invasion of brain"
+        },
+        {
+          "id": "step-4-2",
+          "text": "cerebritis"
+        },
+        {
+          "id": "step-4-3",
+          "text": "liquefactive necrosis and pus"
+        },
+        {
+          "id": "step-4-4",
+          "text": "fibrous encapsulation with surrounding oedema"
+        }
+      ],
+      "correctOrder": [
+        "step-4-1",
+        "step-4-2",
+        "step-4-3",
+        "step-4-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-ord-005",
+      "familyId": "intracranial-haemorrhage-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "intracranial-haemorrhage",
+      "objectiveId": "intracranial-haemorrhage-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Spontaneous intracranial haemorrhage from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "intracranial-haemorrhage",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-5-1",
+          "text": "chronic hypertension"
+        },
+        {
+          "id": "step-5-2",
+          "text": "small penetrating-artery wall injury and microaneurysm"
+        },
+        {
+          "id": "step-5-3",
+          "text": "rupture"
+        },
+        {
+          "id": "step-5-4",
+          "text": "intracerebral haematoma and sudden neurologic collapse"
+        }
+      ],
+      "correctOrder": [
+        "step-5-1",
+        "step-5-2",
+        "step-5-3",
+        "step-5-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-ord-006",
+      "familyId": "gliomas-medulloblastoma-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "gliomas-medulloblastoma",
+      "objectiveId": "gliomas-medulloblastoma-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Arrange the source-based sequence for Gliomas and medulloblastoma from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "gliomas-medulloblastoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-6-1",
+          "text": "neuroectodermal supporting-cell transformation"
+        },
+        {
+          "id": "step-6-2",
+          "text": "primary CNS tumour growth"
+        },
+        {
+          "id": "step-6-3",
+          "text": "local infiltration and mass effect"
+        },
+        {
+          "id": "step-6-4",
+          "text": "possible CSF dissemination"
+        }
+      ],
+      "correctOrder": [
+        "step-6-1",
+        "step-6-2",
+        "step-6-3",
+        "step-6-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-ord-007",
+      "familyId": "other-cns-tumours-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "other-cns-tumours",
+      "objectiveId": "other-cns-tumours-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Arrange the source-based sequence for Other primary and metastatic CNS tumours from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "other-cns-tumours",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-7-1",
+          "text": "systemic malignant tumour"
+        },
+        {
+          "id": "step-7-2",
+          "text": "haematogenous dissemination"
+        },
+        {
+          "id": "step-7-3",
+          "text": "brain metastasis"
+        },
+        {
+          "id": "step-7-4",
+          "text": "site-dependent neurologic impairment"
+        }
+      ],
+      "correctOrder": [
+        "step-7-1",
+        "step-7-2",
+        "step-7-3",
+        "step-7-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-match-001",
+      "familyId": "cns-supporting-cells-meninges-matching-1",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-supporting-cells-meninges",
+      "objectiveId": "cns-supporting-cells-meninges-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "cns-supporting-cells-meninges",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-1-1",
+          "text": "Astrocyte"
+        },
+        {
+          "id": "prompt-1-2",
+          "text": "Oligodendrocyte"
+        },
+        {
+          "id": "prompt-1-3",
+          "text": "Ependymal cell"
+        },
+        {
+          "id": "prompt-1-4",
+          "text": "Dura mater"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-1-1",
+          "text": "CNS supporting cell named in the introductory slides and linked later to astrocytic gliomas."
+        },
+        {
+          "id": "choice-1-2",
+          "text": "CNS supporting cell linked later to oligodendroglioma."
+        },
+        {
+          "id": "choice-1-3",
+          "text": "Cell lining the ventricular system and linked later to ependymoma."
+        },
+        {
+          "id": "choice-1-4",
+          "text": "Outer meningeal covering identified by the lecture."
+        }
+      ],
+      "correctMatches": {
+        "prompt-1-1": "choice-1-1",
+        "prompt-1-2": "choice-1-2",
+        "prompt-1-3": "choice-1-3",
+        "prompt-1-4": "choice-1-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-match-002",
+      "familyId": "cns-supporting-cells-meninges-matching-2",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-supporting-cells-meninges",
+      "objectiveId": "cns-supporting-cells-meninges-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "cns-supporting-cells-meninges",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-2-1",
+          "text": "Neuroglia"
+        },
+        {
+          "id": "prompt-2-2",
+          "text": "Hydrocephalus"
+        },
+        {
+          "id": "prompt-2-3",
+          "text": "Non-communicating hydrocephalus"
+        },
+        {
+          "id": "prompt-2-4",
+          "text": "Communicating hydrocephalus"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-2-1",
+          "text": "Supporting-cell category from which gliomas arise in the source framework."
+        },
+        {
+          "id": "choice-2-2",
+          "text": "Excess CSF volume associated with ventricular enlargement and usually raised pressure."
+        },
+        {
+          "id": "choice-2-3",
+          "text": "Ventricular obstruction preventing CSF passage to subarachnoid space."
+        },
+        {
+          "id": "choice-2-4",
+          "text": "Ventricular enlargement with continued communication between ventricular and spinal CSF spaces."
+        }
+      ],
+      "correctMatches": {
+        "prompt-2-1": "choice-2-1",
+        "prompt-2-2": "choice-2-2",
+        "prompt-2-3": "choice-2-3",
+        "prompt-2-4": "choice-2-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-match-003",
+      "familyId": "hydrocephalus-matching-3",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "hydrocephalus",
+      "objectiveId": "hydrocephalus-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "hydrocephalus",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-3-1",
+          "text": "Aqueduct stenosis"
+        },
+        {
+          "id": "prompt-3-2",
+          "text": "Secondary hydrocephalus"
+        },
+        {
+          "id": "prompt-3-3",
+          "text": "Haematogenous spread"
+        },
+        {
+          "id": "prompt-3-4",
+          "text": "Direct implantation"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-3-1",
+          "text": "Congenital narrowing causing obstructive hydrocephalus."
+        },
+        {
+          "id": "choice-3-2",
+          "text": "Compensatory CSF enlargement after loss of brain tissue in the lecture."
+        },
+        {
+          "id": "choice-3-3",
+          "text": "Entry of infection through the bloodstream."
+        },
+        {
+          "id": "choice-3-4",
+          "text": "Introduction of organisms after trauma or a structural defect."
+        }
+      ],
+      "correctMatches": {
+        "prompt-3-1": "choice-3-1",
+        "prompt-3-2": "choice-3-2",
+        "prompt-3-3": "choice-3-3",
+        "prompt-3-4": "choice-3-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-match-004",
+      "familyId": "cns-infection-routes-matching-4",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-infection-routes",
+      "objectiveId": "cns-infection-routes-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "cns-infection-routes",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-4-1",
+          "text": "Local extension"
+        },
+        {
+          "id": "prompt-4-2",
+          "text": "Neural spread"
+        },
+        {
+          "id": "prompt-4-3",
+          "text": "Pachymeningitis"
+        },
+        {
+          "id": "prompt-4-4",
+          "text": "Leptomeningitis"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-4-1",
+          "text": "Spread from an adjacent infected site such as ear or sinus."
+        },
+        {
+          "id": "choice-4-2",
+          "text": "Movement of infection along a nerve."
+        },
+        {
+          "id": "choice-4-3",
+          "text": "Inflammation involving dura mater."
+        },
+        {
+          "id": "choice-4-4",
+          "text": "Inflammation involving pia and arachnoid."
+        }
+      ],
+      "correctMatches": {
+        "prompt-4-1": "choice-4-1",
+        "prompt-4-2": "choice-4-2",
+        "prompt-4-3": "choice-4-3",
+        "prompt-4-4": "choice-4-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-match-005",
+      "familyId": "cns-infection-routes-matching-5",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-infection-routes",
+      "objectiveId": "cns-infection-routes-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "cns-infection-routes",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-5-1",
+          "text": "Encephalitis"
+        },
+        {
+          "id": "prompt-5-2",
+          "text": "Acute pyogenic meningitis"
+        },
+        {
+          "id": "prompt-5-3",
+          "text": "Aseptic meningitis"
+        },
+        {
+          "id": "prompt-5-4",
+          "text": "Tuberculous meningitis"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-5-1",
+          "text": "Inflammation or infection of brain parenchyma."
+        },
+        {
+          "id": "choice-5-2",
+          "text": "Neutrophil-rich bacterial infection of pia-arachnoid and subarachnoid CSF."
+        },
+        {
+          "id": "choice-5-3",
+          "text": "Acute lymphocytic meningitis, commonly viral, with sterile bacterial culture."
+        },
+        {
+          "id": "choice-5-4",
+          "text": "Chronic bacterial meningitis with lymphocytic CSF and possible ZN-positive bacilli."
+        }
+      ],
+      "correctMatches": {
+        "prompt-5-1": "choice-5-1",
+        "prompt-5-2": "choice-5-2",
+        "prompt-5-3": "choice-5-3",
+        "prompt-5-4": "choice-5-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-match-006",
+      "familyId": "meningitis-matching-6",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "meningitis",
+      "objectiveId": "meningitis-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "meningitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-6-1",
+          "text": "Cryptococcal meningitis"
+        },
+        {
+          "id": "prompt-6-2",
+          "text": "Fibrin web"
+        },
+        {
+          "id": "prompt-6-3",
+          "text": "CSF pleocytosis"
+        },
+        {
+          "id": "prompt-6-4",
+          "text": "Cerebritis"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-6-1",
+          "text": "Chronic fungal meningitis with capsulated organisms demonstrable by India ink or mucicarmine."
+        },
+        {
+          "id": "choice-6-2",
+          "text": "Web-like clot that may form when chronic-meningitis CSF stands."
+        },
+        {
+          "id": "choice-6-3",
+          "text": "Increased white cells in cerebrospinal fluid."
+        },
+        {
+          "id": "choice-6-4",
+          "text": "Bacterial inflammation of brain parenchyma that may precede abscess."
+        }
+      ],
+      "correctMatches": {
+        "prompt-6-1": "choice-6-1",
+        "prompt-6-2": "choice-6-2",
+        "prompt-6-3": "choice-6-3",
+        "prompt-6-4": "choice-6-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-match-007",
+      "familyId": "encephalitis-brain-abscess-matching-7",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "encephalitis-brain-abscess",
+      "objectiveId": "encephalitis-brain-abscess-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "encephalitis-brain-abscess",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-7-1",
+          "text": "Brain abscess"
+        },
+        {
+          "id": "prompt-7-2",
+          "text": "Liquefactive necrosis"
+        },
+        {
+          "id": "prompt-7-3",
+          "text": "Fibrous capsule"
+        },
+        {
+          "id": "prompt-7-4",
+          "text": "Neurosyphilis"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-7-1",
+          "text": "Localised pus-filled area of liquefactive necrosis in brain."
+        },
+        {
+          "id": "choice-7-2",
+          "text": "Tissue digestion producing a liquid necrotic centre."
+        },
+        {
+          "id": "choice-7-3",
+          "text": "Organised outer boundary surrounding a mature abscess."
+        },
+        {
+          "id": "choice-7-4",
+          "text": "Parenchymal nervous-system involvement by syphilis listed in the lecture."
+        }
+      ],
+      "correctMatches": {
+        "prompt-7-1": "choice-7-1",
+        "prompt-7-2": "choice-7-2",
+        "prompt-7-3": "choice-7-3",
+        "prompt-7-4": "choice-7-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-match-008",
+      "familyId": "cerebrovascular-disease-matching-8",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cerebrovascular-disease",
+      "objectiveId": "cerebrovascular-disease-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "cerebrovascular-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-8-1",
+          "text": "Global hypoxic-ischaemic encephalopathy"
+        },
+        {
+          "id": "prompt-8-2",
+          "text": "Cerebral infarction"
+        },
+        {
+          "id": "prompt-8-3",
+          "text": "Stroke"
+        },
+        {
+          "id": "prompt-8-4",
+          "text": "Transient ischaemic attack"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-8-1",
+          "text": "Diffuse brain injury from generalised reduction in blood flow or oxygenation."
+        },
+        {
+          "id": "choice-8-2",
+          "text": "Localised necrosis caused by focal vascular occlusion or equivalent ischaemia."
+        },
+        {
+          "id": "choice-8-3",
+          "text": "Focal neurologic deficit associated with cerebrovascular injury."
+        },
+        {
+          "id": "choice-8-4",
+          "text": "Transient focal deficit associated with cerebrovascular insufficiency."
+        }
+      ],
+      "correctMatches": {
+        "prompt-8-1": "choice-8-1",
+        "prompt-8-2": "choice-8-2",
+        "prompt-8-3": "choice-8-3",
+        "prompt-8-4": "choice-8-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-em-001",
+      "familyId": "cns-supporting-cells-meninges-extended-1",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-supporting-cells-meninges",
+      "objectiveId": "cns-supporting-cells-meninges-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "cns-supporting-cells-meninges",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-1-1",
+          "text": "Ependymal cell"
+        },
+        {
+          "id": "option-1-2",
+          "text": "Dura mater"
+        },
+        {
+          "id": "option-1-3",
+          "text": "Neuroglia"
+        },
+        {
+          "id": "option-1-4",
+          "text": "Hydrocephalus"
+        },
+        {
+          "id": "option-1-5",
+          "text": "Non-communicating hydrocephalus"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-1-1",
+          "text": "Cell lining the ventricular system and linked later to ependymoma."
+        },
+        {
+          "id": "stem-1-2",
+          "text": "Outer meningeal covering identified by the lecture."
+        }
+      ],
+      "correctAnswers": {
+        "stem-1-1": "option-1-1",
+        "stem-1-2": "option-1-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-em-002",
+      "familyId": "hydrocephalus-extended-2",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "hydrocephalus",
+      "objectiveId": "hydrocephalus-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "hydrocephalus",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-2-1",
+          "text": "Communicating hydrocephalus"
+        },
+        {
+          "id": "option-2-2",
+          "text": "Aqueduct stenosis"
+        },
+        {
+          "id": "option-2-3",
+          "text": "Secondary hydrocephalus"
+        },
+        {
+          "id": "option-2-4",
+          "text": "Haematogenous spread"
+        },
+        {
+          "id": "option-2-5",
+          "text": "Direct implantation"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-2-1",
+          "text": "Ventricular enlargement with continued communication between ventricular and spinal CSF spaces."
+        },
+        {
+          "id": "stem-2-2",
+          "text": "Congenital narrowing causing obstructive hydrocephalus."
+        }
+      ],
+      "correctAnswers": {
+        "stem-2-1": "option-2-1",
+        "stem-2-2": "option-2-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-em-003",
+      "familyId": "cns-infection-routes-extended-3",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-infection-routes",
+      "objectiveId": "cns-infection-routes-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "cns-infection-routes",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-3-1",
+          "text": "Local extension"
+        },
+        {
+          "id": "option-3-2",
+          "text": "Neural spread"
+        },
+        {
+          "id": "option-3-3",
+          "text": "Pachymeningitis"
+        },
+        {
+          "id": "option-3-4",
+          "text": "Leptomeningitis"
+        },
+        {
+          "id": "option-3-5",
+          "text": "Encephalitis"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-3-1",
+          "text": "Spread from an adjacent infected site such as ear or sinus."
+        },
+        {
+          "id": "stem-3-2",
+          "text": "Movement of infection along a nerve."
+        }
+      ],
+      "correctAnswers": {
+        "stem-3-1": "option-3-1",
+        "stem-3-2": "option-3-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-em-004",
+      "familyId": "meningitis-extended-4",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "meningitis",
+      "objectiveId": "meningitis-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "meningitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-4-1",
+          "text": "Acute pyogenic meningitis"
+        },
+        {
+          "id": "option-4-2",
+          "text": "Aseptic meningitis"
+        },
+        {
+          "id": "option-4-3",
+          "text": "Tuberculous meningitis"
+        },
+        {
+          "id": "option-4-4",
+          "text": "Cryptococcal meningitis"
+        },
+        {
+          "id": "option-4-5",
+          "text": "Fibrin web"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-4-1",
+          "text": "Neutrophil-rich bacterial infection of pia-arachnoid and subarachnoid CSF."
+        },
+        {
+          "id": "stem-4-2",
+          "text": "Acute lymphocytic meningitis, commonly viral, with sterile bacterial culture."
+        }
+      ],
+      "correctAnswers": {
+        "stem-4-1": "option-4-1",
+        "stem-4-2": "option-4-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-em-005",
+      "familyId": "meningitis-extended-5",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "meningitis",
+      "objectiveId": "meningitis-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "meningitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-5-1",
+          "text": "CSF pleocytosis"
+        },
+        {
+          "id": "option-5-2",
+          "text": "Cerebritis"
+        },
+        {
+          "id": "option-5-3",
+          "text": "Brain abscess"
+        },
+        {
+          "id": "option-5-4",
+          "text": "Liquefactive necrosis"
+        },
+        {
+          "id": "option-5-5",
+          "text": "Fibrous capsule"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-5-1",
+          "text": "Increased white cells in cerebrospinal fluid."
+        },
+        {
+          "id": "stem-5-2",
+          "text": "Bacterial inflammation of brain parenchyma that may precede abscess."
+        }
+      ],
+      "correctAnswers": {
+        "stem-5-1": "option-5-1",
+        "stem-5-2": "option-5-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-em-006",
+      "familyId": "encephalitis-brain-abscess-extended-6",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "encephalitis-brain-abscess",
+      "objectiveId": "encephalitis-brain-abscess-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "encephalitis-brain-abscess",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-6-1",
+          "text": "Neurosyphilis"
+        },
+        {
+          "id": "option-6-2",
+          "text": "Global hypoxic-ischaemic encephalopathy"
+        },
+        {
+          "id": "option-6-3",
+          "text": "Cerebral infarction"
+        },
+        {
+          "id": "option-6-4",
+          "text": "Stroke"
+        },
+        {
+          "id": "option-6-5",
+          "text": "Transient ischaemic attack"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-6-1",
+          "text": "Parenchymal nervous-system involvement by syphilis listed in the lecture."
+        },
+        {
+          "id": "stem-6-2",
+          "text": "Diffuse brain injury from generalised reduction in blood flow or oxygenation."
+        }
+      ],
+      "correctAnswers": {
+        "stem-6-1": "option-6-1",
+        "stem-6-2": "option-6-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-em-007",
+      "familyId": "cerebrovascular-disease-extended-7",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cerebrovascular-disease",
+      "objectiveId": "cerebrovascular-disease-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "cerebrovascular-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-7-1",
+          "text": "Venous infarction"
+        },
+        {
+          "id": "option-7-2",
+          "text": "Intracerebral haemorrhage"
+        },
+        {
+          "id": "option-7-3",
+          "text": "Subarachnoid haemorrhage"
+        },
+        {
+          "id": "option-7-4",
+          "text": "Berry aneurysm"
+        },
+        {
+          "id": "option-7-5",
+          "text": "Microaneurysm"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-7-1",
+          "text": "Infarction produced by obstruction of cerebral venous drainage."
+        },
+        {
+          "id": "stem-7-2",
+          "text": "Bleeding into brain parenchyma, commonly hypertensive."
+        }
+      ],
+      "correctAnswers": {
+        "stem-7-1": "option-7-1",
+        "stem-7-2": "option-7-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-hot-001",
+      "familyId": "csf-hydrocephalus-map-lateral-ventricle",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-supporting-cells-meninges",
+      "objectiveId": "cns-supporting-cells-meninges-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Lateral ventricle on the answer-neutral diagram.",
+      "explanation": "The correct region is Lateral ventricle.",
+      "noteAnchor": "cns-supporting-cells-meninges",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/csf-hydrocephalus-map.svg",
+        "alt": "CSF pathway and hydrocephalus sites",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "lateral-ventricle",
+          "label": "Lateral ventricle",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.1,
+          "y": 0.16,
+          "width": 0.26,
+          "height": 0.2
+        },
+        {
+          "id": "third-ventricle",
+          "label": "Third ventricle",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.39,
+          "y": 0.22,
+          "width": 0.2,
+          "height": 0.12
+        },
+        {
+          "id": "aqueduct",
+          "label": "Cerebral aqueduct",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.47,
+          "y": 0.39,
+          "width": 0.08,
+          "height": 0.18
+        },
+        {
+          "id": "fourth-ventricle",
+          "label": "Fourth ventricle",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.4,
+          "y": 0.61,
+          "width": 0.22,
+          "height": 0.14
+        },
+        {
+          "id": "subarachnoid-space",
+          "label": "Subarachnoid space",
+          "interactionLabel": "Region 5",
+          "marker": "5",
+          "x": 0.7,
+          "y": 0.16,
+          "width": 0.22,
+          "height": 0.58
+        }
+      ],
+      "correctRegionIds": [
+        "lateral-ventricle"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-hot-002",
+      "familyId": "csf-hydrocephalus-map-third-ventricle",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "hydrocephalus",
+      "objectiveId": "hydrocephalus-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Third ventricle on the answer-neutral diagram.",
+      "explanation": "The correct region is Third ventricle.",
+      "noteAnchor": "hydrocephalus",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/csf-hydrocephalus-map.svg",
+        "alt": "CSF pathway and hydrocephalus sites",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "lateral-ventricle",
+          "label": "Lateral ventricle",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.1,
+          "y": 0.16,
+          "width": 0.26,
+          "height": 0.2
+        },
+        {
+          "id": "third-ventricle",
+          "label": "Third ventricle",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.39,
+          "y": 0.22,
+          "width": 0.2,
+          "height": 0.12
+        },
+        {
+          "id": "aqueduct",
+          "label": "Cerebral aqueduct",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.47,
+          "y": 0.39,
+          "width": 0.08,
+          "height": 0.18
+        },
+        {
+          "id": "fourth-ventricle",
+          "label": "Fourth ventricle",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.4,
+          "y": 0.61,
+          "width": 0.22,
+          "height": 0.14
+        },
+        {
+          "id": "subarachnoid-space",
+          "label": "Subarachnoid space",
+          "interactionLabel": "Region 5",
+          "marker": "5",
+          "x": 0.7,
+          "y": 0.16,
+          "width": 0.22,
+          "height": 0.58
+        }
+      ],
+      "correctRegionIds": [
+        "third-ventricle"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-hot-003",
+      "familyId": "meningitis-layers-map-dura",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-infection-routes",
+      "objectiveId": "cns-infection-routes-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Dura mater on the answer-neutral diagram.",
+      "explanation": "The correct region is Dura mater.",
+      "noteAnchor": "cns-infection-routes",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/meningitis-layers-map.svg",
+        "alt": "Meningeal layers and subarachnoid space",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "dura",
+          "label": "Dura mater",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.1,
+          "y": 0.12,
+          "width": 0.8,
+          "height": 0.14
+        },
+        {
+          "id": "arachnoid",
+          "label": "Arachnoid",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.1,
+          "y": 0.31,
+          "width": 0.8,
+          "height": 0.12
+        },
+        {
+          "id": "subarachnoid",
+          "label": "Subarachnoid space",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.1,
+          "y": 0.48,
+          "width": 0.8,
+          "height": 0.18
+        },
+        {
+          "id": "pia",
+          "label": "Pia mater",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.1,
+          "y": 0.72,
+          "width": 0.8,
+          "height": 0.1
+        }
+      ],
+      "correctRegionIds": [
+        "dura"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-hot-004",
+      "familyId": "intracranial-haemorrhage-map-epidural",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "meningitis",
+      "objectiveId": "meningitis-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Epidural on the answer-neutral diagram.",
+      "explanation": "The correct region is Epidural.",
+      "noteAnchor": "meningitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/intracranial-haemorrhage-map.svg",
+        "alt": "Intracranial haemorrhage compartments",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "epidural",
+          "label": "Epidural",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.05,
+          "y": 0.2,
+          "width": 0.2,
+          "height": 0.58
+        },
+        {
+          "id": "subdural",
+          "label": "Subdural",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.29,
+          "y": 0.2,
+          "width": 0.2,
+          "height": 0.58
+        },
+        {
+          "id": "subarachnoid",
+          "label": "Subarachnoid",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.53,
+          "y": 0.2,
+          "width": 0.2,
+          "height": 0.58
+        },
+        {
+          "id": "intracerebral",
+          "label": "Intracerebral",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.77,
+          "y": 0.2,
+          "width": 0.18,
+          "height": 0.58
+        }
+      ],
+      "correctRegionIds": [
+        "epidural"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-hot-005",
+      "familyId": "cns-tumour-origin-map-astrocyte",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "encephalitis-brain-abscess",
+      "objectiveId": "encephalitis-brain-abscess-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Astrocyte → astrocytoma on the answer-neutral diagram.",
+      "explanation": "The correct region is Astrocyte → astrocytoma.",
+      "noteAnchor": "encephalitis-brain-abscess",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/cns-tumour-origin-map.svg",
+        "alt": "Cell and tissue origins of CNS tumours",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "astrocyte",
+          "label": "Astrocyte → astrocytoma",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.04,
+          "y": 0.18,
+          "width": 0.21,
+          "height": 0.6
+        },
+        {
+          "id": "oligodendrocyte",
+          "label": "Oligodendrocyte → oligodendroglioma",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.28,
+          "y": 0.18,
+          "width": 0.21,
+          "height": 0.6
+        },
+        {
+          "id": "ependymal",
+          "label": "Ependyma → ependymoma",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.52,
+          "y": 0.18,
+          "width": 0.21,
+          "height": 0.6
+        },
+        {
+          "id": "arachnoid",
+          "label": "Arachnoid cap cell → meningioma",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.76,
+          "y": 0.18,
+          "width": 0.2,
+          "height": 0.6
+        }
+      ],
+      "correctRegionIds": [
+        "astrocyte"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-label-001",
+      "familyId": "csf-hydrocephalus-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "meningitis",
+      "objectiveId": "meningitis-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "meningitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/csf-hydrocephalus-map.svg",
+        "alt": "CSF pathway and hydrocephalus sites",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-1-1",
+          "label": "Target 1",
+          "x": 0.23,
+          "y": 0.26
+        },
+        {
+          "id": "target-1-2",
+          "label": "Target 2",
+          "x": 0.49,
+          "y": 0.28
+        },
+        {
+          "id": "target-1-3",
+          "label": "Target 3",
+          "x": 0.51,
+          "y": 0.48
+        },
+        {
+          "id": "target-1-4",
+          "label": "Target 4",
+          "x": 0.51,
+          "y": 0.6799999999999999
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-1-1",
+          "text": "Lateral ventricle"
+        },
+        {
+          "id": "label-1-2",
+          "text": "Third ventricle"
+        },
+        {
+          "id": "label-1-3",
+          "text": "Cerebral aqueduct"
+        },
+        {
+          "id": "label-1-4",
+          "text": "Fourth ventricle"
+        }
+      ],
+      "correctLabels": {
+        "target-1-1": "label-1-1",
+        "target-1-2": "label-1-2",
+        "target-1-3": "label-1-3",
+        "target-1-4": "label-1-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-label-002",
+      "familyId": "meningitis-layers-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "encephalitis-brain-abscess",
+      "objectiveId": "encephalitis-brain-abscess-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "encephalitis-brain-abscess",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/meningitis-layers-map.svg",
+        "alt": "Meningeal layers and subarachnoid space",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-2-1",
+          "label": "Target 1",
+          "x": 0.5,
+          "y": 0.19
+        },
+        {
+          "id": "target-2-2",
+          "label": "Target 2",
+          "x": 0.5,
+          "y": 0.37
+        },
+        {
+          "id": "target-2-3",
+          "label": "Target 3",
+          "x": 0.5,
+          "y": 0.57
+        },
+        {
+          "id": "target-2-4",
+          "label": "Target 4",
+          "x": 0.5,
+          "y": 0.77
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-2-1",
+          "text": "Dura mater"
+        },
+        {
+          "id": "label-2-2",
+          "text": "Arachnoid"
+        },
+        {
+          "id": "label-2-3",
+          "text": "Subarachnoid space"
+        },
+        {
+          "id": "label-2-4",
+          "text": "Pia mater"
+        }
+      ],
+      "correctLabels": {
+        "target-2-1": "label-2-1",
+        "target-2-2": "label-2-2",
+        "target-2-3": "label-2-3",
+        "target-2-4": "label-2-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-label-003",
+      "familyId": "intracranial-haemorrhage-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cerebrovascular-disease",
+      "objectiveId": "cerebrovascular-disease-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "cerebrovascular-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/intracranial-haemorrhage-map.svg",
+        "alt": "Intracranial haemorrhage compartments",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-3-1",
+          "label": "Target 1",
+          "x": 0.15000000000000002,
+          "y": 0.49
+        },
+        {
+          "id": "target-3-2",
+          "label": "Target 2",
+          "x": 0.39,
+          "y": 0.49
+        },
+        {
+          "id": "target-3-3",
+          "label": "Target 3",
+          "x": 0.63,
+          "y": 0.49
+        },
+        {
+          "id": "target-3-4",
+          "label": "Target 4",
+          "x": 0.86,
+          "y": 0.49
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-3-1",
+          "text": "Epidural"
+        },
+        {
+          "id": "label-3-2",
+          "text": "Subdural"
+        },
+        {
+          "id": "label-3-3",
+          "text": "Subarachnoid"
+        },
+        {
+          "id": "label-3-4",
+          "text": "Intracerebral"
+        }
+      ],
+      "correctLabels": {
+        "target-3-1": "label-3-1",
+        "target-3-2": "label-3-2",
+        "target-3-3": "label-3-3",
+        "target-3-4": "label-3-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-label-004",
+      "familyId": "cns-tumour-origin-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "intracranial-haemorrhage",
+      "objectiveId": "intracranial-haemorrhage-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "intracranial-haemorrhage",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/cns-tumour-origin-map.svg",
+        "alt": "Cell and tissue origins of CNS tumours",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-4-1",
+          "label": "Target 1",
+          "x": 0.145,
+          "y": 0.48
+        },
+        {
+          "id": "target-4-2",
+          "label": "Target 2",
+          "x": 0.385,
+          "y": 0.48
+        },
+        {
+          "id": "target-4-3",
+          "label": "Target 3",
+          "x": 0.625,
+          "y": 0.48
+        },
+        {
+          "id": "target-4-4",
+          "label": "Target 4",
+          "x": 0.86,
+          "y": 0.48
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-4-1",
+          "text": "Astrocyte → astrocytoma"
+        },
+        {
+          "id": "label-4-2",
+          "text": "Oligodendrocyte → oligodendroglioma"
+        },
+        {
+          "id": "label-4-3",
+          "text": "Ependyma → ependymoma"
+        },
+        {
+          "id": "label-4-4",
+          "text": "Arachnoid cap cell → meningioma"
+        }
+      ],
+      "correctLabels": {
+        "target-4-1": "label-4-1",
+        "target-4-2": "label-4-2",
+        "target-4-3": "label-4-3",
+        "target-4-4": "label-4-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sa-001",
+      "familyId": "oligodendrocyte-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "cns-supporting-cells-meninges",
+      "objectiveId": "cns-supporting-cells-meninges-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "foundation",
+      "stem": "Give the lecture term for this description: CNS supporting cell linked later to oligodendroglioma.",
+      "explanation": "Oligodendrocyte",
+      "noteAnchor": "cns-supporting-cells-meninges",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Oligodendrocyte",
+        "oligodendrocyte"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sa-002",
+      "familyId": "tuberculous-meningitis-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "meningitis",
+      "objectiveId": "meningitis-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "foundation",
+      "stem": "Give the lecture term for this description: Chronic bacterial meningitis with lymphocytic CSF and possible ZN-positive bacilli.",
+      "explanation": "Tuberculous meningitis",
+      "noteAnchor": "meningitis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Tuberculous meningitis",
+        "tuberculous meningitis"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sa-003",
+      "familyId": "haemorrhagic-diathesis-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "intracranial-haemorrhage",
+      "objectiveId": "intracranial-haemorrhage-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "intermediate",
+      "stem": "Give the lecture term for this description: Bleeding tendency capable of producing mixed intracranial haemorrhage.",
+      "explanation": "Haemorrhagic diathesis",
+      "noteAnchor": "intracranial-haemorrhage",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Haemorrhagic diathesis",
+        "haemorrhagic diathesis"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-sa-004",
+      "familyId": "metastatic-brain-tumour-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "other-cns-tumours",
+      "objectiveId": "other-cns-tumours-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "intermediate",
+      "stem": "Give the lecture term for this description: Secondary CNS tumour spread from a systemic primary.",
+      "explanation": "Metastatic brain tumour",
+      "noteAnchor": "other-cns-tumours",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Metastatic brain tumour",
+        "metastatic brain tumour"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-open-001",
+      "familyId": "nervous-system-pathology-synthesis-1",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "other-cns-tumours",
+      "objectiveId": "other-cns-tumours-apply",
+      "format": "open_response",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "create",
+      "difficulty": "advanced",
+      "stem": "A patient presents with headache, altered consciousness and neck stiffness. Use the lecture to compare acute bacterial, viral and chronic meningitis and explain what CSF pattern would be expected in each.",
+      "explanation": "A strong answer follows the rubric and stays within the supplied lecture evidence.",
+      "noteAnchor": "other-cns-tumours",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 900,
+      "sampleAnswer": "Organise the answer by normal structure, mechanism, morphology, presentation, complications and explicit source limits.",
+      "rubric": [
+        "Compare gross appearance and pressure.",
+        "Compare neutrophils with lymphocytes/mononuclear cells.",
+        "Compare protein and glucose patterns.",
+        "Include Gram/culture, ZN and India ink/mucicarmine methods.",
+        "State that the numerical cutoffs are course values."
+      ],
+      "autoGraded": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-cns-open-002",
+      "familyId": "nervous-system-pathology-synthesis-2",
+      "courseId": "systemic-pathology",
+      "moduleId": "nervous-system-pathology",
+      "sectionId": "gliomas-medulloblastoma",
+      "objectiveId": "gliomas-medulloblastoma-apply",
+      "format": "open_response",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "create",
+      "difficulty": "advanced",
+      "stem": "Build a compartment-based explanation of intracranial haemorrhage and trauma that distinguishes hypertensive intracerebral, aneurysmal subarachnoid, epidural and subdural bleeding.",
+      "explanation": "A strong answer follows the rubric and stays within the supplied lecture evidence.",
+      "noteAnchor": "gliomas-medulloblastoma",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "nervous-system-pathology-lecture",
+          "title": "Pathology of the nervous system",
+          "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 900,
+      "sampleAnswer": "Organise the answer by normal structure, mechanism, morphology, presentation, complications and explicit source limits.",
+      "rubric": [
+        "Identify the compartment and source vessel.",
+        "Describe typical sites or associations.",
+        "Contrast speed of accumulation and symptoms.",
+        "Include chronic subdural organisation and traumatic parenchymal injury.",
+        "Flag the source anatomical wording where necessary."
+      ],
+      "autoGraded": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "nervous-system-pathology-lecture",
+      "title": "Pathology of the nervous system",
+      "locator": "Slides 1–59: supporting cells and meninges, hydrocephalus, CNS infection, cerebrovascular disease, intracranial haemorrhage, trauma and CNS tumours.",
+      "kind": "lecture"
+    }
+  ],
+  "generatedAt": "2026-08-10T00:00:00Z"
+}

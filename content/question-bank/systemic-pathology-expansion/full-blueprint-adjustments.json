@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "modules": {
+    "lymphoreticular-pathology": {
+      "suppliedDifficultyTargets": {
+        "foundation": 14,
+        "intermediate": 29,
+        "advanced": 7
+      },
+      "difficultyTargets": {
+        "foundation": 13,
+        "intermediate": 29,
+        "advanced": 8
+      },
+      "sectionFormatTargets": {
+        "lymph-system-overview": {
+          "single_best_answer": 2,
+          "true_false": 1,
+          "matching": 2,
+          "short_answer": 1
+        },
+        "lymph-node-architecture": {
+          "single_best_answer": 4,
+          "true_false": 1,
+          "extended_matching": 1,
+          "image_hotspot": 1
+        },
+        "spleen-thymus-normal": {
+          "single_best_answer": 2,
+          "true_false": 1,
+          "multiple_response": 1,
+          "matching": 1,
+          "image_hotspot": 1,
+          "short_answer": 1
+        },
+        "reactive-lymphadenitis": {
+          "single_best_answer": 1,
+          "multiple_response": 1,
+          "matching": 1,
+          "extended_matching": 1,
+          "image_label": 1
+        },
+        "chronic-lymphadenitis-patterns": {
+          "true_false": 1,
+          "multiple_response": 1,
+          "matching": 1,
+          "extended_matching": 2,
+          "ordering": 1,
+          "image_hotspot": 1
+        },
+        "hiv-lymphadenopathy": {
+          "single_best_answer": 1,
+          "multiple_response": 1,
+          "image_label": 1
+        },
+        "hodgkin-lymphoma": {
+          "single_best_answer": 2,
+          "multiple_response": 1,
+          "ordering": 1
+        },
+        "non-hodgkin-lymphoma": {
+          "single_best_answer": 2,
+          "multiple_response": 1
+        },
+        "burkitt-lymphoma": {
+          "single_best_answer": 3,
+          "ordering": 1
+        },
+        "spleen-thymus-disorders": {
+          "single_best_answer": 2,
+          "ordering": 1,
+          "short_answer": 1
+        }
+      },
+      "minimumAbsoluteDeviation": 2
+    },
+    "female-genital-pregnancy-breast-pathology": {
+      "suppliedDifficultyTargets": {
+        "foundation": 14,
+        "intermediate": 29,
+        "advanced": 7
+      },
+      "difficultyTargets": {
+        "foundation": 13,
+        "intermediate": 30,
+        "advanced": 7
+      },
+      "sectionFormatTargets": {
+        "vulvar-pathology": {
+          "single_best_answer": 3,
+          "true_false": 1,
+          "multiple_response": 2,
+          "short_answer": 1
+        },
+        "vaginal-pathology": {
+          "single_best_answer": 3,
+          "true_false": 1,
+          "matching": 1,
+          "extended_matching": 2
+        },
+        "cervical-pathology": {
+          "single_best_answer": 2,
+          "matching": 1,
+          "image_hotspot": 1
+        },
+        "uterine-pathology": {
+          "single_best_answer": 1,
+          "true_false": 1,
+          "matching": 2,
+          "extended_matching": 1,
+          "ordering": 1,
+          "image_hotspot": 1,
+          "short_answer": 1
+        },
+        "fallopian-tube-ectopic": {
+          "single_best_answer": 1,
+          "multiple_response": 1,
+          "matching": 1,
+          "ordering": 1,
+          "image_hotspot": 1,
+          "image_label": 1
+        },
+        "ovarian-pathology": {
+          "single_best_answer": 2,
+          "extended_matching": 1,
+          "ordering": 1,
+          "image_label": 1
+        },
+        "pregnancy-trophoblastic-pathology": {
+          "single_best_answer": 3,
+          "multiple_response": 1
+        },
+        "benign-breast-pathology": {
+          "single_best_answer": 2,
+          "true_false": 1,
+          "multiple_response": 1
+        },
+        "breast-carcinoma": {
+          "single_best_answer": 2,
+          "multiple_response": 1,
+          "ordering": 1,
+          "short_answer": 1
+        }
+      },
+      "minimumAbsoluteDeviation": 2
+    },
+    "male-genital-urinary-sti-pathology": {
+      "suppliedDifficultyTargets": {
+        "foundation": 14,
+        "intermediate": 29,
+        "advanced": 7
+      },
+      "difficultyTargets": {
+        "foundation": 13,
+        "intermediate": 30,
+        "advanced": 7
+      },
+      "sectionFormatTargets": {
+        "penile-pathology": {
+          "single_best_answer": 3,
+          "true_false": 1,
+          "matching": 2,
+          "image_hotspot": 1,
+          "short_answer": 1
+        },
+        "scrotal-disorders": {
+          "single_best_answer": 2,
+          "true_false": 1,
+          "multiple_response": 1,
+          "ordering": 1
+        },
+        "testis-inflammation-vascular": {
+          "single_best_answer": 3,
+          "extended_matching": 1,
+          "image_hotspot": 1
+        },
+        "testicular-neoplasms": {
+          "single_best_answer": 1,
+          "true_false": 1,
+          "matching": 1,
+          "extended_matching": 1,
+          "ordering": 1,
+          "short_answer": 1
+        },
+        "prostatic-pathology": {
+          "single_best_answer": 1,
+          "multiple_response": 1,
+          "matching": 2,
+          "extended_matching": 1,
+          "ordering": 1,
+          "image_hotspot": 1,
+          "image_label": 1
+        },
+        "lower-urinary-pathology": {
+          "single_best_answer": 2,
+          "multiple_response": 1,
+          "extended_matching": 1,
+          "image_label": 1
+        },
+        "sti-overview": {
+          "single_best_answer": 2,
+          "true_false": 1,
+          "multiple_response": 1
+        },
+        "syphilis": {
+          "single_best_answer": 3,
+          "multiple_response": 1
+        },
+        "gonorrhoea": {
+          "single_best_answer": 2,
+          "multiple_response": 1,
+          "ordering": 1,
+          "short_answer": 1
+        }
+      },
+      "minimumAbsoluteDeviation": 2
+    },
+    "nervous-system-pathology": {
+      "suppliedDifficultyTargets": {
+        "foundation": 14,
+        "intermediate": 29,
+        "advanced": 7
+      },
+      "difficultyTargets": {
+        "foundation": 13,
+        "intermediate": 29,
+        "advanced": 8
+      },
+      "sectionFormatTargets": {
+        "cns-supporting-cells-meninges": {
+          "single_best_answer": 2,
+          "true_false": 1,
+          "ordering": 1,
+          "image_hotspot": 1,
+          "short_answer": 1
+        },
+        "hydrocephalus": {
+          "single_best_answer": 3,
+          "extended_matching": 1
+        },
+        "cns-infection-routes": {
+          "single_best_answer": 3,
+          "true_false": 1,
+          "matching": 2
+        },
+        "meningitis": {
+          "true_false": 1,
+          "matching": 1,
+          "extended_matching": 2,
+          "ordering": 1,
+          "image_hotspot": 1,
+          "short_answer": 1
+        },
+        "encephalitis-brain-abscess": {
+          "single_best_answer": 1,
+          "true_false": 1,
+          "multiple_response": 1,
+          "matching": 1,
+          "image_hotspot": 1,
+          "image_label": 1
+        },
+        "cerebrovascular-disease": {
+          "single_best_answer": 2,
+          "multiple_response": 1,
+          "matching": 1,
+          "extended_matching": 1
+        },
+        "intracranial-haemorrhage": {
+          "multiple_response": 1,
+          "ordering": 1,
+          "image_label": 1,
+          "short_answer": 1
+        },
+        "traumatic-brain-injury": {
+          "single_best_answer": 2,
+          "multiple_response": 1
+        },
+        "gliomas-medulloblastoma": {
+          "single_best_answer": 3,
+          "multiple_response": 1
+        },
+        "other-cns-tumours": {
+          "single_best_answer": 3,
+          "multiple_response": 1,
+          "ordering": 1
+        }
+      },
+      "minimumAbsoluteDeviation": 2
+    },
+    "renal-urinary-pathology": {
+      "suppliedDifficultyTargets": {
+        "foundation": 14,
+        "intermediate": 29,
+        "advanced": 7
+      },
+      "difficultyTargets": {
+        "foundation": 13,
+        "intermediate": 29,
+        "advanced": 8
+      },
+      "sectionFormatTargets": {
+        "renal-congenital-anomalies": {
+          "single_best_answer": 2,
+          "true_false": 1,
+          "matching": 1,
+          "image_hotspot": 1,
+          "short_answer": 1
+        },
+        "renal-cystic-disease": {
+          "single_best_answer": 2,
+          "matching": 1,
+          "extended_matching": 1
+        },
+        "glomerular-syndromes-biopsy": {
+          "single_best_answer": 2,
+          "true_false": 1,
+          "extended_matching": 2,
+          "image_hotspot": 1
+        },
+        "immune-nephritic-disease": {
+          "single_best_answer": 2,
+          "matching": 2,
+          "extended_matching": 1
+        },
+        "mpgn-alport": {
+          "true_false": 1,
+          "multiple_response": 1,
+          "matching": 1,
+          "image_hotspot": 1,
+          "image_label": 1,
+          "short_answer": 1
+        },
+        "nephrotic-glomerulopathies": {
+          "single_best_answer": 2,
+          "multiple_response": 1
+        },
+        "secondary-chronic-glomerular": {
+          "true_false": 1,
+          "ordering": 1,
+          "image_label": 1
+        },
+        "tubulointerstitial-disease": {
+          "single_best_answer": 1,
+          "multiple_response": 1
+        },
+        "acute-tubular-injury": {
+          "single_best_answer": 1,
+          "ordering": 1,
+          "short_answer": 1
+        },
+        "urolithiasis-obstruction": {
+          "single_best_answer": 1,
+          "multiple_response": 1
+        },
+        "renal-vascular-disease": {
+          "single_best_answer": 1,
+          "ordering": 1
+        },
+        "renal-tumours": {
+          "single_best_answer": 3,
+          "multiple_response": 1
+        },
+        "ureter-bladder-pathology": {
+          "single_best_answer": 2,
+          "multiple_response": 1,
+          "ordering": 1
+        }
+      },
+      "minimumAbsoluteDeviation": 2
+    }
+  }
+}
