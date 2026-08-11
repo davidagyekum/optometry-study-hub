@@ -87,7 +87,7 @@ describe('release profiles', () => {
       expect(releaseFlagsFromEnvironment(environment)).toEqual(RELEASE_PROFILES[profile]);
       const allContent = profile === 'all-course-content-public';
       expect(RELEASE_PROFILES[profile].hvpDepthColourExpansion).toBe(allContent);
-      expect(RELEASE_PROFILES[profile].systemicPathologyExpansion).toBe(false);
+      expect(RELEASE_PROFILES[profile].systemicPathologyExpansion).toBe(allContent);
       expect(RELEASE_PROFILES[profile].opt370SchematicEyeRefractiveStates).toBe(allContent);
       expect(RELEASE_PROFILES[profile].opt370MultifocalFoundations).toBe(allContent);
       expect(RELEASE_PROFILES[profile].opt370ProgressiveAdditionLenses).toBe(allContent);

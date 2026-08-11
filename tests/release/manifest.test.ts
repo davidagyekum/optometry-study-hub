@@ -132,7 +132,7 @@ describe('release manifest', () => {
     expect(report).toContain('400 gated Systemic Pathology expansion draft questions');
   });
 
-  it('binds the publishable all-content profile to 15 modules and 90 sections', () => {
+  it('binds the publishable all-content profile to 20 modules and 141 sections', () => {
     const allContentIdentity = identity({
       profile: 'all-course-content-public',
       flags: RELEASE_PROFILES['all-course-content-public'],
@@ -154,9 +154,9 @@ describe('release manifest', () => {
 
     expect(manifest.flags).toEqual(RELEASE_PROFILES['all-course-content-public']);
     expect(manifest.flags.assessmentPilot).toBe(false);
-    expect(manifest.content.modules).toBe(15);
-    expect(manifest.content.studySections).toBe(90);
-    expect(manifest.flags.systemicPathologyExpansion).toBe(false);
+    expect(manifest.content.modules).toBe(20);
+    expect(manifest.content.studySections).toBe(141);
+    expect(manifest.flags.systemicPathologyExpansion).toBe(true);
     expect(manifest.content.courseAlignedQuestionRecords).toBe(1640);
   });
 

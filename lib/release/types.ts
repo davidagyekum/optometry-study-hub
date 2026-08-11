@@ -111,8 +111,8 @@ export const releaseManifestSchema = z.strictObject({
   }),
   content: z.strictObject({
     courses: z.literal(6),
-    modules: z.union([z.literal(13), z.literal(15)]),
-    studySections: z.union([z.literal(72), z.literal(90)]),
+    modules: z.union([z.literal(13), z.literal(15), z.literal(20)]),
+    studySections: z.union([z.literal(72), z.literal(90), z.literal(141)]),
     legacyQuestions: z.literal(400),
     curatedQuestions: z.literal(680),
     curatedQuestionsScope: z.literal('established-eight-bank-release'),

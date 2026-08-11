@@ -1,5 +1,15 @@
 # AI Handoff - Full-curated release hardening
 
+## Systemic Pathology expansion production continuation
+
+- Branch checkpoint: `codex/systemic-pathology-expansion`, originally `f647c5a` on current `origin/main` `7b818ff`.
+- Five additions remain under the existing `systemic-pathology` course: `lymphoreticular-pathology`, `female-genital-pregnancy-breast-pathology`, `male-genital-urinary-sti-pathology`, `nervous-system-pathology`, and `renal-urinary-pathology`. The original Systemic Pathology review module and 80-question bank remain intact.
+- Expansion evidence: 51 sections, 400 draft questions, 102 draft objectives, 20 answer-neutral SVGs, and five canonical bank hashes recorded by the release manifest.
+- `NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_EXPANSION` is exact-string gated and remains false in `.env.example` and all historical profiles. The publishable `all-course-content-public` profile enables it alongside all pre-existing live course content, with the Aqueous engineering pilot disabled.
+- Production contract: six courses, 20 visible modules, 141 sections, 20 controlled experiences, and 1,640 course-aligned records (680 established + 400 OPT 370 + 160 HVP extension + 400 pathology expansion). The frozen legacy 400 remain compatibility-only.
+- StoreV2 remains version 2 at `optometry-study-hub:v2`; rollback key `opt376-study-state:v1`; no D1, R2, database, or migration.
+- Source ambiguities remain documented in `docs/systemic-pathology-expansion/SOURCE_AMBIGUITIES.md`; none of the new material is lecturer-approved.
+
 ## Checkpoint
 
 - Branch: `codex/full-curated-release`

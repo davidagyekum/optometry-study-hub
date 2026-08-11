@@ -228,7 +228,7 @@ export const RELEASE_PROFILES: Record<ReleaseProfileId, ReleaseFlags> = {
     environmentalVisionCuratedPractice: true,
     autonomicPharmacologyCuratedPractice: true,
     systemicPathologyCuratedPractice: true,
-    systemicPathologyExpansion: false,
+    systemicPathologyExpansion: true,
     opt370SchematicEyeRefractiveStates: true,
     opt370MultifocalFoundations: true,
     opt370ProgressiveAdditionLenses: true,

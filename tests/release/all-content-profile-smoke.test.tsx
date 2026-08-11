@@ -36,16 +36,17 @@ describeAllContent('all-course-content production profile smoke', () => {
     vi.restoreAllMocks();
   });
 
-  it('exposes the exact 6/15/90 library and 15 controlled experiences', () => {
+  it('exposes the exact 6/20/141 library and 20 controlled experiences', () => {
     expect(process.env.OPTOMETRY_RELEASE_PROFILE).toBe('all-course-content-public');
     expect(courses).toHaveLength(6);
-    expect(modules).toHaveLength(15);
-    expect(modules.reduce((total, module) => total + module.sections.length, 0)).toBe(90);
-    expect(enabledCuratedExperienceSummaries()).toHaveLength(15);
+    expect(modules).toHaveLength(20);
+    expect(modules.reduce((total, module) => total + module.sections.length, 0)).toBe(141);
+    expect(enabledCuratedExperienceSummaries()).toHaveLength(20);
     expect(isAssessmentPilotEnabled()).toBe(false);
 
     const hvp = courses.find((course) => course.id === 'human-visual-perception');
     const dispensing = courses.find((course) => course.id === 'dispensing-optics-ii');
+    const pathology = courses.find((course) => course.id === 'systemic-pathology');
     expect(hvp?.moduleIds).toEqual([
       'human-visual-perception',
       'hvp-depth-perception',
@@ -58,12 +59,20 @@ describeAllContent('all-course-content production profile smoke', () => {
       'pd-and-dispensing',
       'special-lenses',
     ]);
+    expect(pathology?.moduleIds).toEqual([
+      'systemic-pathology',
+      'lymphoreticular-pathology',
+      'female-genital-pregnancy-breast-pathology',
+      'male-genital-urinary-sti-pathology',
+      'nervous-system-pathology',
+      'renal-urinary-pathology',
+    ]);
   });
 
-  it('renders the production homepage with six courses and 1,240 questions', () => {
+  it('renders the production homepage with six courses and 1,640 questions', () => {
     render(<StudyApp />);
     expect(document.querySelectorAll('.course-card')).toHaveLength(6);
-    expect(screen.getByText(/1,240 draft course-aligned questions/i)).toBeInTheDocument();
+    expect(screen.getByText(/1,640 draft course-aligned questions/i)).toBeInTheDocument();
   });
 
   it('renders three HVP modules and five Dispensing modules', () => {
@@ -78,5 +87,15 @@ describeAllContent('all-course-content production profile smoke', () => {
     render(<StudyApp />);
     expect(document.querySelectorAll('.module-card')).toHaveLength(5);
     expect(screen.getAllByRole('button', { name: 'Practice this module' })).toHaveLength(5);
+  });
+
+  it('renders the original Systemic Pathology review plus five expansion modules', () => {
+    window.history.replaceState({}, '', '/course/systemic-pathology');
+    render(<StudyApp />);
+    expect(document.querySelectorAll('.module-card')).toHaveLength(6);
+    expect(screen.getByRole('heading', { name: 'Systemic Pathology Review' }))
+      .toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Pathology of the Nervous System' }))
+      .toBeInTheDocument();
   });
 });
