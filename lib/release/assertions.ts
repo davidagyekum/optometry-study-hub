@@ -15,6 +15,11 @@ import { bloodSupplyCandidateBank } from '@/content/question-bank/opt376/blood-s
 import { environmentalVisionCandidateBank } from '@/content/question-bank/opt508/environmental-vision/bank';
 import { autonomicPharmacologyCandidateBank } from '@/content/question-bank/pharmacology/autonomic-pharmacology/bank';
 import { systemicPathologyCandidateBank } from '@/content/question-bank/systemic-pathology/systemic-pathology/bank';
+import { lymphoreticularPathologyQuestionBank } from '@/content/question-bank/systemic-pathology-expansion/lymphoreticular-pathology/bank';
+import { femaleGenitalPregnancyBreastPathologyQuestionBank } from '@/content/question-bank/systemic-pathology-expansion/female-genital-pregnancy-breast-pathology/bank';
+import { maleGenitalUrinaryStiPathologyQuestionBank } from '@/content/question-bank/systemic-pathology-expansion/male-genital-urinary-sti-pathology/bank';
+import { nervousSystemPathologyQuestionBank } from '@/content/question-bank/systemic-pathology-expansion/nervous-system-pathology/bank';
+import { renalUrinaryPathologyQuestionBank } from '@/content/question-bank/systemic-pathology-expansion/renal-urinary-pathology/bank';
 import { multifocalFoundationsQuestionBank } from '@/content/question-bank/opt370/multifocal-foundations/bank';
 import { pdAndDispensingQuestionBank } from '@/content/question-bank/opt370/pd-and-dispensing/bank';
 import { progressiveAdditionLensesQuestionBank } from '@/content/question-bank/opt370/progressive-addition-lenses/bank';
@@ -60,6 +65,27 @@ export const EXPECTED_AUTONOMIC_PHARMACOLOGY_CHECKSUM =
 
 export const EXPECTED_SYSTEMIC_PATHOLOGY_CHECKSUM =
   '06ed91a7323147e8eb9ce1fe6d4813209d986d0b4e4664d55136a012d544b379';
+
+export const EXPECTED_SYSTEMIC_PATHOLOGY_EXPANSION_CHECKSUMS = {
+  lymphoreticularPathology:
+    '7afcb8f1cbba1bdcbe1e1d053c7a3fd72473a35327605ed2ad605439ab74ff07',
+  femaleGenitalPregnancyBreastPathology:
+    '7710770380917c775f5c091661900af3e3145cce99ef5d36107515147f70a908',
+  maleGenitalUrinaryStiPathology:
+    '699052c66a8db3cf6ca85f767c9d7e7f33343c21e84b7943a0ef1e7c658a7010',
+  nervousSystemPathology:
+    'bcddd47e9d2c80ee9139c4124fa2b8c6a1136e1fe460b0989e552adc0db659fe',
+  renalUrinaryPathology:
+    '2f9194281d789bc97f8f90fa6b8d19d87fe53b110eb128a48011ab102c735a90',
+} as const;
+
+export const SYSTEMIC_PATHOLOGY_EXPANSION_BANKS = [
+  lymphoreticularPathologyQuestionBank,
+  femaleGenitalPregnancyBreastPathologyQuestionBank,
+  maleGenitalUrinaryStiPathologyQuestionBank,
+  nervousSystemPathologyQuestionBank,
+  renalUrinaryPathologyQuestionBank,
+] as const;
 
 export const EXPECTED_OPT370_CHECKSUMS = {
   schematicEyeRefractiveStates:
@@ -181,6 +207,32 @@ export function systemicPathologyChecksum(): string {
     .digest('hex');
 }
 
+export function systemicPathologyExpansionChecksums(): Record<
+  keyof typeof EXPECTED_SYSTEMIC_PATHOLOGY_EXPANSION_CHECKSUMS,
+  string
+> {
+  const checksum = (path: string) => createHash('sha256')
+    .update(readFileSync(path))
+    .digest('hex');
+  return {
+    lymphoreticularPathology: checksum(
+      'content/question-bank/systemic-pathology-expansion/lymphoreticular-pathology/bank.json',
+    ),
+    femaleGenitalPregnancyBreastPathology: checksum(
+      'content/question-bank/systemic-pathology-expansion/female-genital-pregnancy-breast-pathology/bank.json',
+    ),
+    maleGenitalUrinaryStiPathology: checksum(
+      'content/question-bank/systemic-pathology-expansion/male-genital-urinary-sti-pathology/bank.json',
+    ),
+    nervousSystemPathology: checksum(
+      'content/question-bank/systemic-pathology-expansion/nervous-system-pathology/bank.json',
+    ),
+    renalUrinaryPathology: checksum(
+      'content/question-bank/systemic-pathology-expansion/renal-urinary-pathology/bank.json',
+    ),
+  };
+}
+
 export function aqueousVitreousChecksum(): string {
   return createHash('sha256')
     .update(readFileSync(
@@ -217,7 +269,7 @@ export function trackedEnabledReleaseEnvironmentFiles(): string[] {
     cwd: process.cwd(),
     encoding: 'utf8',
   }).split(/\r?\n/).filter(Boolean);
-  return files.filter((file) => /NEXT_PUBLIC_ENABLE_(?:ASSESSMENT_PILOT|HVP_CURATED_PRACTICE|HVP_DEPTH_COLOUR_EXPANSION|TISSUE_FOUNDATIONS_CURATED_PRACTICE|OCULAR_ADNEXA_CURATED_PRACTICE|AQUEOUS_VITREOUS_CURATED_PRACTICE|BLOOD_SUPPLY_CURATED_PRACTICE|ENVIRONMENTAL_VISION_CURATED_PRACTICE|AUTONOMIC_PHARMACOLOGY_CURATED_PRACTICE|SYSTEMIC_PATHOLOGY_CURATED_PRACTICE|OPT370_SCHEMATIC_EYE_REFRACTIVE_STATES|OPT370_MULTIFOCAL_FOUNDATIONS|OPT370_PROGRESSIVE_ADDITION_LENSES|OPT370_PD_AND_DISPENSING|OPT370_SPECIAL_LENSES)=true/.test(
+  return files.filter((file) => /NEXT_PUBLIC_ENABLE_(?:ASSESSMENT_PILOT|HVP_CURATED_PRACTICE|HVP_DEPTH_COLOUR_EXPANSION|TISSUE_FOUNDATIONS_CURATED_PRACTICE|OCULAR_ADNEXA_CURATED_PRACTICE|AQUEOUS_VITREOUS_CURATED_PRACTICE|BLOOD_SUPPLY_CURATED_PRACTICE|ENVIRONMENTAL_VISION_CURATED_PRACTICE|AUTONOMIC_PHARMACOLOGY_CURATED_PRACTICE|SYSTEMIC_PATHOLOGY_CURATED_PRACTICE|SYSTEMIC_PATHOLOGY_EXPANSION|OPT370_SCHEMATIC_EYE_REFRACTIVE_STATES|OPT370_MULTIFOCAL_FOUNDATIONS|OPT370_PROGRESSIVE_ADDITION_LENSES|OPT370_PD_AND_DISPENSING|OPT370_SPECIAL_LENSES)=true/.test(
     readFileSync(file, 'utf8'),
   ));
 }
@@ -232,8 +284,12 @@ export function aqueousPilotHashes(): Record<string, string> {
 export function collectReleaseAssertions(): ReleaseAssertion[] {
   const sectionCount = modules.reduce((total, module) => total + module.sections.length, 0);
   const expansionEnabled = process.env.NEXT_PUBLIC_ENABLE_HVP_DEPTH_COLOUR_EXPANSION === 'true';
-  const expectedModuleCount = expansionEnabled ? 15 : 13;
-  const expectedSectionCount = expansionEnabled ? 90 : 72;
+  const systemicPathologyExpansionEnabled =
+    process.env.NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_EXPANSION === 'true';
+  const expectedModuleCount = 13 + (expansionEnabled ? 2 : 0)
+    + (systemicPathologyExpansionEnabled ? 5 : 0);
+  const expectedSectionCount = 72 + (expansionEnabled ? 18 : 0)
+    + (systemicPathologyExpansionEnabled ? 51 : 0);
   const legacyQuestionCount = modules.reduce(
     (total, module) => total + questionsFor(module).length,
     0,
@@ -270,6 +326,22 @@ export function collectReleaseAssertions(): ReleaseAssertion[] {
       ? [question.image.src]
       : []),
   )).size;
+  const systemicPathologyExpansionQuestions = SYSTEMIC_PATHOLOGY_EXPANSION_BANKS.flatMap(
+    (bank) => [...bank.questions],
+  );
+  const systemicPathologyExpansionObjectives = SYSTEMIC_PATHOLOGY_EXPANSION_BANKS.flatMap(
+    (bank) => [...bank.objectives],
+  );
+  const systemicPathologyExpansionSectionCount = new Set(
+    systemicPathologyExpansionQuestions.map((question) => question.sectionId),
+  ).size;
+  const systemicPathologyExpansionSvgCount = new Set(
+    systemicPathologyExpansionQuestions.flatMap(
+      (question) => ('image' in question && question.image.src.endsWith('.svg')
+        ? [question.image.src]
+        : []),
+    ),
+  ).size;
   const hvpSvgCount = new Set(humanVisualPerceptionCandidateBank.questions.flatMap(
     (question) => ('image' in question && question.image.src.endsWith('.svg')
       ? [question.image.src]
@@ -368,8 +440,29 @@ export function collectReleaseAssertions(): ReleaseAssertion[] {
     assertion(
       'course-aligned-question-records',
       curatedQuestionCount + opt370QuestionCount
-        + hvpDepthColourQuestions.length === 1240,
-      `${curatedQuestionCount} established curated + ${opt370QuestionCount} OPT 370 draft + ${hvpDepthColourQuestions.length} HVP gated draft = ${curatedQuestionCount + opt370QuestionCount + hvpDepthColourQuestions.length}`,
+        + hvpDepthColourQuestions.length
+        + systemicPathologyExpansionQuestions.length === 1640,
+      `${curatedQuestionCount} established curated + ${opt370QuestionCount} OPT 370 draft + ${hvpDepthColourQuestions.length} HVP gated draft + ${systemicPathologyExpansionQuestions.length} Systemic Pathology gated draft = ${curatedQuestionCount + opt370QuestionCount + hvpDepthColourQuestions.length + systemicPathologyExpansionQuestions.length}`,
+    ),
+    assertion(
+      'systemic-pathology-expansion-draft-content',
+      SYSTEMIC_PATHOLOGY_EXPANSION_BANKS.length === 5
+        && SYSTEMIC_PATHOLOGY_EXPANSION_BANKS.every((bank) => bank.questions.length === 80)
+        && systemicPathologyExpansionQuestions.length === 400
+        && systemicPathologyExpansionObjectives.length === 102
+        && systemicPathologyExpansionSectionCount === 51,
+      `${systemicPathologyExpansionQuestions.length} draft questions; ${systemicPathologyExpansionObjectives.length} objectives; ${SYSTEMIC_PATHOLOGY_EXPANSION_BANKS.length} modules; ${systemicPathologyExpansionSectionCount} sections`,
+    ),
+    assertion(
+      'systemic-pathology-expansion-svg-assets',
+      systemicPathologyExpansionSvgCount === 20,
+      `${systemicPathologyExpansionSvgCount} unique SVG assessment figures`,
+    ),
+    assertion(
+      'systemic-pathology-expansion-checksums',
+      JSON.stringify(systemicPathologyExpansionChecksums())
+        === JSON.stringify(EXPECTED_SYSTEMIC_PATHOLOGY_EXPANSION_CHECKSUMS),
+      'All five Systemic Pathology expansion canonical bank SHA-256 values match.',
     ),
     assertion(
       'opt370-checksums',
@@ -557,8 +650,12 @@ export function collectReleaseAssertions(): ReleaseAssertion[] {
         && HVP_DEPTH_COLOUR_BANKS.every((bank) => (
           bank.questions.every((question) => question.reviewStatus === 'draft')
           && bank.objectives.every((objective) => objective.reviewStatus === 'draft')
+        ))
+        && SYSTEMIC_PATHOLOGY_EXPANSION_BANKS.every((bank) => (
+          bank.questions.every((question) => question.reviewStatus === 'draft')
+          && bank.objectives.every((objective) => objective.reviewStatus === 'draft')
         )),
-      'All established curated, OPT 370 and HVP Depth + Colour questions and objectives remain draft.',
+      'All established curated, OPT 370, HVP Depth + Colour and Systemic Pathology expansion questions and objectives remain draft.',
     ),
     assertion(
       'storage-identity',
@@ -610,6 +707,9 @@ export function collectReleaseAssertions(): ReleaseAssertion[] {
         )
         && envExample.includes(
           'NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_CURATED_PRACTICE=false',
+        )
+        && envExample.includes(
+          'NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_EXPANSION=false',
         )
         && envExample.includes(
           'NEXT_PUBLIC_ENABLE_OPT370_SCHEMATIC_EYE_REFRACTIVE_STATES=false',

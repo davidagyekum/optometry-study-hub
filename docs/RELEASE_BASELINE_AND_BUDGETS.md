@@ -345,3 +345,32 @@ notes and answer-bearing assessment closures. The registry audit still proves
 that OPT 370 answers remain absent from initial, server and unrelated course
 closures; no isolation assertion was waived. Build duration remains
 observational.
+
+## Systemic Pathology all-content production remeasurement
+
+The clean committed pathology-expansion head `3c62295` was measured with the
+bundled Node 24 runtime after enabling its five route-lazy modules only in
+`all-course-content-public`. Historical and disabled profiles retained their
+existing semantics and passed without budget changes.
+
+| Metric | Measured baseline | 10% ceiling |
+|---|---:|---:|
+| Total output | 15,285,217 bytes | 16,813,739 bytes |
+| Client JavaScript | 4,833,615 bytes | 5,316,977 bytes |
+| Initial Home JavaScript | 665,810 bytes | 732,391 bytes |
+| Practice Hub base closure | 665,810 bytes | 732,391 bytes |
+| Progress Hub base closure | 665,810 bytes | 732,391 bytes |
+| HVP-enabled Practice closure | 1,015,379 bytes | 1,116,917 bytes |
+| HVP-enabled Progress closure | 1,015,379 bytes | 1,116,917 bytes |
+| Incremental controlled HVP | 430,646 bytes | 473,711 bytes |
+| Incremental HVP analytics | 349,569 bytes | 384,526 bytes |
+| Combined incremental HVP | 452,917 bytes | 498,209 bytes |
+| Largest emitted asset | 806,783 bytes | 887,462 bytes |
+| Output files | 316 | observational |
+| Build duration | 9,814 ms | observational |
+
+The increase is the expected output for five authored Notes V3 manuscripts,
+five 80-question banks, 20 SVG assets, and their lazy practice/progress
+closures. The accompanying audit continues to require answer identity to be
+absent from initial and server closures and from unrelated banks; no isolation
+or route-closure assertion is relaxed.

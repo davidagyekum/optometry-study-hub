@@ -28,6 +28,7 @@ export const releaseFlagsSchema = z.strictObject({
   environmentalVisionCuratedPractice: z.boolean(),
   autonomicPharmacologyCuratedPractice: z.boolean(),
   systemicPathologyCuratedPractice: z.boolean(),
+  systemicPathologyExpansion: z.boolean(),
   opt370SchematicEyeRefractiveStates: z.boolean(),
   opt370MultifocalFoundations: z.boolean(),
   opt370ProgressiveAdditionLenses: z.boolean(),
@@ -110,8 +111,8 @@ export const releaseManifestSchema = z.strictObject({
   }),
   content: z.strictObject({
     courses: z.literal(6),
-    modules: z.union([z.literal(13), z.literal(15)]),
-    studySections: z.union([z.literal(72), z.literal(90)]),
+    modules: z.union([z.literal(13), z.literal(15), z.literal(20)]),
+    studySections: z.union([z.literal(72), z.literal(90), z.literal(141)]),
     legacyQuestions: z.literal(400),
     curatedQuestions: z.literal(680),
     curatedQuestionsScope: z.literal('established-eight-bank-release'),
@@ -131,7 +132,29 @@ export const releaseManifestSchema = z.strictObject({
         'd9a3011c77cd9cdcfcefff3dab9b24daf9296966397b00c389d32a9a151f0351',
       ),
     }),
-    courseAlignedQuestionRecords: z.literal(1240),
+    systemicPathologyExpansionDraftQuestions: z.literal(400),
+    systemicPathologyExpansionDraftObjectives: z.literal(102),
+    systemicPathologyExpansionDraftModules: z.literal(5),
+    systemicPathologyExpansionDraftSections: z.literal(51),
+    systemicPathologyExpansionSvgDiagrams: z.literal(20),
+    systemicPathologyExpansionChecksums: z.strictObject({
+      lymphoreticularPathology: z.literal(
+        '7afcb8f1cbba1bdcbe1e1d053c7a3fd72473a35327605ed2ad605439ab74ff07',
+      ),
+      femaleGenitalPregnancyBreastPathology: z.literal(
+        '7710770380917c775f5c091661900af3e3145cce99ef5d36107515147f70a908',
+      ),
+      maleGenitalUrinaryStiPathology: z.literal(
+        '699052c66a8db3cf6ca85f767c9d7e7f33343c21e84b7943a0ef1e7c658a7010',
+      ),
+      nervousSystemPathology: z.literal(
+        'bcddd47e9d2c80ee9139c4124fa2b8c6a1136e1fe460b0989e552adc0db659fe',
+      ),
+      renalUrinaryPathology: z.literal(
+        '2f9194281d789bc97f8f90fa6b8d19d87fe53b110eb128a48011ab102c735a90',
+      ),
+    }),
+    courseAlignedQuestionRecords: z.literal(1640),
     opt370Checksums: z.strictObject({
       schematicEyeRefractiveStates: z.literal(
         '602b831f1206dedac93785041c13e8165370a19701ddf401908eb86503efc46a',
@@ -226,9 +249,11 @@ export const releaseManifestSchema = z.strictObject({
       opt370Objectives: reviewCountsSchema,
       hvpDepthColourQuestions: reviewCountsSchema,
       hvpDepthColourObjectives: reviewCountsSchema,
+      systemicPathologyExpansionQuestions: reviewCountsSchema,
+      systemicPathologyExpansionObjectives: reviewCountsSchema,
     }),
     academicStatus: z.literal(
-      'Established curated, OPT 370 and HVP Depth + Colour course-aligned questions remain draft educational practice; not lecturer-approved examination items.',
+      'Established curated, OPT 370, HVP Depth + Colour and Systemic Pathology expansion course-aligned questions remain draft educational practice; not lecturer-approved examination items.',
     ),
   }),
   assessment: z.strictObject({

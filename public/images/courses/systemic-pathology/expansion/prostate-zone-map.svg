@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Prostate transition and peripheral zones">
+<rect width="1200" height="675" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="92" fill="#17324D"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="white">Prostate transition and peripheral zones</text>
+<rect x="45" y="125" width="1110" height="500" rx="24" fill="white" stroke="#17324D" stroke-width="4"/>
+<rect x="433.5" y="295.0" width="333.0" height="150.0" rx="18" fill="#DCEAF7" stroke="#17324D" stroke-width="3"/>
+<circle cx="457.5" cy="319.0" r="16" fill="#17324D"/>
+<text x="457.5" y="325.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">1</text>
+<text x="600.0" y="378.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Transition zone</text>
+<rect x="244.8" y="205.0" width="710.4" height="320.0" rx="18" fill="#F4E3C1" stroke="#17324D" stroke-width="3"/>
+<circle cx="268.8" cy="229.0" r="16" fill="#17324D"/>
+<text x="268.8" y="235.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">2</text>
+<text x="600.0" y="373.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Peripheral zone</text>
+<rect x="555.6" y="215.0" width="88.8" height="320.0" rx="18" fill="#E1F0E5" stroke="#17324D" stroke-width="3"/>
+<circle cx="579.6" cy="239.0" r="16" fill="#17324D"/>
+<text x="579.6" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">3</text>
+<text x="600.0" y="383.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Prostatic urethra</text>
+<text x="600" y="650" text-anchor="middle" font-family="Arial" font-size="17" fill="#526273">Original answer-neutral teaching diagram • Systemic Pathology expansion</text>
+</svg>

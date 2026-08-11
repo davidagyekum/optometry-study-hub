@@ -1,0 +1,574 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "renal-congenital-anomalies-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "renal-congenital-anomalies",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Congenital renal anomalies.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "renal-congenital-anomalies",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "renal-congenital-anomalies-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "renal-congenital-anomalies",
+    "statement": "Apply the lecture evidence in Congenital renal anomalies to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "renal-congenital-anomalies",
+      "application"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "renal-cystic-disease-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "renal-cystic-disease",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Renal cystic diseases.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "renal-cystic-disease",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "renal-cystic-disease-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "renal-cystic-disease",
+    "statement": "Apply the lecture evidence in Renal cystic diseases to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "renal-cystic-disease",
+      "application"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "glomerular-syndromes-biopsy-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "glomerular-syndromes-biopsy",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Glomerular syndromes and renal biopsy.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "glomerular-syndromes-biopsy",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "glomerular-syndromes-biopsy-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "glomerular-syndromes-biopsy",
+    "statement": "Apply the lecture evidence in Glomerular syndromes and renal biopsy to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "glomerular-syndromes-biopsy",
+      "application"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "immune-nephritic-disease-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "immune-nephritic-disease",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Postinfectious, crescentic and IgA nephritis.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "immune-nephritic-disease",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "immune-nephritic-disease-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "immune-nephritic-disease",
+    "statement": "Apply the lecture evidence in Postinfectious, crescentic and IgA nephritis to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "immune-nephritic-disease",
+      "application"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mpgn-alport-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "mpgn-alport",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in MPGN and Alport syndrome.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "mpgn-alport",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mpgn-alport-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "mpgn-alport",
+    "statement": "Apply the lecture evidence in MPGN and Alport syndrome to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "mpgn-alport",
+      "application"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "nephrotic-glomerulopathies-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "nephrotic-glomerulopathies",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Primary nephrotic glomerulopathies.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "nephrotic-glomerulopathies",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "nephrotic-glomerulopathies-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "nephrotic-glomerulopathies",
+    "statement": "Apply the lecture evidence in Primary nephrotic glomerulopathies to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "nephrotic-glomerulopathies",
+      "application"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "secondary-chronic-glomerular-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "secondary-chronic-glomerular",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Secondary and chronic glomerular disease.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "secondary-chronic-glomerular",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "secondary-chronic-glomerular-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "secondary-chronic-glomerular",
+    "statement": "Apply the lecture evidence in Secondary and chronic glomerular disease to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "secondary-chronic-glomerular",
+      "application"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "tubulointerstitial-disease-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "tubulointerstitial-disease",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Tubulointerstitial nephritis and pyelonephritis.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "tubulointerstitial-disease",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "tubulointerstitial-disease-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "tubulointerstitial-disease",
+    "statement": "Apply the lecture evidence in Tubulointerstitial nephritis and pyelonephritis to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "tubulointerstitial-disease",
+      "application"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "acute-tubular-injury-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "acute-tubular-injury",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Acute tubular injury.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "acute-tubular-injury",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "acute-tubular-injury-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "acute-tubular-injury",
+    "statement": "Apply the lecture evidence in Acute tubular injury to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "acute-tubular-injury",
+      "application"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "urolithiasis-obstruction-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "urolithiasis-obstruction",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Urolithiasis and urinary obstruction.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "urolithiasis-obstruction",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "urolithiasis-obstruction-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "urolithiasis-obstruction",
+    "statement": "Apply the lecture evidence in Urolithiasis and urinary obstruction to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "urolithiasis-obstruction",
+      "application"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "renal-vascular-disease-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "renal-vascular-disease",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Renal vascular disease.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "renal-vascular-disease",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "renal-vascular-disease-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "renal-vascular-disease",
+    "statement": "Apply the lecture evidence in Renal vascular disease to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "renal-vascular-disease",
+      "application"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "renal-tumours-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "renal-tumours",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Renal tumours.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "renal-tumours",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "renal-tumours-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "renal-tumours",
+    "statement": "Apply the lecture evidence in Renal tumours to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "renal-tumours",
+      "application"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ureter-bladder-pathology-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "ureter-bladder-pathology",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Ureter and bladder pathology.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "ureter-bladder-pathology",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ureter-bladder-pathology-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "renal-urinary-pathology",
+    "sectionId": "ureter-bladder-pathology",
+    "statement": "Apply the lecture evidence in Ureter and bladder pathology to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "renal-urinary-pathology",
+      "ureter-bladder-pathology",
+      "application"
+    ],
+    "sourceIds": [
+      "renal-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  }
+]

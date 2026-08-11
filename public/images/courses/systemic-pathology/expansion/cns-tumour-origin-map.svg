@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Cell and tissue origins of CNS tumours">
+<rect width="1200" height="675" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="92" fill="#17324D"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="white">Cell and tissue origins of CNS tumours</text>
+<rect x="45" y="125" width="1110" height="500" rx="24" fill="white" stroke="#17324D" stroke-width="4"/>
+<rect x="89.4" y="215.0" width="233.1" height="300.0" rx="18" fill="#DCEAF7" stroke="#17324D" stroke-width="3"/>
+<circle cx="113.4" cy="239.0" r="16" fill="#17324D"/>
+<text x="113.4" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">1</text>
+<text x="205.9" y="373.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Astrocyte → astrocytoma</text>
+<rect x="355.8" y="215.0" width="233.1" height="300.0" rx="18" fill="#F4E3C1" stroke="#17324D" stroke-width="3"/>
+<circle cx="379.8" cy="239.0" r="16" fill="#17324D"/>
+<text x="379.8" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">2</text>
+<text x="472.4" y="373.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Oligodendrocyte → oligodendroglioma</text>
+<rect x="622.2" y="215.0" width="233.1" height="300.0" rx="18" fill="#E1F0E5" stroke="#17324D" stroke-width="3"/>
+<circle cx="646.2" cy="239.0" r="16" fill="#17324D"/>
+<text x="646.2" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">3</text>
+<text x="738.8" y="373.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Ependyma → ependymoma</text>
+<rect x="888.6" y="215.0" width="222.0" height="300.0" rx="18" fill="#E9DFF3" stroke="#17324D" stroke-width="3"/>
+<circle cx="912.6" cy="239.0" r="16" fill="#17324D"/>
+<text x="912.6" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">4</text>
+<text x="999.6" y="373.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Arachnoid cap cell → meningioma</text>
+<text x="600" y="650" text-anchor="middle" font-family="Arial" font-size="17" fill="#526273">Original answer-neutral teaching diagram • Systemic Pathology expansion</text>
+</svg>

@@ -13,6 +13,7 @@ import type { ReleaseBuildMetadata } from '@/lib/release/types';
 import { releaseManifestSchema } from '@/lib/release/types';
 
 const OPT370_DISABLED = {
+  systemicPathologyExpansion: false,
   opt370SchematicEyeRefractiveStates: false,
   opt370MultifocalFoundations: false,
   opt370ProgressiveAdditionLenses: false,
@@ -100,7 +101,12 @@ describe('release manifest', () => {
       hvpDepthColourDraftModules: 2,
       hvpDepthColourDraftSections: 18,
       hvpDepthColourSvgDiagrams: 8,
-      courseAlignedQuestionRecords: 1240,
+      systemicPathologyExpansionDraftQuestions: 400,
+      systemicPathologyExpansionDraftObjectives: 102,
+      systemicPathologyExpansionDraftModules: 5,
+      systemicPathologyExpansionDraftSections: 51,
+      systemicPathologyExpansionSvgDiagrams: 20,
+      courseAlignedQuestionRecords: 1640,
     });
     expect(manifest.content.reviewStatuses.opt370Questions).toMatchObject({ draft: 400 });
     expect(manifest.content.reviewStatuses.opt370Objectives).toMatchObject({ draft: 66 });
@@ -108,18 +114,25 @@ describe('release manifest', () => {
       .toMatchObject({ draft: 160 });
     expect(manifest.content.reviewStatuses.hvpDepthColourObjectives)
       .toMatchObject({ draft: 20 });
+    expect(manifest.content.reviewStatuses.systemicPathologyExpansionQuestions)
+      .toMatchObject({ draft: 400 });
+    expect(manifest.content.reviewStatuses.systemicPathologyExpansionObjectives)
+      .toMatchObject({ draft: 102 });
     expect(Object.values(manifest.content.opt370Checksums)).toHaveLength(5);
     expect(Object.values(manifest.content.hvpDepthColourChecksums)).toHaveLength(2);
+    expect(Object.values(manifest.content.systemicPathologyExpansionChecksums))
+      .toHaveLength(5);
     expect(manifest.content.academicStatus).toMatch(/not lecturer-approved/i);
     expect(() => assertManifestHasNoSensitivePaths(manifest)).not.toThrow();
     const report = renderReleaseReport(manifest);
     expect(report).toContain('Aqueous pilot: disabled');
     expect(report).toContain('exact output fingerprint');
-    expect(report).toContain('1240 course-aligned question records');
+    expect(report).toContain('1640 course-aligned question records');
     expect(report).toContain('160 gated HVP Depth + Colour draft questions');
+    expect(report).toContain('400 gated Systemic Pathology expansion draft questions');
   });
 
-  it('binds the publishable all-content profile to 15 modules and 90 sections', () => {
+  it('binds the publishable all-content profile to 20 modules and 141 sections', () => {
     const allContentIdentity = identity({
       profile: 'all-course-content-public',
       flags: RELEASE_PROFILES['all-course-content-public'],
@@ -141,9 +154,10 @@ describe('release manifest', () => {
 
     expect(manifest.flags).toEqual(RELEASE_PROFILES['all-course-content-public']);
     expect(manifest.flags.assessmentPilot).toBe(false);
-    expect(manifest.content.modules).toBe(15);
-    expect(manifest.content.studySections).toBe(90);
-    expect(manifest.content.courseAlignedQuestionRecords).toBe(1240);
+    expect(manifest.content.modules).toBe(20);
+    expect(manifest.content.studySections).toBe(141);
+    expect(manifest.flags.systemicPathologyExpansion).toBe(true);
+    expect(manifest.content.courseAlignedQuestionRecords).toBe(1640);
   });
 
   it('keeps deterministic identity stable across timestamps and runtimes', () => {

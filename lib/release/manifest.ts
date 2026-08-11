@@ -4,6 +4,7 @@ import hosting from '@/.openai/hosting.json';
 import { courses } from '@/content/legacy/courseCatalog';
 import { modules } from '@/content/legacy/moduleCatalog';
 import { hvpDepthColourModules } from '@/content/legacy/hvpDepthColourModules';
+import { systemicPathologyExpansionModules } from '@/content/legacy/systemicPathologyExpansionModules';
 import { aqueousVitreousCandidateBank } from '@/content/question-bank/opt376/aqueous-vitreous/bank';
 import { humanVisualPerceptionCandidateBank } from '@/content/question-bank/opt374/human-visual-perception/bank';
 import { hvpDepthPerceptionExtensionQuestionBank } from '@/content/question-bank/opt374/hvp-depth-perception/bank';
@@ -14,6 +15,11 @@ import { bloodSupplyCandidateBank } from '@/content/question-bank/opt376/blood-s
 import { environmentalVisionCandidateBank } from '@/content/question-bank/opt508/environmental-vision/bank';
 import { autonomicPharmacologyCandidateBank } from '@/content/question-bank/pharmacology/autonomic-pharmacology/bank';
 import { systemicPathologyCandidateBank } from '@/content/question-bank/systemic-pathology/systemic-pathology/bank';
+import { lymphoreticularPathologyQuestionBank } from '@/content/question-bank/systemic-pathology-expansion/lymphoreticular-pathology/bank';
+import { femaleGenitalPregnancyBreastPathologyQuestionBank } from '@/content/question-bank/systemic-pathology-expansion/female-genital-pregnancy-breast-pathology/bank';
+import { maleGenitalUrinaryStiPathologyQuestionBank } from '@/content/question-bank/systemic-pathology-expansion/male-genital-urinary-sti-pathology/bank';
+import { nervousSystemPathologyQuestionBank } from '@/content/question-bank/systemic-pathology-expansion/nervous-system-pathology/bank';
+import { renalUrinaryPathologyQuestionBank } from '@/content/question-bank/systemic-pathology-expansion/renal-urinary-pathology/bank';
 import { QUESTION_FORMATS } from '@/lib/assessment/constants';
 import {
   assertReleaseAssertions,
@@ -26,6 +32,7 @@ import {
   EXPECTED_ENVIRONMENTAL_VISION_CHECKSUM,
   EXPECTED_AUTONOMIC_PHARMACOLOGY_CHECKSUM,
   EXPECTED_SYSTEMIC_PATHOLOGY_CHECKSUM,
+  EXPECTED_SYSTEMIC_PATHOLOGY_EXPANSION_CHECKSUMS,
   EXPECTED_OPT370_CHECKSUMS,
   OPT370_BANKS,
   reviewStatusCounts,
@@ -115,20 +122,19 @@ export function createReleaseManifest(
   const assertions = assertReleaseAssertions();
   const baseModules = modules.filter((module) => (
     !hvpDepthColourModules.some((extension) => extension.id === module.id)
+    && !systemicPathologyExpansionModules.some((extension) => extension.id === module.id)
   ));
-  const baseSectionCount = baseModules.reduce(
+  const releasedModules = [
+    ...baseModules,
+    ...(identity.flags.hvpDepthColourExpansion ? hvpDepthColourModules : []),
+    ...(identity.flags.systemicPathologyExpansion
+      ? systemicPathologyExpansionModules
+      : []),
+  ];
+  const releasedSectionCount = releasedModules.reduce(
     (total, module) => total + module.sections.length,
     0,
   );
-  const releasedModules = identity.flags.hvpDepthColourExpansion
-    ? [...baseModules, ...hvpDepthColourModules]
-    : baseModules;
-  const releasedSectionCount = identity.flags.hvpDepthColourExpansion
-    ? baseSectionCount + hvpDepthColourModules.reduce(
-      (total, module) => total + module.sections.length,
-      0,
-    )
-    : baseSectionCount;
   const legacyQuestionCount = modules.reduce(
     (total, module) => total + module.facts.length,
     0,
@@ -160,6 +166,29 @@ export function createReleaseManifest(
   );
   const hvpDepthColourSvgDiagrams = new Set(
     hvpDepthColourQuestions.flatMap(
+      (question) => ('image' in question && question.image.src.endsWith('.svg')
+        ? [question.image.src]
+        : []),
+    ),
+  );
+  const systemicPathologyExpansionBanks = [
+    lymphoreticularPathologyQuestionBank,
+    femaleGenitalPregnancyBreastPathologyQuestionBank,
+    maleGenitalUrinaryStiPathologyQuestionBank,
+    nervousSystemPathologyQuestionBank,
+    renalUrinaryPathologyQuestionBank,
+  ] as const;
+  const systemicPathologyExpansionQuestions = systemicPathologyExpansionBanks.flatMap(
+    (bank) => [...bank.questions],
+  );
+  const systemicPathologyExpansionObjectives = systemicPathologyExpansionBanks.flatMap(
+    (bank) => [...bank.objectives],
+  );
+  const systemicPathologyExpansionSections = new Set(
+    systemicPathologyExpansionQuestions.map((question) => question.sectionId),
+  );
+  const systemicPathologyExpansionSvgDiagrams = new Set(
+    systemicPathologyExpansionQuestions.flatMap(
       (question) => ('image' in question && question.image.src.endsWith('.svg')
         ? [question.image.src]
         : []),
@@ -202,10 +231,22 @@ export function createReleaseManifest(
       hvpDepthColourDraftSections: hvpDepthColourSections.size,
       hvpDepthColourSvgDiagrams: hvpDepthColourSvgDiagrams.size,
       hvpDepthColourChecksums: EXPECTED_HVP_DEPTH_COLOUR_CHECKSUMS,
+      systemicPathologyExpansionDraftQuestions:
+        systemicPathologyExpansionQuestions.length,
+      systemicPathologyExpansionDraftObjectives:
+        systemicPathologyExpansionObjectives.length,
+      systemicPathologyExpansionDraftModules: systemicPathologyExpansionBanks.length,
+      systemicPathologyExpansionDraftSections:
+        systemicPathologyExpansionSections.size,
+      systemicPathologyExpansionSvgDiagrams:
+        systemicPathologyExpansionSvgDiagrams.size,
+      systemicPathologyExpansionChecksums:
+        EXPECTED_SYSTEMIC_PATHOLOGY_EXPANSION_CHECKSUMS,
       courseAlignedQuestionRecords:
         establishedCuratedQuestionCount
         + opt370Questions.length
-        + hvpDepthColourQuestions.length,
+        + hvpDepthColourQuestions.length
+        + systemicPathologyExpansionQuestions.length,
       opt370Checksums: EXPECTED_OPT370_CHECKSUMS,
       aqueousQuestions: aqueousVitreousCandidateBank.questions.length,
       aqueousObjectives: aqueousVitreousCandidateBank.objectives.length,
@@ -318,9 +359,15 @@ export function createReleaseManifest(
         opt370Objectives: reviewStatusCounts(opt370Objectives),
         hvpDepthColourQuestions: reviewStatusCounts(hvpDepthColourQuestions),
         hvpDepthColourObjectives: reviewStatusCounts(hvpDepthColourObjectives),
+        systemicPathologyExpansionQuestions: reviewStatusCounts(
+          systemicPathologyExpansionQuestions,
+        ),
+        systemicPathologyExpansionObjectives: reviewStatusCounts(
+          systemicPathologyExpansionObjectives,
+        ),
       },
       academicStatus:
-        'Established curated, OPT 370 and HVP Depth + Colour course-aligned questions remain draft educational practice; not lecturer-approved examination items.',
+        'Established curated, OPT 370, HVP Depth + Colour and Systemic Pathology expansion course-aligned questions remain draft educational practice; not lecturer-approved examination items.',
     },
     assessment: {
       supportedFormats: [...QUESTION_FORMATS],
@@ -389,7 +436,7 @@ export function renderReleaseReport(
 - Tree: \`${manifest.git.treeSha}\`
 - Built: ${manifest.builtAt}
 - Build profile: \`${manifest.build.identity.profile}\`
-- Build flags: Aqueous pilot \`${manifest.build.identity.flags.assessmentPilot}\`, HVP \`${manifest.build.identity.flags.hvpCuratedPractice}\`, HVP Depth + Colour \`${manifest.build.identity.flags.hvpDepthColourExpansion}\`, Tissue \`${manifest.build.identity.flags.tissueFoundationsCuratedPractice}\`, Ocular Adnexa \`${manifest.build.identity.flags.ocularAdnexaCuratedPractice}\`, Aqueous curated \`${manifest.build.identity.flags.aqueousVitreousCuratedPractice}\`, Blood Supply \`${manifest.build.identity.flags.bloodSupplyCuratedPractice}\`, Environmental Vision \`${manifest.build.identity.flags.environmentalVisionCuratedPractice}\`
+- Build flags: Aqueous pilot \`${manifest.build.identity.flags.assessmentPilot}\`, HVP \`${manifest.build.identity.flags.hvpCuratedPractice}\`, HVP Depth + Colour \`${manifest.build.identity.flags.hvpDepthColourExpansion}\`, Tissue \`${manifest.build.identity.flags.tissueFoundationsCuratedPractice}\`, Ocular Adnexa \`${manifest.build.identity.flags.ocularAdnexaCuratedPractice}\`, Aqueous curated \`${manifest.build.identity.flags.aqueousVitreousCuratedPractice}\`, Blood Supply \`${manifest.build.identity.flags.bloodSupplyCuratedPractice}\`, Environmental Vision \`${manifest.build.identity.flags.environmentalVisionCuratedPractice}\`, Systemic Pathology expansion \`${manifest.build.identity.flags.systemicPathologyExpansion}\`
 - Build fingerprint: \`${manifest.build.identity.outputFingerprint}\`
 - Build runtime: Node \`${manifest.build.identity.nodeVersion}\`, npm \`${manifest.build.identity.npmVersion}\`
 - Manifest SHA-256: \`${manifestChecksum}\`
@@ -404,6 +451,7 @@ export function renderReleaseReport(
 - Environmental Vision curated practice: ${manifest.flags.environmentalVisionCuratedPractice ? 'enabled' : 'disabled'}
 - Autonomic Pharmacology curated practice: ${manifest.flags.autonomicPharmacologyCuratedPractice ? 'enabled' : 'disabled'}
 - Systemic Pathology curated practice: ${manifest.flags.systemicPathologyCuratedPractice ? 'enabled' : 'disabled'}
+- Systemic Pathology expansion: ${manifest.flags.systemicPathologyExpansion ? 'enabled' : 'disabled'}
 - OPT 370 Schematic Eye and Refractive States: ${manifest.flags.opt370SchematicEyeRefractiveStates ? 'enabled' : 'disabled'}
 - OPT 370 Multifocal Foundations: ${manifest.flags.opt370MultifocalFoundations ? 'enabled' : 'disabled'}
 - OPT 370 Progressive Addition Lenses: ${manifest.flags.opt370ProgressiveAdditionLenses ? 'enabled' : 'disabled'}
@@ -428,7 +476,9 @@ export function renderReleaseReport(
 - ${manifest.content.opt370DraftQuestions} OPT 370 draft questions, ${manifest.content.opt370DraftObjectives} objectives, and ${manifest.content.opt370DraftModules} modules
 - ${manifest.content.hvpDepthColourDraftQuestions} gated HVP Depth + Colour draft questions, ${manifest.content.hvpDepthColourDraftObjectives} objectives, ${manifest.content.hvpDepthColourDraftModules} modules, ${manifest.content.hvpDepthColourDraftSections} sections and ${manifest.content.hvpDepthColourSvgDiagrams} SVG figures
 - HVP Depth + Colour bank SHA-256 values: ${Object.values(manifest.content.hvpDepthColourChecksums).join(', ')}
-- ${manifest.content.courseAlignedQuestionRecords} course-aligned question records (${manifest.content.curatedQuestions} established curated + ${manifest.content.opt370DraftQuestions} OPT 370 draft + ${manifest.content.hvpDepthColourDraftQuestions} HVP gated draft)
+- ${manifest.content.systemicPathologyExpansionDraftQuestions} gated Systemic Pathology expansion draft questions, ${manifest.content.systemicPathologyExpansionDraftObjectives} objectives, ${manifest.content.systemicPathologyExpansionDraftModules} modules, ${manifest.content.systemicPathologyExpansionDraftSections} sections and ${manifest.content.systemicPathologyExpansionSvgDiagrams} SVG figures
+- Systemic Pathology expansion bank SHA-256 values: ${Object.values(manifest.content.systemicPathologyExpansionChecksums).join(', ')}
+- ${manifest.content.courseAlignedQuestionRecords} course-aligned question records (${manifest.content.curatedQuestions} established curated + ${manifest.content.opt370DraftQuestions} OPT 370 draft + ${manifest.content.hvpDepthColourDraftQuestions} HVP gated draft + ${manifest.content.systemicPathologyExpansionDraftQuestions} Systemic Pathology gated draft)
 - ${manifest.content.aqueousQuestions} Aqueous questions and ${manifest.content.aqueousObjectives} objectives
 - ${manifest.content.bloodSupplyQuestions} Blood Supply questions, ${manifest.content.bloodSupplyObjectives} objectives, ${manifest.content.bloodSupplySources} sources and ${manifest.content.bloodSupplySvgDiagrams} SVG diagrams
 - ${manifest.content.environmentalVisionQuestions} Environmental Vision questions, ${manifest.content.environmentalVisionObjectives} objectives, ${manifest.content.environmentalVisionSources} sources and ${manifest.content.environmentalVisionSvgDiagrams} SVG diagrams

@@ -22,6 +22,8 @@ export const RELEASE_FLAG_NAMES = {
     'NEXT_PUBLIC_ENABLE_AUTONOMIC_PHARMACOLOGY_CURATED_PRACTICE',
   systemicPathologyCuratedPractice:
     'NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_CURATED_PRACTICE',
+  systemicPathologyExpansion:
+    'NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_EXPANSION',
   opt370SchematicEyeRefractiveStates:
     'NEXT_PUBLIC_ENABLE_OPT370_SCHEMATIC_EYE_REFRACTIVE_STATES',
   opt370MultifocalFoundations:
@@ -46,6 +48,7 @@ export const RELEASE_PROFILES: Record<ReleaseProfileId, ReleaseFlags> = {
     environmentalVisionCuratedPractice: false,
     autonomicPharmacologyCuratedPractice: false,
     systemicPathologyCuratedPractice: false,
+    systemicPathologyExpansion: false,
     opt370SchematicEyeRefractiveStates: false,
     opt370MultifocalFoundations: false,
     opt370ProgressiveAdditionLenses: false,
@@ -63,6 +66,7 @@ export const RELEASE_PROFILES: Record<ReleaseProfileId, ReleaseFlags> = {
     environmentalVisionCuratedPractice: false,
     autonomicPharmacologyCuratedPractice: false,
     systemicPathologyCuratedPractice: false,
+    systemicPathologyExpansion: false,
     opt370SchematicEyeRefractiveStates: false,
     opt370MultifocalFoundations: false,
     opt370ProgressiveAdditionLenses: false,
@@ -80,6 +84,7 @@ export const RELEASE_PROFILES: Record<ReleaseProfileId, ReleaseFlags> = {
     environmentalVisionCuratedPractice: false,
     autonomicPharmacologyCuratedPractice: false,
     systemicPathologyCuratedPractice: false,
+    systemicPathologyExpansion: false,
     opt370SchematicEyeRefractiveStates: false,
     opt370MultifocalFoundations: false,
     opt370ProgressiveAdditionLenses: false,
@@ -97,6 +102,7 @@ export const RELEASE_PROFILES: Record<ReleaseProfileId, ReleaseFlags> = {
     environmentalVisionCuratedPractice: false,
     autonomicPharmacologyCuratedPractice: false,
     systemicPathologyCuratedPractice: false,
+    systemicPathologyExpansion: false,
     opt370SchematicEyeRefractiveStates: false,
     opt370MultifocalFoundations: false,
     opt370ProgressiveAdditionLenses: false,
@@ -114,6 +120,7 @@ export const RELEASE_PROFILES: Record<ReleaseProfileId, ReleaseFlags> = {
     environmentalVisionCuratedPractice: false,
     autonomicPharmacologyCuratedPractice: false,
     systemicPathologyCuratedPractice: false,
+    systemicPathologyExpansion: false,
     opt370SchematicEyeRefractiveStates: false,
     opt370MultifocalFoundations: false,
     opt370ProgressiveAdditionLenses: false,
@@ -131,6 +138,7 @@ export const RELEASE_PROFILES: Record<ReleaseProfileId, ReleaseFlags> = {
     environmentalVisionCuratedPractice: true,
     autonomicPharmacologyCuratedPractice: false,
     systemicPathologyCuratedPractice: false,
+    systemicPathologyExpansion: false,
     opt370SchematicEyeRefractiveStates: false,
     opt370MultifocalFoundations: false,
     opt370ProgressiveAdditionLenses: false,
@@ -148,6 +156,7 @@ export const RELEASE_PROFILES: Record<ReleaseProfileId, ReleaseFlags> = {
     environmentalVisionCuratedPractice: false,
     autonomicPharmacologyCuratedPractice: true,
     systemicPathologyCuratedPractice: false,
+    systemicPathologyExpansion: false,
     opt370SchematicEyeRefractiveStates: false,
     opt370MultifocalFoundations: false,
     opt370ProgressiveAdditionLenses: false,
@@ -165,6 +174,7 @@ export const RELEASE_PROFILES: Record<ReleaseProfileId, ReleaseFlags> = {
     environmentalVisionCuratedPractice: false,
     autonomicPharmacologyCuratedPractice: false,
     systemicPathologyCuratedPractice: true,
+    systemicPathologyExpansion: false,
     opt370SchematicEyeRefractiveStates: false,
     opt370MultifocalFoundations: false,
     opt370ProgressiveAdditionLenses: false,
@@ -182,6 +192,7 @@ export const RELEASE_PROFILES: Record<ReleaseProfileId, ReleaseFlags> = {
     environmentalVisionCuratedPractice: true,
     autonomicPharmacologyCuratedPractice: true,
     systemicPathologyCuratedPractice: true,
+    systemicPathologyExpansion: false,
     opt370SchematicEyeRefractiveStates: false,
     opt370MultifocalFoundations: false,
     opt370ProgressiveAdditionLenses: false,
@@ -199,6 +210,7 @@ export const RELEASE_PROFILES: Record<ReleaseProfileId, ReleaseFlags> = {
     environmentalVisionCuratedPractice: true,
     autonomicPharmacologyCuratedPractice: true,
     systemicPathologyCuratedPractice: true,
+    systemicPathologyExpansion: false,
     opt370SchematicEyeRefractiveStates: false,
     opt370MultifocalFoundations: false,
     opt370ProgressiveAdditionLenses: false,
@@ -216,6 +228,7 @@ export const RELEASE_PROFILES: Record<ReleaseProfileId, ReleaseFlags> = {
     environmentalVisionCuratedPractice: true,
     autonomicPharmacologyCuratedPractice: true,
     systemicPathologyCuratedPractice: true,
+    systemicPathologyExpansion: true,
     opt370SchematicEyeRefractiveStates: true,
     opt370MultifocalFoundations: true,
     opt370ProgressiveAdditionLenses: true,
@@ -317,6 +330,10 @@ export function releaseFlagsFromEnvironment(
       RELEASE_FLAG_NAMES.systemicPathologyCuratedPractice,
       environment[RELEASE_FLAG_NAMES.systemicPathologyCuratedPractice],
     ),
+    systemicPathologyExpansion: parseReleaseFlag(
+      RELEASE_FLAG_NAMES.systemicPathologyExpansion,
+      environment[RELEASE_FLAG_NAMES.systemicPathologyExpansion],
+    ),
     opt370SchematicEyeRefractiveStates: parseReleaseFlag(
       RELEASE_FLAG_NAMES.opt370SchematicEyeRefractiveStates,
       environment[RELEASE_FLAG_NAMES.opt370SchematicEyeRefractiveStates],
@@ -384,6 +401,8 @@ export function environmentForReleaseProfile(
       String(flags.autonomicPharmacologyCuratedPractice),
     [RELEASE_FLAG_NAMES.systemicPathologyCuratedPractice]:
       String(flags.systemicPathologyCuratedPractice),
+    [RELEASE_FLAG_NAMES.systemicPathologyExpansion]:
+      String(flags.systemicPathologyExpansion),
     [RELEASE_FLAG_NAMES.opt370SchematicEyeRefractiveStates]:
       String(flags.opt370SchematicEyeRefractiveStates),
     [RELEASE_FLAG_NAMES.opt370MultifocalFoundations]:

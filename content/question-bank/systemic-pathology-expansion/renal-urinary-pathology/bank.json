@@ -1,0 +1,5025 @@
+{
+  "schemaVersion": 1,
+  "id": "renal-urinary-pathology-extension-bank",
+  "title": "Systemic Pathology expansion: Renal and Urinary Tract Pathology candidate bank",
+  "courseIds": [
+    "systemic-pathology"
+  ],
+  "objectives": [
+    {
+      "schemaVersion": 1,
+      "id": "renal-congenital-anomalies-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-congenital-anomalies",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Congenital renal anomalies.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "renal-congenital-anomalies",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "renal-congenital-anomalies-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-congenital-anomalies",
+      "statement": "Apply the lecture evidence in Congenital renal anomalies to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "renal-congenital-anomalies",
+        "application"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "renal-cystic-disease-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-cystic-disease",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Renal cystic diseases.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "renal-cystic-disease",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "renal-cystic-disease-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-cystic-disease",
+      "statement": "Apply the lecture evidence in Renal cystic diseases to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "renal-cystic-disease",
+        "application"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "glomerular-syndromes-biopsy-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "glomerular-syndromes-biopsy",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Glomerular syndromes and renal biopsy.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "glomerular-syndromes-biopsy",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "glomerular-syndromes-biopsy-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "glomerular-syndromes-biopsy",
+      "statement": "Apply the lecture evidence in Glomerular syndromes and renal biopsy to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "glomerular-syndromes-biopsy",
+        "application"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "immune-nephritic-disease-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "immune-nephritic-disease",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Postinfectious, crescentic and IgA nephritis.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "immune-nephritic-disease",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "immune-nephritic-disease-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "immune-nephritic-disease",
+      "statement": "Apply the lecture evidence in Postinfectious, crescentic and IgA nephritis to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "immune-nephritic-disease",
+        "application"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "mpgn-alport-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "mpgn-alport",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in MPGN and Alport syndrome.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "mpgn-alport",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "mpgn-alport-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "mpgn-alport",
+      "statement": "Apply the lecture evidence in MPGN and Alport syndrome to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "mpgn-alport",
+        "application"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "nephrotic-glomerulopathies-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "nephrotic-glomerulopathies",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Primary nephrotic glomerulopathies.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "nephrotic-glomerulopathies",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "nephrotic-glomerulopathies-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "nephrotic-glomerulopathies",
+      "statement": "Apply the lecture evidence in Primary nephrotic glomerulopathies to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "nephrotic-glomerulopathies",
+        "application"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "secondary-chronic-glomerular-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "secondary-chronic-glomerular",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Secondary and chronic glomerular disease.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "secondary-chronic-glomerular",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "secondary-chronic-glomerular-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "secondary-chronic-glomerular",
+      "statement": "Apply the lecture evidence in Secondary and chronic glomerular disease to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "secondary-chronic-glomerular",
+        "application"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tubulointerstitial-disease-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "tubulointerstitial-disease",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Tubulointerstitial nephritis and pyelonephritis.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "tubulointerstitial-disease",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tubulointerstitial-disease-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "tubulointerstitial-disease",
+      "statement": "Apply the lecture evidence in Tubulointerstitial nephritis and pyelonephritis to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "tubulointerstitial-disease",
+        "application"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "acute-tubular-injury-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "acute-tubular-injury",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Acute tubular injury.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "acute-tubular-injury",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "acute-tubular-injury-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "acute-tubular-injury",
+      "statement": "Apply the lecture evidence in Acute tubular injury to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "acute-tubular-injury",
+        "application"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "urolithiasis-obstruction-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "urolithiasis-obstruction",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Urolithiasis and urinary obstruction.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "urolithiasis-obstruction",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "urolithiasis-obstruction-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "urolithiasis-obstruction",
+      "statement": "Apply the lecture evidence in Urolithiasis and urinary obstruction to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "urolithiasis-obstruction",
+        "application"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "renal-vascular-disease-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-vascular-disease",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Renal vascular disease.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "renal-vascular-disease",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "renal-vascular-disease-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-vascular-disease",
+      "statement": "Apply the lecture evidence in Renal vascular disease to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "renal-vascular-disease",
+        "application"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "renal-tumours-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-tumours",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Renal tumours.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "renal-tumours",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "renal-tumours-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-tumours",
+      "statement": "Apply the lecture evidence in Renal tumours to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "renal-tumours",
+        "application"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ureter-bladder-pathology-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "ureter-bladder-pathology",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Ureter and bladder pathology.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "ureter-bladder-pathology",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ureter-bladder-pathology-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "ureter-bladder-pathology",
+      "statement": "Apply the lecture evidence in Ureter and bladder pathology to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "renal-urinary-pathology",
+        "ureter-bladder-pathology",
+        "application"
+      ],
+      "sourceIds": [
+        "renal-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-001",
+      "familyId": "renal-agenesis",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-congenital-anomalies",
+      "objectiveId": "renal-congenital-anomalies-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Renal agenesis?",
+      "explanation": "Complete absence of one or both kidneys.",
+      "noteAnchor": "renal-congenital-anomalies",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o1-1-white-cell-cast",
+          "text": "Tubular cast containing leukocytes, supporting renal parenchymal inflammation."
+        },
+        {
+          "id": "o1-2-malakoplakia",
+          "text": "Macrophage dysfunction with Michaelis–Gutmann bodies."
+        },
+        {
+          "id": "o1-3-acute-tubular-injury",
+          "text": "Potentially reversible tubular epithelial injury causing acute renal failure."
+        },
+        {
+          "id": "o1-4-renal-agenesis",
+          "text": "Complete absence of one or both kidneys.",
+          "rationale": "Correct: Complete absence of one or both kidneys."
+        }
+      ],
+      "correctOptionId": "o1-4-renal-agenesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-002",
+      "familyId": "horseshoe-kidney",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-congenital-anomalies",
+      "objectiveId": "renal-congenital-anomalies-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Horseshoe kidney?",
+      "explanation": "Congenital fusion, usually of lower renal poles.",
+      "noteAnchor": "renal-congenital-anomalies",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o2-1-horseshoe-kidney",
+          "text": "Congenital fusion, usually of lower renal poles.",
+          "rationale": "Correct: Congenital fusion, usually of lower renal poles."
+        },
+        {
+          "id": "o2-2-iga-nephropathy",
+          "text": "Mesangial IgA/C3 disease causing recurrent haematuria."
+        },
+        {
+          "id": "o2-3-struvite-stone",
+          "text": "Magnesium ammonium phosphate infection stone linked to urea-splitting bacteria."
+        },
+        {
+          "id": "o2-4-nephronophthisis",
+          "text": "Inherited medullary-cystic complex causing polyuria, polydipsia and progressive failure."
+        }
+      ],
+      "correctOptionId": "o2-1-horseshoe-kidney"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-003",
+      "familyId": "adpkd",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-cystic-disease",
+      "objectiveId": "renal-cystic-disease-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes ADPKD?",
+      "explanation": "Autosomal dominant adult polycystic kidney disease, commonly involving PKD1 or PKD2.",
+      "noteAnchor": "renal-cystic-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o3-1-adpkd",
+          "text": "Autosomal dominant adult polycystic kidney disease, commonly involving PKD1 or PKD2.",
+          "rationale": "Correct: Autosomal dominant adult polycystic kidney disease, commonly involving PKD1 or PKD2."
+        },
+        {
+          "id": "o3-2-renal-infarction",
+          "text": "Ischaemic necrosis caused by renal arterial occlusion."
+        },
+        {
+          "id": "o3-3-thyroidisation",
+          "text": "Atrophic dilated tubules containing eosinophilic casts, resembling thyroid follicles."
+        },
+        {
+          "id": "o3-4-wilms-tumour",
+          "text": "Childhood nephroblastoma with blastemal, epithelial and stromal components."
+        }
+      ],
+      "correctOptionId": "o3-1-adpkd"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-004",
+      "familyId": "medullary-sponge-kidney",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-cystic-disease",
+      "objectiveId": "renal-cystic-disease-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Medullary sponge kidney?",
+      "explanation": "Medullary cystic condition associated with nephrolithiasis.",
+      "noteAnchor": "renal-cystic-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o4-1-urachal-cyst-remnant",
+          "text": "Persistent urachal structure linked to umbilical urine leakage and adenocarcinoma risk."
+        },
+        {
+          "id": "o4-2-immunofluorescence",
+          "text": "Method showing distribution of immunoglobulin and complement in renal tissue."
+        },
+        {
+          "id": "o4-3-medullary-sponge-kidney",
+          "text": "Medullary cystic condition associated with nephrolithiasis.",
+          "rationale": "Correct: Medullary cystic condition associated with nephrolithiasis."
+        },
+        {
+          "id": "o4-4-potter-facies",
+          "text": "Flattened nose, posteriorly rotated ears and recessed chin described with severe oligohydramnios."
+        }
+      ],
+      "correctOptionId": "o4-3-medullary-sponge-kidney"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-005",
+      "familyId": "azotaemia",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "glomerular-syndromes-biopsy",
+      "objectiveId": "glomerular-syndromes-biopsy-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Azotaemia?",
+      "explanation": "Retention of nitrogenous waste products in blood.",
+      "noteAnchor": "glomerular-syndromes-biopsy",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o5-1-subepithelial-hump",
+          "text": "Electron-dense immune-complex deposit on epithelial side of GBM in APSGN."
+        },
+        {
+          "id": "o5-2-renal-agenesis",
+          "text": "Complete absence of one or both kidneys."
+        },
+        {
+          "id": "o5-3-azotaemia",
+          "text": "Retention of nitrogenous waste products in blood.",
+          "rationale": "Correct: Retention of nitrogenous waste products in blood."
+        },
+        {
+          "id": "o5-4-dirty-brown-cast",
+          "text": "Granular urinary cast associated with acute tubular injury."
+        }
+      ],
+      "correctOptionId": "o5-3-azotaemia"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-006",
+      "familyId": "podocyte",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "glomerular-syndromes-biopsy",
+      "objectiveId": "glomerular-syndromes-biopsy-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Podocyte?",
+      "explanation": "Visceral epithelial cell whose foot processes contribute to glomerular filtration barrier.",
+      "noteAnchor": "glomerular-syndromes-biopsy",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o6-1-staghorn-calculus",
+          "text": "Large branching stone filling renal pelvis and calyces."
+        },
+        {
+          "id": "o6-2-dense-deposit-disease",
+          "text": "Source name for MPGN type II with intramembranous dense deposits."
+        },
+        {
+          "id": "o6-3-renal-artery-stenosis",
+          "text": "Narrowing of renal artery causing renal hypoperfusion and secondary hypertension."
+        },
+        {
+          "id": "o6-4-podocyte",
+          "text": "Visceral epithelial cell whose foot processes contribute to glomerular filtration barrier.",
+          "rationale": "Correct: Visceral epithelial cell whose foot processes contribute to glomerular filtration barrier."
+        }
+      ],
+      "correctOptionId": "o6-4-podocyte"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-007",
+      "familyId": "rpgn",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "immune-nephritic-disease",
+      "objectiveId": "immune-nephritic-disease-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes RPGN?",
+      "explanation": "Rapidly progressive crescentic glomerulonephritis.",
+      "noteAnchor": "immune-nephritic-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o7-1-rpgn",
+          "text": "Rapidly progressive crescentic glomerulonephritis.",
+          "rationale": "Correct: Rapidly progressive crescentic glomerulonephritis."
+        },
+        {
+          "id": "o7-2-renal-dysplasia",
+          "text": "Developmental cystic disease with cartilage and immature ducts."
+        },
+        {
+          "id": "o7-3-arpkd",
+          "text": "Autosomal recessive infantile polycystic kidney disease associated with PKHD1."
+        },
+        {
+          "id": "o7-4-pelvic-kidney",
+          "text": "Ectopic kidney located in pelvis."
+        }
+      ],
+      "correctOptionId": "o7-1-rpgn"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-008",
+      "familyId": "iga-nephropathy",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "immune-nephritic-disease",
+      "objectiveId": "immune-nephritic-disease-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes IgA nephropathy?",
+      "explanation": "Mesangial IgA/C3 disease causing recurrent haematuria.",
+      "noteAnchor": "immune-nephritic-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o8-1-iga-nephropathy",
+          "text": "Mesangial IgA/C3 disease causing recurrent haematuria.",
+          "rationale": "Correct: Mesangial IgA/C3 disease causing recurrent haematuria."
+        },
+        {
+          "id": "o8-2-adpkd",
+          "text": "Autosomal dominant adult polycystic kidney disease, commonly involving PKD1 or PKD2."
+        },
+        {
+          "id": "o8-3-acute-tubular-injury",
+          "text": "Potentially reversible tubular epithelial injury causing acute renal failure."
+        },
+        {
+          "id": "o8-4-bladder-cis",
+          "text": "Flat high-grade full-thickness urothelial atypia."
+        }
+      ],
+      "correctOptionId": "o8-1-iga-nephropathy"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-009",
+      "familyId": "dense-deposit-disease",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "mpgn-alport",
+      "objectiveId": "mpgn-alport-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Dense deposit disease?",
+      "explanation": "Source name for MPGN type II with intramembranous dense deposits.",
+      "noteAnchor": "mpgn-alport",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o9-1-papillary-rcc",
+          "text": "RCC with papillary architecture, chromosome 7/17 gains and MET association."
+        },
+        {
+          "id": "o9-2-subepithelial-hump",
+          "text": "Electron-dense immune-complex deposit on epithelial side of GBM in APSGN."
+        },
+        {
+          "id": "o9-3-dense-deposit-disease",
+          "text": "Source name for MPGN type II with intramembranous dense deposits.",
+          "rationale": "Correct: Source name for MPGN type II with intramembranous dense deposits."
+        },
+        {
+          "id": "o9-4-wagr",
+          "text": "Wilms tumour, aniridia, genital anomalies and intellectual-disability syndrome as expanded by the source."
+        }
+      ],
+      "correctOptionId": "o9-3-dense-deposit-disease"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-010",
+      "familyId": "membranous-glomerulonephritis",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "nephrotic-glomerulopathies",
+      "objectiveId": "nephrotic-glomerulopathies-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Membranous glomerulonephritis?",
+      "explanation": "Adult immune-complex nephrotic disease with capillary-wall thickening and subepithelial deposits.",
+      "noteAnchor": "nephrotic-glomerulopathies",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o10-1-cystocele",
+          "text": "Prolapse of bladder into vagina."
+        },
+        {
+          "id": "o10-2-nephrotic-syndrome",
+          "text": "Heavy-protein-loss syndrome with hypoalbuminaemia, oedema, hyperlipidaemia and lipiduria."
+        },
+        {
+          "id": "o10-3-membranous-glomerulonephriti",
+          "text": "Adult immune-complex nephrotic disease with capillary-wall thickening and subepithelial deposits.",
+          "rationale": "Correct: Adult immune-complex nephrotic disease with capillary-wall thickening and subepithelial deposits."
+        },
+        {
+          "id": "o10-4-bladder-cis",
+          "text": "Flat high-grade full-thickness urothelial atypia."
+        }
+      ],
+      "correctOptionId": "o10-3-membranous-glomerulonephriti"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-011",
+      "familyId": "fsgs",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "nephrotic-glomerulopathies",
+      "objectiveId": "nephrotic-glomerulopathies-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes FSGS?",
+      "explanation": "Focal segmental glomerulosclerosis with segmental scarring in some glomeruli.",
+      "noteAnchor": "nephrotic-glomerulopathies",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o11-1-pyuria",
+          "text": "White cells in urine."
+        },
+        {
+          "id": "o11-2-angiomyolipoma",
+          "text": "Benign hamartoma composed of fat, smooth muscle and blood vessels."
+        },
+        {
+          "id": "o11-3-acute-pyelonephritis",
+          "text": "Ascending bacterial infection of renal pelvis, tubules and interstitium."
+        },
+        {
+          "id": "o11-4-fsgs",
+          "text": "Focal segmental glomerulosclerosis with segmental scarring in some glomeruli.",
+          "rationale": "Correct: Focal segmental glomerulosclerosis with segmental scarring in some glomeruli."
+        }
+      ],
+      "correctOptionId": "o11-4-fsgs"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-012",
+      "familyId": "microalbuminuria",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "secondary-chronic-glomerular",
+      "objectiveId": "secondary-chronic-glomerular-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Microalbuminuria?",
+      "explanation": "Early increased urinary albumin excretion in diabetic renal disease.",
+      "noteAnchor": "secondary-chronic-glomerular",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o12-1-microalbuminuria",
+          "text": "Early increased urinary albumin excretion in diabetic renal disease.",
+          "rationale": "Correct: Early increased urinary albumin excretion in diabetic renal disease."
+        },
+        {
+          "id": "o12-2-tram-track-appearance",
+          "text": "Duplicated or split glomerular basement membrane on silver/PAS stain."
+        },
+        {
+          "id": "o12-3-spike-formation",
+          "text": "GBM projections between subepithelial deposits on silver stain."
+        },
+        {
+          "id": "o12-4-renal-agenesis",
+          "text": "Complete absence of one or both kidneys."
+        }
+      ],
+      "correctOptionId": "o12-1-microalbuminuria"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-013",
+      "familyId": "broad-waxy-cast",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "secondary-chronic-glomerular",
+      "objectiveId": "secondary-chronic-glomerular-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Broad waxy cast?",
+      "explanation": "Urinary cast associated with advanced chronic renal disease.",
+      "noteAnchor": "secondary-chronic-glomerular",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o13-1-renal-agenesis",
+          "text": "Complete absence of one or both kidneys."
+        },
+        {
+          "id": "o13-2-broad-waxy-cast",
+          "text": "Urinary cast associated with advanced chronic renal disease.",
+          "rationale": "Correct: Urinary cast associated with advanced chronic renal disease."
+        },
+        {
+          "id": "o13-3-benign-nephrosclerosis",
+          "text": "Chronic hypertensive renal scarring with hyaline arteriolosclerosis."
+        },
+        {
+          "id": "o13-4-oliguria",
+          "text": "Reduced urine output."
+        }
+      ],
+      "correctOptionId": "o13-2-broad-waxy-cast"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-014",
+      "familyId": "pyuria",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "tubulointerstitial-disease",
+      "objectiveId": "tubulointerstitial-disease-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Pyuria?",
+      "explanation": "White cells in urine.",
+      "noteAnchor": "tubulointerstitial-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o14-1-pyuria",
+          "text": "White cells in urine.",
+          "rationale": "Correct: White cells in urine."
+        },
+        {
+          "id": "o14-2-renal-agenesis",
+          "text": "Complete absence of one or both kidneys."
+        },
+        {
+          "id": "o14-3-papillary-rcc",
+          "text": "RCC with papillary architecture, chromosome 7/17 gains and MET association."
+        },
+        {
+          "id": "o14-4-compensatory-hypertrophy",
+          "text": "Enlargement of the remaining kidney after unilateral agenesis."
+        }
+      ],
+      "correctOptionId": "o14-1-pyuria"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-015",
+      "familyId": "drug-induced-interstitial-nephritis",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "tubulointerstitial-disease",
+      "objectiveId": "tubulointerstitial-disease-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Drug-induced interstitial nephritis?",
+      "explanation": "Hypersensitivity-pattern interstitial inflammation after medication exposure.",
+      "noteAnchor": "tubulointerstitial-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o15-1-acute-tubular-injury",
+          "text": "Potentially reversible tubular epithelial injury causing acute renal failure."
+        },
+        {
+          "id": "o15-2-nephrotoxic-atn",
+          "text": "Acute tubular injury caused by toxic agents."
+        },
+        {
+          "id": "o15-3-drug-induced-interstitial-ne",
+          "text": "Hypersensitivity-pattern interstitial inflammation after medication exposure.",
+          "rationale": "Correct: Hypersensitivity-pattern interstitial inflammation after medication exposure."
+        },
+        {
+          "id": "o15-4-collapsing-glomerulopathy",
+          "text": "Aggressive FSGS variant with poor prognosis."
+        }
+      ],
+      "correctOptionId": "o15-3-drug-induced-interstitial-ne"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-016",
+      "familyId": "ischaemic-atn",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "acute-tubular-injury",
+      "objectiveId": "acute-tubular-injury-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Ischaemic ATN?",
+      "explanation": "Acute tubular injury due to reduced renal perfusion.",
+      "noteAnchor": "acute-tubular-injury",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o16-1-renal-hypoplasia",
+          "text": "Small kidney with reduced calyces and lobes."
+        },
+        {
+          "id": "o16-2-nephronophthisis",
+          "text": "Inherited medullary-cystic complex causing polyuria, polydipsia and progressive failure."
+        },
+        {
+          "id": "o16-3-ischaemic-atn",
+          "text": "Acute tubular injury due to reduced renal perfusion.",
+          "rationale": "Correct: Acute tubular injury due to reduced renal perfusion."
+        },
+        {
+          "id": "o16-4-michaelis-gutmann-body",
+          "text": "Laminated basophilic inclusion in malakoplakia."
+        }
+      ],
+      "correctOptionId": "o16-3-ischaemic-atn"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-017",
+      "familyId": "hyperkalaemia",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "acute-tubular-injury",
+      "objectiveId": "acute-tubular-injury-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Hyperkalaemia?",
+      "explanation": "Elevated serum potassium during renal failure.",
+      "noteAnchor": "acute-tubular-injury",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o17-1-cystocele",
+          "text": "Prolapse of bladder into vagina."
+        },
+        {
+          "id": "o17-2-thyroidisation",
+          "text": "Atrophic dilated tubules containing eosinophilic casts, resembling thyroid follicles."
+        },
+        {
+          "id": "o17-3-arpkd",
+          "text": "Autosomal recessive infantile polycystic kidney disease associated with PKHD1."
+        },
+        {
+          "id": "o17-4-hyperkalaemia",
+          "text": "Elevated serum potassium during renal failure.",
+          "rationale": "Correct: Elevated serum potassium during renal failure."
+        }
+      ],
+      "correctOptionId": "o17-4-hyperkalaemia"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-018",
+      "familyId": "staghorn-calculus",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "urolithiasis-obstruction",
+      "objectiveId": "urolithiasis-obstruction-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Staghorn calculus?",
+      "explanation": "Large branching stone filling renal pelvis and calyces.",
+      "noteAnchor": "urolithiasis-obstruction",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o18-1-staghorn-calculus",
+          "text": "Large branching stone filling renal pelvis and calyces.",
+          "rationale": "Correct: Large branching stone filling renal pelvis and calyces."
+        },
+        {
+          "id": "o18-2-wilms-tumour",
+          "text": "Childhood nephroblastoma with blastemal, epithelial and stromal components."
+        },
+        {
+          "id": "o18-3-nephrotoxic-atn",
+          "text": "Acute tubular injury caused by toxic agents."
+        },
+        {
+          "id": "o18-4-apsgn",
+          "text": "Acute poststreptococcal immune-complex glomerulonephritis."
+        }
+      ],
+      "correctOptionId": "o18-1-staghorn-calculus"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-019",
+      "familyId": "renal-artery-stenosis",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-vascular-disease",
+      "objectiveId": "renal-vascular-disease-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Renal artery stenosis?",
+      "explanation": "Narrowing of renal artery causing renal hypoperfusion and secondary hypertension.",
+      "noteAnchor": "renal-vascular-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o19-1-renal-dysplasia",
+          "text": "Developmental cystic disease with cartilage and immature ducts."
+        },
+        {
+          "id": "o19-2-renal-artery-stenosis",
+          "text": "Narrowing of renal artery causing renal hypoperfusion and secondary hypertension.",
+          "rationale": "Correct: Narrowing of renal artery causing renal hypoperfusion and secondary hypertension."
+        },
+        {
+          "id": "o19-3-hydronephrosis",
+          "text": "Dilation of renal pelvis and ureter due to urinary obstruction."
+        },
+        {
+          "id": "o19-4-urothelial-carcinoma",
+          "text": "Most common bladder and ureteral epithelial malignancy."
+        }
+      ],
+      "correctOptionId": "o19-2-renal-artery-stenosis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-020",
+      "familyId": "malignant-nephrosclerosis",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-vascular-disease",
+      "objectiveId": "renal-vascular-disease-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Malignant nephrosclerosis?",
+      "explanation": "Accelerated hypertensive injury with fibrinoid necrosis and hyperplastic arteriolosclerosis.",
+      "noteAnchor": "renal-vascular-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o20-1-nephrotic-syndrome",
+          "text": "Heavy-protein-loss syndrome with hypoalbuminaemia, oedema, hyperlipidaemia and lipiduria."
+        },
+        {
+          "id": "o20-2-iga-nephropathy",
+          "text": "Mesangial IgA/C3 disease causing recurrent haematuria."
+        },
+        {
+          "id": "o20-3-angiomyolipoma",
+          "text": "Benign hamartoma composed of fat, smooth muscle and blood vessels."
+        },
+        {
+          "id": "o20-4-malignant-nephrosclerosis",
+          "text": "Accelerated hypertensive injury with fibrinoid necrosis and hyperplastic arteriolosclerosis.",
+          "rationale": "Correct: Accelerated hypertensive injury with fibrinoid necrosis and hyperplastic arteriolosclerosis."
+        }
+      ],
+      "correctOptionId": "o20-4-malignant-nephrosclerosis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-021",
+      "familyId": "angiomyolipoma",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-tumours",
+      "objectiveId": "renal-tumours-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Angiomyolipoma?",
+      "explanation": "Benign hamartoma composed of fat, smooth muscle and blood vessels.",
+      "noteAnchor": "renal-tumours",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o21-1-angiomyolipoma",
+          "text": "Benign hamartoma composed of fat, smooth muscle and blood vessels.",
+          "rationale": "Correct: Benign hamartoma composed of fat, smooth muscle and blood vessels."
+        },
+        {
+          "id": "o21-2-renal-artery-stenosis",
+          "text": "Narrowing of renal artery causing renal hypoperfusion and secondary hypertension."
+        },
+        {
+          "id": "o21-3-renal-infarction",
+          "text": "Ischaemic necrosis caused by renal arterial occlusion."
+        },
+        {
+          "id": "o21-4-pelvic-kidney",
+          "text": "Ectopic kidney located in pelvis."
+        }
+      ],
+      "correctOptionId": "o21-1-angiomyolipoma"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-022",
+      "familyId": "papillary-rcc",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-tumours",
+      "objectiveId": "renal-tumours-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes Papillary RCC?",
+      "explanation": "RCC with papillary architecture, chromosome 7/17 gains and MET association.",
+      "noteAnchor": "renal-tumours",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o22-1-rpgn",
+          "text": "Rapidly progressive crescentic glomerulonephritis."
+        },
+        {
+          "id": "o22-2-foot-process-effacement",
+          "text": "Flattening or fusion of podocyte processes on EM."
+        },
+        {
+          "id": "o22-3-c3-nephritic-factor",
+          "text": "Complement-related factor associated with type II MPGN in the lecture."
+        },
+        {
+          "id": "o22-4-papillary-rcc",
+          "text": "RCC with papillary architecture, chromosome 7/17 gains and MET association.",
+          "rationale": "Correct: RCC with papillary architecture, chromosome 7/17 gains and MET association."
+        }
+      ],
+      "correctOptionId": "o22-4-papillary-rcc"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-023",
+      "familyId": "wagr",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-tumours",
+      "objectiveId": "renal-tumours-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes WAGR?",
+      "explanation": "Wilms tumour, aniridia, genital anomalies and intellectual-disability syndrome as expanded by the source.",
+      "noteAnchor": "renal-tumours",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o23-1-horseshoe-kidney",
+          "text": "Congenital fusion, usually of lower renal poles."
+        },
+        {
+          "id": "o23-2-bladder-cis",
+          "text": "Flat high-grade full-thickness urothelial atypia."
+        },
+        {
+          "id": "o23-3-foot-process-effacement",
+          "text": "Flattening or fusion of podocyte processes on EM."
+        },
+        {
+          "id": "o23-4-wagr",
+          "text": "Wilms tumour, aniridia, genital anomalies and intellectual-disability syndrome as expanded by the source.",
+          "rationale": "Correct: Wilms tumour, aniridia, genital anomalies and intellectual-disability syndrome as expanded by the source."
+        }
+      ],
+      "correctOptionId": "o23-4-wagr"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-024",
+      "familyId": "michaelis-gutmann-body",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "ureter-bladder-pathology",
+      "objectiveId": "ureter-bladder-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes Michaelis–Gutmann body?",
+      "explanation": "Laminated basophilic inclusion in malakoplakia.",
+      "noteAnchor": "ureter-bladder-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o24-1-struvite-stone",
+          "text": "Magnesium ammonium phosphate infection stone linked to urea-splitting bacteria."
+        },
+        {
+          "id": "o24-2-michaelis-gutmann-body",
+          "text": "Laminated basophilic inclusion in malakoplakia.",
+          "rationale": "Correct: Laminated basophilic inclusion in malakoplakia."
+        },
+        {
+          "id": "o24-3-nephrotic-syndrome",
+          "text": "Heavy-protein-loss syndrome with hypoalbuminaemia, oedema, hyperlipidaemia and lipiduria."
+        },
+        {
+          "id": "o24-4-nephronophthisis",
+          "text": "Inherited medullary-cystic complex causing polyuria, polydipsia and progressive failure."
+        }
+      ],
+      "correctOptionId": "o24-2-michaelis-gutmann-body"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sba-025",
+      "familyId": "cystocele",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "ureter-bladder-pathology",
+      "objectiveId": "ureter-bladder-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes Cystocele?",
+      "explanation": "Prolapse of bladder into vagina.",
+      "noteAnchor": "ureter-bladder-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o25-1-electron-microscopy",
+          "text": "Ultrastructural method locating deposits and podocyte changes."
+        },
+        {
+          "id": "o25-2-membranous-glomerulonephriti",
+          "text": "Adult immune-complex nephrotic disease with capillary-wall thickening and subepithelial deposits."
+        },
+        {
+          "id": "o25-3-potter-facies",
+          "text": "Flattened nose, posteriorly rotated ears and recessed chin described with severe oligohydramnios."
+        },
+        {
+          "id": "o25-4-cystocele",
+          "text": "Prolapse of bladder into vagina.",
+          "rationale": "Correct: Prolapse of bladder into vagina."
+        }
+      ],
+      "correctOptionId": "o25-4-cystocele"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-tf-001",
+      "familyId": "horseshoe-kidney-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-congenital-anomalies",
+      "objectiveId": "renal-congenital-anomalies-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Horseshoe kidney is described in the lecture as congenital fusion, usually of lower renal poles.",
+      "explanation": "Congenital fusion, usually of lower renal poles.",
+      "noteAnchor": "renal-congenital-anomalies",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-tf-002",
+      "familyId": "azotaemia-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "glomerular-syndromes-biopsy",
+      "objectiveId": "glomerular-syndromes-biopsy-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Azotaemia is described in the lecture as crescentic nephritis with linear IgG/C3 along GBM.",
+      "explanation": "False. Azotaemia is retention of nitrogenous waste products in blood..",
+      "noteAnchor": "glomerular-syndromes-biopsy",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-tf-003",
+      "familyId": "tram-track-appearance-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "mpgn-alport",
+      "objectiveId": "mpgn-alport-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Tram-track appearance is described in the lecture as duplicated or split glomerular basement membrane on silver/PAS stain.",
+      "explanation": "Duplicated or split glomerular basement membrane on silver/PAS stain.",
+      "noteAnchor": "mpgn-alport",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-tf-004",
+      "familyId": "nodular-glomerulosclerosis-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "secondary-chronic-glomerular",
+      "objectiveId": "secondary-chronic-glomerular-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Nodular glomerulosclerosis is described in the lecture as white cells in urine.",
+      "explanation": "False. Nodular glomerulosclerosis is diabetic glomerular scarring with Kimmelstiel–Wilson nodules..",
+      "noteAnchor": "secondary-chronic-glomerular",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-tf-005",
+      "familyId": "drug-induced-interstitial-nephritis-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "tubulointerstitial-disease",
+      "objectiveId": "tubulointerstitial-disease-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Drug-induced interstitial nephritis is described in the lecture as hypersensitivity-pattern interstitial inflammation after medication exposure.",
+      "explanation": "Hypersensitivity-pattern interstitial inflammation after medication exposure.",
+      "noteAnchor": "tubulointerstitial-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-tf-006",
+      "familyId": "hydronephrosis-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "urolithiasis-obstruction",
+      "objectiveId": "urolithiasis-obstruction-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Hydronephrosis is described in the lecture as ischaemic necrosis caused by renal arterial occlusion.",
+      "explanation": "False. Hydronephrosis is dilation of renal pelvis and ureter due to urinary obstruction..",
+      "noteAnchor": "urolithiasis-obstruction",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-tf-007",
+      "familyId": "clear-cell-rcc-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-tumours",
+      "objectiveId": "renal-tumours-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Clear-cell RCC is described in the lecture as most common RCC, often involving 3p/VHL pathway and clear-cell morphology.",
+      "explanation": "Most common RCC, often involving 3p/VHL pathway and clear-cell morphology.",
+      "noteAnchor": "renal-tumours",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-tf-008",
+      "familyId": "cystocele-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "ureter-bladder-pathology",
+      "objectiveId": "ureter-bladder-pathology-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Cystocele is described in the lecture as autosomal recessive infantile polycystic kidney disease associated with PKHD1.",
+      "explanation": "False. Cystocele is prolapse of bladder into vagina..",
+      "noteAnchor": "ureter-bladder-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-mr-001",
+      "familyId": "renal-congenital-anomalies-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-congenital-anomalies",
+      "objectiveId": "renal-congenital-anomalies-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Congenital renal anomalies.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "renal-congenital-anomalies",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr1-1-apsgn-is-an-immune-complex-n",
+          "text": "APSGN is an immune-complex nephritic disease appearing two to four weeks after streptococcal throat or skin infection."
+        },
+        {
+          "id": "mr1-2-most-cases-are-idiopathic-an",
+          "text": "Most cases are idiopathic and many involve antibodies against podocyte antigens in the source."
+        },
+        {
+          "id": "mr1-3-bilateral-renal-agenesis-is-",
+          "text": "Bilateral renal agenesis is incompatible with life and ultrasound shows oligohydramnios.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr1-4-affected-fetuses-may-show-po",
+          "text": "Affected fetuses may show Potter facies, clubfoot and pulmonary hypoplasia.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr1-5-in-unilateral-agenesis-the-r",
+          "text": "In unilateral agenesis the remaining kidney undergoes compensatory hypertrophy and may provide adequate asymptomatic renal function.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr1-3-bilateral-renal-agenesis-is-",
+        "mr1-4-affected-fetuses-may-show-po",
+        "mr1-5-in-unilateral-agenesis-the-r"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-mr-002",
+      "familyId": "renal-cystic-disease-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-cystic-disease",
+      "objectiveId": "renal-cystic-disease-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Renal cystic diseases.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "renal-cystic-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr2-1-arpkd-kidneys-are-bilaterall",
+          "text": "ARPKD kidneys are bilaterally enlarged with a spongelike cut surface.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr2-2-autosomal-recessive-polycyst",
+          "text": "Autosomal recessive polycystic kidney disease is a rare PKHD1-associated infantile disease with progressive often fatal renal failure.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr2-3-arpkd-may-include-hepatic-cy",
+          "text": "ARPKD may include hepatic cysts, childhood cirrhosis and pulmonary hypoplasia.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr2-4-membranous-glomerulonephriti",
+          "text": "Membranous glomerulonephritis is a common adult nephrotic syndrome mediated by immune complexes."
+        },
+        {
+          "id": "mr2-5-it-causes-oliguria-raised-bu",
+          "text": "It causes oliguria, raised BUN and creatinine, metabolic acidosis and hyperkalaemia."
+        }
+      ],
+      "correctOptionIds": [
+        "mr2-1-arpkd-kidneys-are-bilaterall",
+        "mr2-2-autosomal-recessive-polycyst",
+        "mr2-3-arpkd-may-include-hepatic-cy"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-mr-003",
+      "familyId": "immune-nephritic-disease-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "immune-nephritic-disease",
+      "objectiveId": "immune-nephritic-disease-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Postinfectious, crescentic and IgA nephritis.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "immune-nephritic-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr3-1-angiomyolipoma-is-a-hamartom",
+          "text": "Angiomyolipoma is a hamartoma of fat, smooth muscle and vessels associated with tuberous sclerosis."
+        },
+        {
+          "id": "mr3-2-the-clinical-pattern-include",
+          "text": "The clinical pattern includes nephritic syndrome, elevated ASO titre when streptococcal and low C3.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr3-3-tubulointerstitial-nephritis",
+          "text": "Tubulointerstitial nephritis is inflammation of tubules and interstitium from drugs, infection, SLE, lead, urate or myeloma among other causes."
+        },
+        {
+          "id": "mr3-4-group-a-beta-haemolytic-stre",
+          "text": "Group A beta-haemolytic streptococci are the usual organism, though the source lists other infections and systemic diseases.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr3-5-apsgn-is-an-immune-complex-n",
+          "text": "APSGN is an immune-complex nephritic disease appearing two to four weeks after streptococcal throat or skin infection.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr3-2-the-clinical-pattern-include",
+        "mr3-4-group-a-beta-haemolytic-stre",
+        "mr3-5-apsgn-is-an-immune-complex-n"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-mr-004",
+      "familyId": "mpgn-alport-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "mpgn-alport",
+      "objectiveId": "mpgn-alport-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on MPGN and Alport syndrome.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "mpgn-alport",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr4-1-arpkd-kidneys-are-bilaterall",
+          "text": "ARPKD kidneys are bilaterally enlarged with a spongelike cut surface."
+        },
+        {
+          "id": "mr4-2-renal-calculi-affect-up-to-6",
+          "text": "Renal calculi affect up to 6% of the population in the lecture and are more common in men."
+        },
+        {
+          "id": "mr4-3-serum-c3-is-decreased-and-c3",
+          "text": "Serum C3 is decreased and C3 nephritic factor is linked to type II in the source.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr4-4-secondary-associations-liste",
+          "text": "Secondary associations listed are SLE, endocarditis, HBV, HCV, HIV and chronic lymphocytic leukaemia.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr4-5-mpgn-affects-both-mesangium-",
+          "text": "MPGN affects both mesangium and glomerular basement membranes and may present nephritic, nephrotic or mixed.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr4-3-serum-c3-is-decreased-and-c3",
+        "mr4-4-secondary-associations-liste",
+        "mr4-5-mpgn-affects-both-mesangium-"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-mr-005",
+      "familyId": "nephrotic-glomerulopathies-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "nephrotic-glomerulopathies",
+      "objectiveId": "nephrotic-glomerulopathies-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Primary nephrotic glomerulopathies.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "nephrotic-glomerulopathies",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr5-1-secondary-associations-liste",
+          "text": "Secondary associations listed are SLE, endocarditis, HBV, HCV, HIV and chronic lymphocytic leukaemia."
+        },
+        {
+          "id": "mr5-2-cortical-adenomas-are-small-",
+          "text": "Cortical adenomas are small encapsulated cortical nodules under 3 cm and may share chromosomal gains with papillary RCC."
+        },
+        {
+          "id": "mr5-3-secondary-associations-inclu",
+          "text": "Secondary associations include penicillamine, HBV/HCV, syphilis, SLE, diabetes and lung or colon carcinoma.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr5-4-membranous-glomerulonephriti",
+          "text": "Membranous glomerulonephritis is a common adult nephrotic syndrome mediated by immune complexes.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr5-5-most-cases-are-idiopathic-an",
+          "text": "Most cases are idiopathic and many involve antibodies against podocyte antigens in the source.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr5-3-secondary-associations-inclu",
+        "mr5-4-membranous-glomerulonephriti",
+        "mr5-5-most-cases-are-idiopathic-an"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-mr-006",
+      "familyId": "tubulointerstitial-disease-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "tubulointerstitial-disease",
+      "objectiveId": "tubulointerstitial-disease-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Tubulointerstitial nephritis and pyelonephritis.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "tubulointerstitial-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr6-1-acute-pyelonephritis-is-bact",
+          "text": "Acute pyelonephritis is bacterial infection of pelvis, tubules and interstitium.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr6-2-tubulointerstitial-nephritis",
+          "text": "Tubulointerstitial nephritis is inflammation of tubules and interstitium from drugs, infection, SLE, lead, urate or myeloma among other causes.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr6-3-bilateral-renal-agenesis-is-",
+          "text": "Bilateral renal agenesis is incompatible with life and ultrasound shows oligohydramnios."
+        },
+        {
+          "id": "mr6-4-it-affects-women-more-often-",
+          "text": "It affects women more often, with increased incidence in older men with prostatic hyperplasia.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr6-5-it-causes-oliguria-raised-bu",
+          "text": "It causes oliguria, raised BUN and creatinine, metabolic acidosis and hyperkalaemia."
+        }
+      ],
+      "correctOptionIds": [
+        "mr6-1-acute-pyelonephritis-is-bact",
+        "mr6-2-tubulointerstitial-nephritis",
+        "mr6-4-it-affects-women-more-often-"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-mr-007",
+      "familyId": "acute-tubular-injury-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "acute-tubular-injury",
+      "objectiveId": "acute-tubular-injury-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Acute tubular injury.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "acute-tubular-injury",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr7-1-urinalysis-shows-dirty-brown",
+          "text": "Urinalysis shows dirty-brown granular casts and epithelial casts.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr7-2-immune-mechanisms-dominate-m",
+          "text": "Immune mechanisms dominate most glomerular disease through immune complexes or antibody-mediated injury."
+        },
+        {
+          "id": "mr7-3-angiomyolipoma-is-a-hamartom",
+          "text": "Angiomyolipoma is a hamartoma of fat, smooth muscle and vessels associated with tuberous sclerosis."
+        },
+        {
+          "id": "mr7-4-it-causes-oliguria-raised-bu",
+          "text": "It causes oliguria, raised BUN and creatinine, metabolic acidosis and hyperkalaemia.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr7-5-acute-tubular-injury-is-acut",
+          "text": "Acute tubular injury is acute renal failure with potentially reversible tubular epithelial injury.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr7-1-urinalysis-shows-dirty-brown",
+        "mr7-4-it-causes-oliguria-raised-bu",
+        "mr7-5-acute-tubular-injury-is-acut"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-mr-008",
+      "familyId": "urolithiasis-obstruction-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "urolithiasis-obstruction",
+      "objectiveId": "urolithiasis-obstruction-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Urolithiasis and urinary obstruction.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "urolithiasis-obstruction",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr8-1-struvite-stones-contain-magn",
+          "text": "Struvite stones contain magnesium ammonium phosphate, are associated with urea-splitting Proteus and may form staghorn calculi.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr8-2-arpkd-kidneys-are-bilaterall",
+          "text": "ARPKD kidneys are bilaterally enlarged with a spongelike cut surface."
+        },
+        {
+          "id": "mr8-3-renal-calculi-affect-up-to-6",
+          "text": "Renal calculi affect up to 6% of the population in the lecture and are more common in men.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr8-4-about-75-are-calcium-oxalate",
+          "text": "About 75% are calcium oxalate stones.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr8-5-mpgn-affects-both-mesangium-",
+          "text": "MPGN affects both mesangium and glomerular basement membranes and may present nephritic, nephrotic or mixed."
+        }
+      ],
+      "correctOptionIds": [
+        "mr8-1-struvite-stones-contain-magn",
+        "mr8-3-renal-calculi-affect-up-to-6",
+        "mr8-4-about-75-are-calcium-oxalate"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-mr-009",
+      "familyId": "renal-tumours-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-tumours",
+      "objectiveId": "renal-tumours-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Select all statements supported by the lecture section on Renal tumours.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "renal-tumours",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr9-1-cortical-adenomas-are-small-",
+          "text": "Cortical adenomas are small encapsulated cortical nodules under 3 cm and may share chromosomal gains with papillary RCC.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr9-2-oncocytoma-is-a-large-brown-",
+          "text": "Oncocytoma is a large brown benign tumour with abundant pink cytoplasm that is resected to exclude RCC.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr9-3-diabetes-causes-nodular-glom",
+          "text": "Diabetes causes nodular glomerulosclerosis, hyaline arteriolosclerosis and diabetic microangiopathy."
+        },
+        {
+          "id": "mr9-4-angiomyolipoma-is-a-hamartom",
+          "text": "Angiomyolipoma is a hamartoma of fat, smooth muscle and vessels associated with tuberous sclerosis.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr9-5-secondary-associations-liste",
+          "text": "Secondary associations listed are SLE, endocarditis, HBV, HCV, HIV and chronic lymphocytic leukaemia."
+        }
+      ],
+      "correctOptionIds": [
+        "mr9-1-cortical-adenomas-are-small-",
+        "mr9-2-oncocytoma-is-a-large-brown-",
+        "mr9-4-angiomyolipoma-is-a-hamartom"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-mr-010",
+      "familyId": "ureter-bladder-pathology-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "ureter-bladder-pathology",
+      "objectiveId": "ureter-bladder-pathology-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Select all statements supported by the lecture section on Ureter and bladder pathology.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "ureter-bladder-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr10-1-congenital-ureteral-anomalie",
+          "text": "Congenital ureteral anomalies include double ureters and megaureter.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr10-2-acute-pyelonephritis-is-bact",
+          "text": "Acute pyelonephritis is bacterial infection of pelvis, tubules and interstitium."
+        },
+        {
+          "id": "mr10-3-ureteritis-cystica-is-chroni",
+          "text": "Ureteritis cystica is chronic inflammation producing small mucosal cysts and is described as predisposing to adenocarcinoma.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr10-4-acute-tubular-injury-is-acut",
+          "text": "Acute tubular injury is acute renal failure with potentially reversible tubular epithelial injury."
+        },
+        {
+          "id": "mr10-5-retroperitoneal-fibrosis-is-",
+          "text": "Retroperitoneal fibrosis is usually idiopathic, may have elevated IgG4 and can entrap ureters.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr10-1-congenital-ureteral-anomalie",
+        "mr10-3-ureteritis-cystica-is-chroni",
+        "mr10-5-retroperitoneal-fibrosis-is-"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-ord-001",
+      "familyId": "renal-congenital-anomalies-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-congenital-anomalies",
+      "objectiveId": "renal-congenital-anomalies-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Congenital renal anomalies from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "renal-congenital-anomalies",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-1-1",
+          "text": "bilateral agenesis"
+        },
+        {
+          "id": "step-1-2",
+          "text": "severe oligohydramnios"
+        },
+        {
+          "id": "step-1-3",
+          "text": "fetal compression and pulmonary hypoplasia"
+        },
+        {
+          "id": "step-1-4",
+          "text": "incompatibility with life"
+        }
+      ],
+      "correctOrder": [
+        "step-1-1",
+        "step-1-2",
+        "step-1-3",
+        "step-1-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-ord-002",
+      "familyId": "glomerular-syndromes-biopsy-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "glomerular-syndromes-biopsy",
+      "objectiveId": "glomerular-syndromes-biopsy-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Glomerular syndromes and renal biopsy from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "glomerular-syndromes-biopsy",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-2-1",
+          "text": "glomerular immune or structural injury"
+        },
+        {
+          "id": "step-2-2",
+          "text": "capillary-wall or mesangial change"
+        },
+        {
+          "id": "step-2-3",
+          "text": "urinary blood and/or protein loss"
+        },
+        {
+          "id": "step-2-4",
+          "text": "nephritic, nephrotic or mixed syndrome"
+        }
+      ],
+      "correctOrder": [
+        "step-2-1",
+        "step-2-2",
+        "step-2-3",
+        "step-2-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-ord-003",
+      "familyId": "mpgn-alport-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "mpgn-alport",
+      "objectiveId": "mpgn-alport-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for MPGN and Alport syndrome from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "mpgn-alport",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-3-1",
+          "text": "type-IV collagen defect"
+        },
+        {
+          "id": "step-3-2",
+          "text": "abnormal glomerular basement membrane"
+        },
+        {
+          "id": "step-3-3",
+          "text": "childhood haematuria"
+        },
+        {
+          "id": "step-3-4",
+          "text": "hearing/ocular abnormalities and progressive renal failure"
+        }
+      ],
+      "correctOrder": [
+        "step-3-1",
+        "step-3-2",
+        "step-3-3",
+        "step-3-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-ord-004",
+      "familyId": "secondary-chronic-glomerular-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "secondary-chronic-glomerular",
+      "objectiveId": "secondary-chronic-glomerular-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Secondary and chronic glomerular disease from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "secondary-chronic-glomerular",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-4-1",
+          "text": "persistent glomerular injury"
+        },
+        {
+          "id": "step-4-2",
+          "text": "glomerulosclerosis and nephron loss"
+        },
+        {
+          "id": "step-4-3",
+          "text": "tubular atrophy and interstitial fibrosis"
+        },
+        {
+          "id": "step-4-4",
+          "text": "small shrunken kidneys and end-stage renal disease"
+        }
+      ],
+      "correctOrder": [
+        "step-4-1",
+        "step-4-2",
+        "step-4-3",
+        "step-4-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-ord-005",
+      "familyId": "acute-tubular-injury-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "acute-tubular-injury",
+      "objectiveId": "acute-tubular-injury-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Acute tubular injury from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "acute-tubular-injury",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-5-1",
+          "text": "ischaemia or nephrotoxin"
+        },
+        {
+          "id": "step-5-2",
+          "text": "tubular epithelial injury"
+        },
+        {
+          "id": "step-5-3",
+          "text": "cast formation and tubular dysfunction"
+        },
+        {
+          "id": "step-5-4",
+          "text": "acute fall in filtration with oliguria"
+        },
+        {
+          "id": "step-5-5",
+          "text": "recovery if insult and underlying disease are controlled"
+        }
+      ],
+      "correctOrder": [
+        "step-5-1",
+        "step-5-2",
+        "step-5-3",
+        "step-5-4",
+        "step-5-5"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-ord-006",
+      "familyId": "renal-vascular-disease-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-vascular-disease",
+      "objectiveId": "renal-vascular-disease-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Arrange the source-based sequence for Renal vascular disease from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "renal-vascular-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-6-1",
+          "text": "renal artery stenosis"
+        },
+        {
+          "id": "step-6-2",
+          "text": "reduced renal perfusion"
+        },
+        {
+          "id": "step-6-3",
+          "text": "renin-mediated secondary hypertension in the source model"
+        },
+        {
+          "id": "step-6-4",
+          "text": "persistent difficult-to-control blood pressure"
+        }
+      ],
+      "correctOrder": [
+        "step-6-1",
+        "step-6-2",
+        "step-6-3",
+        "step-6-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-ord-007",
+      "familyId": "ureter-bladder-pathology-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "ureter-bladder-pathology",
+      "objectiveId": "ureter-bladder-pathology-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Arrange the source-based sequence for Ureter and bladder pathology from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "ureter-bladder-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-7-1",
+          "text": "chronic irritation or carcinogen exposure"
+        },
+        {
+          "id": "step-7-2",
+          "text": "urothelial precursor lesion"
+        },
+        {
+          "id": "step-7-3",
+          "text": "lamina-propria invasion"
+        },
+        {
+          "id": "step-7-4",
+          "text": "muscle invasion and stage-dependent prognosis"
+        }
+      ],
+      "correctOrder": [
+        "step-7-1",
+        "step-7-2",
+        "step-7-3",
+        "step-7-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-match-001",
+      "familyId": "renal-congenital-anomalies-matching-1",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-congenital-anomalies",
+      "objectiveId": "renal-congenital-anomalies-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "renal-congenital-anomalies",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-1-1",
+          "text": "Renal agenesis"
+        },
+        {
+          "id": "prompt-1-2",
+          "text": "Potter facies"
+        },
+        {
+          "id": "prompt-1-3",
+          "text": "Renal hypoplasia"
+        },
+        {
+          "id": "prompt-1-4",
+          "text": "Horseshoe kidney"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-1-1",
+          "text": "Complete absence of one or both kidneys."
+        },
+        {
+          "id": "choice-1-2",
+          "text": "Flattened nose, posteriorly rotated ears and recessed chin described with severe oligohydramnios."
+        },
+        {
+          "id": "choice-1-3",
+          "text": "Small kidney with reduced calyces and lobes."
+        },
+        {
+          "id": "choice-1-4",
+          "text": "Congenital fusion, usually of lower renal poles."
+        }
+      ],
+      "correctMatches": {
+        "prompt-1-1": "choice-1-1",
+        "prompt-1-2": "choice-1-2",
+        "prompt-1-3": "choice-1-3",
+        "prompt-1-4": "choice-1-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-match-002",
+      "familyId": "renal-congenital-anomalies-matching-2",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-congenital-anomalies",
+      "objectiveId": "renal-congenital-anomalies-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "renal-congenital-anomalies",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-2-1",
+          "text": "Pelvic kidney"
+        },
+        {
+          "id": "prompt-2-2",
+          "text": "Compensatory hypertrophy"
+        },
+        {
+          "id": "prompt-2-3",
+          "text": "ARPKD"
+        },
+        {
+          "id": "prompt-2-4",
+          "text": "ADPKD"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-2-1",
+          "text": "Ectopic kidney located in pelvis."
+        },
+        {
+          "id": "choice-2-2",
+          "text": "Enlargement of the remaining kidney after unilateral agenesis."
+        },
+        {
+          "id": "choice-2-3",
+          "text": "Autosomal recessive infantile polycystic kidney disease associated with PKHD1."
+        },
+        {
+          "id": "choice-2-4",
+          "text": "Autosomal dominant adult polycystic kidney disease, commonly involving PKD1 or PKD2."
+        }
+      ],
+      "correctMatches": {
+        "prompt-2-1": "choice-2-1",
+        "prompt-2-2": "choice-2-2",
+        "prompt-2-3": "choice-2-3",
+        "prompt-2-4": "choice-2-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-match-003",
+      "familyId": "renal-cystic-disease-matching-3",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-cystic-disease",
+      "objectiveId": "renal-cystic-disease-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "renal-cystic-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-3-1",
+          "text": "Renal dysplasia"
+        },
+        {
+          "id": "prompt-3-2",
+          "text": "Acquired cystic disease"
+        },
+        {
+          "id": "prompt-3-3",
+          "text": "Medullary sponge kidney"
+        },
+        {
+          "id": "prompt-3-4",
+          "text": "Nephronophthisis"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-3-1",
+          "text": "Developmental cystic disease with cartilage and immature ducts."
+        },
+        {
+          "id": "choice-3-2",
+          "text": "Dialysis-associated renal cystic change with a small tumour risk."
+        },
+        {
+          "id": "choice-3-3",
+          "text": "Medullary cystic condition associated with nephrolithiasis."
+        },
+        {
+          "id": "choice-3-4",
+          "text": "Inherited medullary-cystic complex causing polyuria, polydipsia and progressive failure."
+        }
+      ],
+      "correctMatches": {
+        "prompt-3-1": "choice-3-1",
+        "prompt-3-2": "choice-3-2",
+        "prompt-3-3": "choice-3-3",
+        "prompt-3-4": "choice-3-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-match-004",
+      "familyId": "glomerular-syndromes-biopsy-matching-4",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "glomerular-syndromes-biopsy",
+      "objectiveId": "glomerular-syndromes-biopsy-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "glomerular-syndromes-biopsy",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-4-1",
+          "text": "Nephritic syndrome"
+        },
+        {
+          "id": "prompt-4-2",
+          "text": "Nephrotic syndrome"
+        },
+        {
+          "id": "prompt-4-3",
+          "text": "Azotaemia"
+        },
+        {
+          "id": "prompt-4-4",
+          "text": "Immunofluorescence"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-4-1",
+          "text": "Inflammatory glomerular syndrome with haematuria, RBC casts, hypertension and reduced filtration."
+        },
+        {
+          "id": "choice-4-2",
+          "text": "Heavy-protein-loss syndrome with hypoalbuminaemia, oedema, hyperlipidaemia and lipiduria."
+        },
+        {
+          "id": "choice-4-3",
+          "text": "Retention of nitrogenous waste products in blood."
+        },
+        {
+          "id": "choice-4-4",
+          "text": "Method showing distribution of immunoglobulin and complement in renal tissue."
+        }
+      ],
+      "correctMatches": {
+        "prompt-4-1": "choice-4-1",
+        "prompt-4-2": "choice-4-2",
+        "prompt-4-3": "choice-4-3",
+        "prompt-4-4": "choice-4-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-match-005",
+      "familyId": "glomerular-syndromes-biopsy-matching-5",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "glomerular-syndromes-biopsy",
+      "objectiveId": "glomerular-syndromes-biopsy-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "glomerular-syndromes-biopsy",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-5-1",
+          "text": "Electron microscopy"
+        },
+        {
+          "id": "prompt-5-2",
+          "text": "Podocyte"
+        },
+        {
+          "id": "prompt-5-3",
+          "text": "APSGN"
+        },
+        {
+          "id": "prompt-5-4",
+          "text": "Subepithelial hump"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-5-1",
+          "text": "Ultrastructural method locating deposits and podocyte changes."
+        },
+        {
+          "id": "choice-5-2",
+          "text": "Visceral epithelial cell whose foot processes contribute to glomerular filtration barrier."
+        },
+        {
+          "id": "choice-5-3",
+          "text": "Acute poststreptococcal immune-complex glomerulonephritis."
+        },
+        {
+          "id": "choice-5-4",
+          "text": "Electron-dense immune-complex deposit on epithelial side of GBM in APSGN."
+        }
+      ],
+      "correctMatches": {
+        "prompt-5-1": "choice-5-1",
+        "prompt-5-2": "choice-5-2",
+        "prompt-5-3": "choice-5-3",
+        "prompt-5-4": "choice-5-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-match-006",
+      "familyId": "immune-nephritic-disease-matching-6",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "immune-nephritic-disease",
+      "objectiveId": "immune-nephritic-disease-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "immune-nephritic-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-6-1",
+          "text": "RPGN"
+        },
+        {
+          "id": "prompt-6-2",
+          "text": "Anti-GBM disease"
+        },
+        {
+          "id": "prompt-6-3",
+          "text": "Goodpasture syndrome"
+        },
+        {
+          "id": "prompt-6-4",
+          "text": "Pauci-immune GN"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-6-1",
+          "text": "Rapidly progressive crescentic glomerulonephritis."
+        },
+        {
+          "id": "choice-6-2",
+          "text": "Crescentic nephritis with linear IgG/C3 along GBM."
+        },
+        {
+          "id": "choice-6-3",
+          "text": "Anti-GBM disease with pulmonary haemorrhage."
+        },
+        {
+          "id": "choice-6-4",
+          "text": "ANCA-associated crescentic nephritis with minimal immune deposits."
+        }
+      ],
+      "correctMatches": {
+        "prompt-6-1": "choice-6-1",
+        "prompt-6-2": "choice-6-2",
+        "prompt-6-3": "choice-6-3",
+        "prompt-6-4": "choice-6-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-match-007",
+      "familyId": "immune-nephritic-disease-matching-7",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "immune-nephritic-disease",
+      "objectiveId": "immune-nephritic-disease-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "immune-nephritic-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-7-1",
+          "text": "IgA nephropathy"
+        },
+        {
+          "id": "prompt-7-2",
+          "text": "MPGN"
+        },
+        {
+          "id": "prompt-7-3",
+          "text": "Tram-track appearance"
+        },
+        {
+          "id": "prompt-7-4",
+          "text": "Dense deposit disease"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-7-1",
+          "text": "Mesangial IgA/C3 disease causing recurrent haematuria."
+        },
+        {
+          "id": "choice-7-2",
+          "text": "Membranoproliferative glomerulonephritis involving mesangium and GBM."
+        },
+        {
+          "id": "choice-7-3",
+          "text": "Duplicated or split glomerular basement membrane on silver/PAS stain."
+        },
+        {
+          "id": "choice-7-4",
+          "text": "Source name for MPGN type II with intramembranous dense deposits."
+        }
+      ],
+      "correctMatches": {
+        "prompt-7-1": "choice-7-1",
+        "prompt-7-2": "choice-7-2",
+        "prompt-7-3": "choice-7-3",
+        "prompt-7-4": "choice-7-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-match-008",
+      "familyId": "mpgn-alport-matching-8",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "mpgn-alport",
+      "objectiveId": "mpgn-alport-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "mpgn-alport",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-8-1",
+          "text": "C3 nephritic factor"
+        },
+        {
+          "id": "prompt-8-2",
+          "text": "Alport syndrome"
+        },
+        {
+          "id": "prompt-8-3",
+          "text": "Basket-weave GBM"
+        },
+        {
+          "id": "prompt-8-4",
+          "text": "Membranous glomerulonephritis"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-8-1",
+          "text": "Complement-related factor associated with type II MPGN in the lecture."
+        },
+        {
+          "id": "choice-8-2",
+          "text": "Inherited type-IV-collagen nephritis with hearing and ocular abnormalities."
+        },
+        {
+          "id": "choice-8-3",
+          "text": "Alternating thinning, thickening and splitting of lamina densa in Alport syndrome."
+        },
+        {
+          "id": "choice-8-4",
+          "text": "Adult immune-complex nephrotic disease with capillary-wall thickening and subepithelial deposits."
+        }
+      ],
+      "correctMatches": {
+        "prompt-8-1": "choice-8-1",
+        "prompt-8-2": "choice-8-2",
+        "prompt-8-3": "choice-8-3",
+        "prompt-8-4": "choice-8-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-em-001",
+      "familyId": "renal-congenital-anomalies-extended-1",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-congenital-anomalies",
+      "objectiveId": "renal-congenital-anomalies-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "renal-congenital-anomalies",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-1-1",
+          "text": "Renal hypoplasia"
+        },
+        {
+          "id": "option-1-2",
+          "text": "Horseshoe kidney"
+        },
+        {
+          "id": "option-1-3",
+          "text": "Pelvic kidney"
+        },
+        {
+          "id": "option-1-4",
+          "text": "Compensatory hypertrophy"
+        },
+        {
+          "id": "option-1-5",
+          "text": "ARPKD"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-1-1",
+          "text": "Small kidney with reduced calyces and lobes."
+        },
+        {
+          "id": "stem-1-2",
+          "text": "Congenital fusion, usually of lower renal poles."
+        }
+      ],
+      "correctAnswers": {
+        "stem-1-1": "option-1-1",
+        "stem-1-2": "option-1-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-em-002",
+      "familyId": "renal-cystic-disease-extended-2",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-cystic-disease",
+      "objectiveId": "renal-cystic-disease-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "renal-cystic-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-2-1",
+          "text": "ADPKD"
+        },
+        {
+          "id": "option-2-2",
+          "text": "Renal dysplasia"
+        },
+        {
+          "id": "option-2-3",
+          "text": "Acquired cystic disease"
+        },
+        {
+          "id": "option-2-4",
+          "text": "Medullary sponge kidney"
+        },
+        {
+          "id": "option-2-5",
+          "text": "Nephronophthisis"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-2-1",
+          "text": "Autosomal dominant adult polycystic kidney disease, commonly involving PKD1 or PKD2."
+        },
+        {
+          "id": "stem-2-2",
+          "text": "Developmental cystic disease with cartilage and immature ducts."
+        }
+      ],
+      "correctAnswers": {
+        "stem-2-1": "option-2-1",
+        "stem-2-2": "option-2-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-em-003",
+      "familyId": "glomerular-syndromes-biopsy-extended-3",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "glomerular-syndromes-biopsy",
+      "objectiveId": "glomerular-syndromes-biopsy-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "glomerular-syndromes-biopsy",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-3-1",
+          "text": "Nephritic syndrome"
+        },
+        {
+          "id": "option-3-2",
+          "text": "Nephrotic syndrome"
+        },
+        {
+          "id": "option-3-3",
+          "text": "Azotaemia"
+        },
+        {
+          "id": "option-3-4",
+          "text": "Immunofluorescence"
+        },
+        {
+          "id": "option-3-5",
+          "text": "Electron microscopy"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-3-1",
+          "text": "Inflammatory glomerular syndrome with haematuria, RBC casts, hypertension and reduced filtration."
+        },
+        {
+          "id": "stem-3-2",
+          "text": "Heavy-protein-loss syndrome with hypoalbuminaemia, oedema, hyperlipidaemia and lipiduria."
+        }
+      ],
+      "correctAnswers": {
+        "stem-3-1": "option-3-1",
+        "stem-3-2": "option-3-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-em-004",
+      "familyId": "glomerular-syndromes-biopsy-extended-4",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "glomerular-syndromes-biopsy",
+      "objectiveId": "glomerular-syndromes-biopsy-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "glomerular-syndromes-biopsy",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-4-1",
+          "text": "Podocyte"
+        },
+        {
+          "id": "option-4-2",
+          "text": "APSGN"
+        },
+        {
+          "id": "option-4-3",
+          "text": "Subepithelial hump"
+        },
+        {
+          "id": "option-4-4",
+          "text": "RPGN"
+        },
+        {
+          "id": "option-4-5",
+          "text": "Anti-GBM disease"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-4-1",
+          "text": "Visceral epithelial cell whose foot processes contribute to glomerular filtration barrier."
+        },
+        {
+          "id": "stem-4-2",
+          "text": "Acute poststreptococcal immune-complex glomerulonephritis."
+        }
+      ],
+      "correctAnswers": {
+        "stem-4-1": "option-4-1",
+        "stem-4-2": "option-4-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-em-005",
+      "familyId": "immune-nephritic-disease-extended-5",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "immune-nephritic-disease",
+      "objectiveId": "immune-nephritic-disease-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "immune-nephritic-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-5-1",
+          "text": "Goodpasture syndrome"
+        },
+        {
+          "id": "option-5-2",
+          "text": "Pauci-immune GN"
+        },
+        {
+          "id": "option-5-3",
+          "text": "IgA nephropathy"
+        },
+        {
+          "id": "option-5-4",
+          "text": "MPGN"
+        },
+        {
+          "id": "option-5-5",
+          "text": "Tram-track appearance"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-5-1",
+          "text": "Anti-GBM disease with pulmonary haemorrhage."
+        },
+        {
+          "id": "stem-5-2",
+          "text": "ANCA-associated crescentic nephritis with minimal immune deposits."
+        }
+      ],
+      "correctAnswers": {
+        "stem-5-1": "option-5-1",
+        "stem-5-2": "option-5-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-em-006",
+      "familyId": "mpgn-alport-extended-6",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "mpgn-alport",
+      "objectiveId": "mpgn-alport-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "mpgn-alport",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-6-1",
+          "text": "Dense deposit disease"
+        },
+        {
+          "id": "option-6-2",
+          "text": "C3 nephritic factor"
+        },
+        {
+          "id": "option-6-3",
+          "text": "Alport syndrome"
+        },
+        {
+          "id": "option-6-4",
+          "text": "Basket-weave GBM"
+        },
+        {
+          "id": "option-6-5",
+          "text": "Membranous glomerulonephritis"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-6-1",
+          "text": "Source name for MPGN type II with intramembranous dense deposits."
+        },
+        {
+          "id": "stem-6-2",
+          "text": "Complement-related factor associated with type II MPGN in the lecture."
+        }
+      ],
+      "correctAnswers": {
+        "stem-6-1": "option-6-1",
+        "stem-6-2": "option-6-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-em-007",
+      "familyId": "nephrotic-glomerulopathies-extended-7",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "nephrotic-glomerulopathies",
+      "objectiveId": "nephrotic-glomerulopathies-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "nephrotic-glomerulopathies",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-7-1",
+          "text": "Spike formation"
+        },
+        {
+          "id": "option-7-2",
+          "text": "Minimal-change disease"
+        },
+        {
+          "id": "option-7-3",
+          "text": "FSGS"
+        },
+        {
+          "id": "option-7-4",
+          "text": "Collapsing glomerulopathy"
+        },
+        {
+          "id": "option-7-5",
+          "text": "Foot-process effacement"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-7-1",
+          "text": "GBM projections between subepithelial deposits on silver stain."
+        },
+        {
+          "id": "stem-7-2",
+          "text": "Childhood nephrotic syndrome with normal LM and podocyte-foot-process effacement."
+        }
+      ],
+      "correctAnswers": {
+        "stem-7-1": "option-7-1",
+        "stem-7-2": "option-7-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-hot-001",
+      "familyId": "nephron-compartment-map-glomerulus",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-congenital-anomalies",
+      "objectiveId": "renal-congenital-anomalies-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Glomerulus on the answer-neutral diagram.",
+      "explanation": "The correct region is Glomerulus.",
+      "noteAnchor": "renal-congenital-anomalies",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/nephron-compartment-map.svg",
+        "alt": "Renal compartments and urinary outflow",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "glomerulus",
+          "label": "Glomerulus",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.08,
+          "y": 0.16,
+          "width": 0.22,
+          "height": 0.26
+        },
+        {
+          "id": "tubule",
+          "label": "Tubule",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.34,
+          "y": 0.18,
+          "width": 0.22,
+          "height": 0.48
+        },
+        {
+          "id": "interstitium",
+          "label": "Interstitium",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.59,
+          "y": 0.18,
+          "width": 0.16,
+          "height": 0.48
+        },
+        {
+          "id": "vessel",
+          "label": "Renal vessel",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.78,
+          "y": 0.16,
+          "width": 0.14,
+          "height": 0.26
+        },
+        {
+          "id": "pelvis",
+          "label": "Pelvis/outflow",
+          "interactionLabel": "Region 5",
+          "marker": "5",
+          "x": 0.73,
+          "y": 0.53,
+          "width": 0.2,
+          "height": 0.2
+        }
+      ],
+      "correctRegionIds": [
+        "glomerulus"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-hot-002",
+      "familyId": "nephron-compartment-map-tubule",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-cystic-disease",
+      "objectiveId": "renal-cystic-disease-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Tubule on the answer-neutral diagram.",
+      "explanation": "The correct region is Tubule.",
+      "noteAnchor": "renal-cystic-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/nephron-compartment-map.svg",
+        "alt": "Renal compartments and urinary outflow",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "glomerulus",
+          "label": "Glomerulus",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.08,
+          "y": 0.16,
+          "width": 0.22,
+          "height": 0.26
+        },
+        {
+          "id": "tubule",
+          "label": "Tubule",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.34,
+          "y": 0.18,
+          "width": 0.22,
+          "height": 0.48
+        },
+        {
+          "id": "interstitium",
+          "label": "Interstitium",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.59,
+          "y": 0.18,
+          "width": 0.16,
+          "height": 0.48
+        },
+        {
+          "id": "vessel",
+          "label": "Renal vessel",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.78,
+          "y": 0.16,
+          "width": 0.14,
+          "height": 0.26
+        },
+        {
+          "id": "pelvis",
+          "label": "Pelvis/outflow",
+          "interactionLabel": "Region 5",
+          "marker": "5",
+          "x": 0.73,
+          "y": 0.53,
+          "width": 0.2,
+          "height": 0.2
+        }
+      ],
+      "correctRegionIds": [
+        "tubule"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-hot-003",
+      "familyId": "glomerular-deposit-map-subepithelial",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "glomerular-syndromes-biopsy",
+      "objectiveId": "glomerular-syndromes-biopsy-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Subepithelial on the answer-neutral diagram.",
+      "explanation": "The correct region is Subepithelial.",
+      "noteAnchor": "glomerular-syndromes-biopsy",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/glomerular-deposit-map.svg",
+        "alt": "Glomerular immune-deposit locations",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "subepithelial",
+          "label": "Subepithelial",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.06,
+          "y": 0.18,
+          "width": 0.2,
+          "height": 0.62
+        },
+        {
+          "id": "intramembranous",
+          "label": "Intramembranous",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.29,
+          "y": 0.18,
+          "width": 0.2,
+          "height": 0.62
+        },
+        {
+          "id": "subendothelial",
+          "label": "Subendothelial",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.52,
+          "y": 0.18,
+          "width": 0.2,
+          "height": 0.62
+        },
+        {
+          "id": "mesangial",
+          "label": "Mesangial",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.75,
+          "y": 0.18,
+          "width": 0.2,
+          "height": 0.62
+        }
+      ],
+      "correctRegionIds": [
+        "subepithelial"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-hot-004",
+      "familyId": "nephritic-nephrotic-map-nephritic",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "immune-nephritic-disease",
+      "objectiveId": "immune-nephritic-disease-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Nephritic syndrome on the answer-neutral diagram.",
+      "explanation": "The correct region is Nephritic syndrome.",
+      "noteAnchor": "immune-nephritic-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/nephritic-nephrotic-map.svg",
+        "alt": "Nephritic and nephrotic syndromes",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "nephritic",
+          "label": "Nephritic syndrome",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.08,
+          "y": 0.18,
+          "width": 0.38,
+          "height": 0.62
+        },
+        {
+          "id": "nephrotic",
+          "label": "Nephrotic syndrome",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.54,
+          "y": 0.18,
+          "width": 0.38,
+          "height": 0.62
+        }
+      ],
+      "correctRegionIds": [
+        "nephritic"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-hot-005",
+      "familyId": "renal-tumour-urinary-map-renal-cortex",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "mpgn-alport",
+      "objectiveId": "mpgn-alport-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Renal cortex/RCC on the answer-neutral diagram.",
+      "explanation": "The correct region is Renal cortex/RCC.",
+      "noteAnchor": "mpgn-alport",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/renal-tumour-urinary-map.svg",
+        "alt": "Renal and urinary tumour locations",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "renal-cortex",
+          "label": "Renal cortex/RCC",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.08,
+          "y": 0.18,
+          "width": 0.22,
+          "height": 0.58
+        },
+        {
+          "id": "renal-pelvis",
+          "label": "Renal pelvis/urothelial tumour",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.34,
+          "y": 0.18,
+          "width": 0.22,
+          "height": 0.58
+        },
+        {
+          "id": "ureter",
+          "label": "Ureter",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.6,
+          "y": 0.18,
+          "width": 0.12,
+          "height": 0.58
+        },
+        {
+          "id": "bladder",
+          "label": "Bladder",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.76,
+          "y": 0.18,
+          "width": 0.18,
+          "height": 0.58
+        }
+      ],
+      "correctRegionIds": [
+        "renal-cortex"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-label-001",
+      "familyId": "nephron-compartment-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "immune-nephritic-disease",
+      "objectiveId": "immune-nephritic-disease-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "immune-nephritic-disease",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/nephron-compartment-map.svg",
+        "alt": "Renal compartments and urinary outflow",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-1-1",
+          "label": "Target 1",
+          "x": 0.19,
+          "y": 0.29000000000000004
+        },
+        {
+          "id": "target-1-2",
+          "label": "Target 2",
+          "x": 0.45,
+          "y": 0.42
+        },
+        {
+          "id": "target-1-3",
+          "label": "Target 3",
+          "x": 0.6699999999999999,
+          "y": 0.42
+        },
+        {
+          "id": "target-1-4",
+          "label": "Target 4",
+          "x": 0.8500000000000001,
+          "y": 0.29000000000000004
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-1-1",
+          "text": "Glomerulus"
+        },
+        {
+          "id": "label-1-2",
+          "text": "Tubule"
+        },
+        {
+          "id": "label-1-3",
+          "text": "Interstitium"
+        },
+        {
+          "id": "label-1-4",
+          "text": "Renal vessel"
+        }
+      ],
+      "correctLabels": {
+        "target-1-1": "label-1-1",
+        "target-1-2": "label-1-2",
+        "target-1-3": "label-1-3",
+        "target-1-4": "label-1-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-label-002",
+      "familyId": "glomerular-deposit-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "mpgn-alport",
+      "objectiveId": "mpgn-alport-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "mpgn-alport",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/glomerular-deposit-map.svg",
+        "alt": "Glomerular immune-deposit locations",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-2-1",
+          "label": "Target 1",
+          "x": 0.16,
+          "y": 0.49
+        },
+        {
+          "id": "target-2-2",
+          "label": "Target 2",
+          "x": 0.39,
+          "y": 0.49
+        },
+        {
+          "id": "target-2-3",
+          "label": "Target 3",
+          "x": 0.62,
+          "y": 0.49
+        },
+        {
+          "id": "target-2-4",
+          "label": "Target 4",
+          "x": 0.85,
+          "y": 0.49
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-2-1",
+          "text": "Subepithelial"
+        },
+        {
+          "id": "label-2-2",
+          "text": "Intramembranous"
+        },
+        {
+          "id": "label-2-3",
+          "text": "Subendothelial"
+        },
+        {
+          "id": "label-2-4",
+          "text": "Mesangial"
+        }
+      ],
+      "correctLabels": {
+        "target-2-1": "label-2-1",
+        "target-2-2": "label-2-2",
+        "target-2-3": "label-2-3",
+        "target-2-4": "label-2-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-label-003",
+      "familyId": "nephritic-nephrotic-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "nephrotic-glomerulopathies",
+      "objectiveId": "nephrotic-glomerulopathies-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "nephrotic-glomerulopathies",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/nephritic-nephrotic-map.svg",
+        "alt": "Nephritic and nephrotic syndromes",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-3-1",
+          "label": "Target 1",
+          "x": 0.27,
+          "y": 0.49
+        },
+        {
+          "id": "target-3-2",
+          "label": "Target 2",
+          "x": 0.73,
+          "y": 0.49
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-3-1",
+          "text": "Nephritic syndrome"
+        },
+        {
+          "id": "label-3-2",
+          "text": "Nephrotic syndrome"
+        }
+      ],
+      "correctLabels": {
+        "target-3-1": "label-3-1",
+        "target-3-2": "label-3-2"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-label-004",
+      "familyId": "renal-tumour-urinary-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "secondary-chronic-glomerular",
+      "objectiveId": "secondary-chronic-glomerular-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "secondary-chronic-glomerular",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/renal-tumour-urinary-map.svg",
+        "alt": "Renal and urinary tumour locations",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-4-1",
+          "label": "Target 1",
+          "x": 0.19,
+          "y": 0.47
+        },
+        {
+          "id": "target-4-2",
+          "label": "Target 2",
+          "x": 0.45,
+          "y": 0.47
+        },
+        {
+          "id": "target-4-3",
+          "label": "Target 3",
+          "x": 0.6599999999999999,
+          "y": 0.47
+        },
+        {
+          "id": "target-4-4",
+          "label": "Target 4",
+          "x": 0.85,
+          "y": 0.47
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-4-1",
+          "text": "Renal cortex/RCC"
+        },
+        {
+          "id": "label-4-2",
+          "text": "Renal pelvis/urothelial tumour"
+        },
+        {
+          "id": "label-4-3",
+          "text": "Ureter"
+        },
+        {
+          "id": "label-4-4",
+          "text": "Bladder"
+        }
+      ],
+      "correctLabels": {
+        "target-4-1": "label-4-1",
+        "target-4-2": "label-4-2",
+        "target-4-3": "label-4-3",
+        "target-4-4": "label-4-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sa-001",
+      "familyId": "potter-facies-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-congenital-anomalies",
+      "objectiveId": "renal-congenital-anomalies-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "foundation",
+      "stem": "Give the lecture term for this description: Flattened nose, posteriorly rotated ears and recessed chin described with severe oligohydramnios.",
+      "explanation": "Potter facies",
+      "noteAnchor": "renal-congenital-anomalies",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Potter facies",
+        "potter facies"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sa-002",
+      "familyId": "c3-nephritic-factor-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "mpgn-alport",
+      "objectiveId": "mpgn-alport-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "foundation",
+      "stem": "Give the lecture term for this description: Complement-related factor associated with type II MPGN in the lecture.",
+      "explanation": "C3 nephritic factor",
+      "noteAnchor": "mpgn-alport",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "C3 nephritic factor",
+        "c3 nephritic factor"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sa-003",
+      "familyId": "hyperkalaemia-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "acute-tubular-injury",
+      "objectiveId": "acute-tubular-injury-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "intermediate",
+      "stem": "Give the lecture term for this description: Elevated serum potassium during renal failure.",
+      "explanation": "Hyperkalaemia",
+      "noteAnchor": "acute-tubular-injury",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Hyperkalaemia",
+        "hyperkalaemia"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-sa-004",
+      "familyId": "cystocele-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "ureter-bladder-pathology",
+      "objectiveId": "ureter-bladder-pathology-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "intermediate",
+      "stem": "Give the lecture term for this description: Prolapse of bladder into vagina.",
+      "explanation": "Cystocele",
+      "noteAnchor": "ureter-bladder-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Cystocele",
+        "cystocele"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-open-001",
+      "familyId": "renal-urinary-pathology-synthesis-1",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "ureter-bladder-pathology",
+      "objectiveId": "ureter-bladder-pathology-apply",
+      "format": "open_response",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "create",
+      "difficulty": "advanced",
+      "stem": "Use light microscopy, immunofluorescence and electron microscopy to distinguish APSGN, anti-GBM RPGN, IgA nephropathy, membranous disease, minimal-change disease and FSGS.",
+      "explanation": "A strong answer follows the rubric and stays within the supplied lecture evidence.",
+      "noteAnchor": "ureter-bladder-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 900,
+      "sampleAnswer": "Organise the answer by normal structure, mechanism, morphology, presentation, complications and explicit source limits.",
+      "rubric": [
+        "Give the clinical syndrome and key trigger/age.",
+        "State LM pattern.",
+        "State IF pattern.",
+        "State EM deposit or foot-process pattern.",
+        "Use only source-supported terminology and flag old MPGN nomenclature separately."
+      ],
+      "autoGraded": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-renal-open-002",
+      "familyId": "renal-urinary-pathology-synthesis-2",
+      "courseId": "systemic-pathology",
+      "moduleId": "renal-urinary-pathology",
+      "sectionId": "renal-tumours",
+      "objectiveId": "renal-tumours-apply",
+      "format": "open_response",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "create",
+      "difficulty": "advanced",
+      "stem": "A patient has haematuria. Build a renal-compartment differential from the lecture that includes glomerular disease, pyelonephritis, stones, vascular infarction, RCC and bladder cancer.",
+      "explanation": "A strong answer follows the rubric and stays within the supplied lecture evidence.",
+      "noteAnchor": "renal-tumours",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "renal-pathology-lecture",
+          "title": "Renal Pathology",
+          "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 900,
+      "sampleAnswer": "Organise the answer by normal structure, mechanism, morphology, presentation, complications and explicit source limits.",
+      "rubric": [
+        "Separate nephritic RBC casts from lower-tract bleeding.",
+        "Use infection symptoms and WBC casts.",
+        "Use colic/stone features.",
+        "Use sudden flank pain and infarction.",
+        "Use RCC and painless bladder haematuria patterns.",
+        "Explain why morphology and imaging/tissue diagnosis are needed."
+      ],
+      "autoGraded": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "renal-pathology-lecture",
+      "title": "Renal Pathology",
+      "locator": "Slides 1–86: congenital and cystic kidney disease, glomerular syndromes, tubulointerstitial and tubular injury, stones, vascular disease, tumours, obstruction, ureter and bladder pathology.",
+      "kind": "lecture"
+    }
+  ],
+  "generatedAt": "2026-08-10T00:00:00Z"
+}

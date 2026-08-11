@@ -3,8 +3,8 @@
 ## Source and content
 
 - [ ] Exact clean merged `main` commit and tree recorded.
-- [ ] 680 established curated questions, 400 OPT 370 draft questions, 160 HVP Depth + Colour draft questions and 400 frozen legacy compatibility questions verified.
-- [ ] All eight established canonical bank hashes, five OPT 370 bank hashes, three HVP bank hashes and all draft statuses verified.
+- [ ] 680 established curated questions, 400 OPT 370 draft questions, 160 HVP Depth + Colour draft questions, 400 Systemic Pathology expansion draft questions and 400 frozen legacy compatibility questions verified.
+- [ ] All eight established canonical bank hashes, five OPT 370 bank hashes, three HVP bank hashes, five pathology expansion bank hashes and all draft statuses verified.
 - [ ] Original Aqueous 36-object and nine-pilot identities preserved.
 - [ ] StoreV2, rollback key, legacy scores and question history unchanged.
 - [ ] `.env.example` keeps every controlled-experience flag false, including all five OPT 370 flags.
@@ -13,7 +13,7 @@
 
 - [ ] `npm ci`, `npm run check` and `npm run release:verify` pass.
 - [ ] Every historical profile and the all-content production profile build and audit.
-- [ ] `all-course-content-public` enables exactly eight established curated, five OPT 370 and two HVP extension experiences, while disabling the engineering pilot.
+- [ ] `all-course-content-public` enables exactly eight established curated, five OPT 370, two HVP extension and five Systemic Pathology expansion experiences, while disabling the engineering pilot.
 - [ ] Initial/server closures contain no answer identity.
 - [ ] Each module keeps distinct lazy practice and progress closures; shared chunks count once.
 - [ ] Release metadata binds exact commit, tree, flags, output directory and fingerprint.
@@ -31,7 +31,7 @@
 
 ## Production
 
-- [ ] All six course pages and 15 study routes work; all 15 intended controlled experiences are visible; HVP lists three modules and Dispensing Optics II lists five.
+- [ ] All six course pages and 20 study routes work; all 20 intended controlled experiences are visible; HVP lists three modules, Dispensing Optics II lists five, and Systemic Pathology lists its original review plus five expansion modules.
 - [ ] Curated practice is primary; legacy archive/history remains available.
 - [ ] Aqueous engineering pilot is unavailable.
 - [ ] Written Practice is `Not scored`.

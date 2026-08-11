@@ -139,6 +139,11 @@ describe('authored Notes V3 catalog', () => {
       'hvp-colour-perception.md': '05c5aa2869e1cfc9cd73cc61c591ed19ee363f06eb5c49c25fc8f674206347e7',
       'hvp-depth-perception.md': 'aa8cdb702fa6803aa67a9d3c71caa5c8dfcbf20cef5ec26cdb4241b9419b29db',
       'systemic-pathology.md': '5613703dc57e41d388c80e2b7d97d14d356b7e49127c14f27cbffe95283ca2a6',
+      'lymphoreticular-pathology.md': 'b7b21862e5f4ca8ab340e5ac08c97d121040f9a9a84bdc47a7ca156e8faeca7c',
+      'female-genital-pregnancy-breast-pathology.md': '1dc97c597e698cc1b01c0d90670a534da025e523c4e923862f0714dd0851668e',
+      'male-genital-urinary-sti-pathology.md': '6f5f184a2d80437530cd0b625f96b802de97ff66ed2e5ede952dd0ed2068a95b',
+      'nervous-system-pathology.md': 'a4a9558648fe4d9828d480ec09fa1de6a5dc4650b7bb3cfd243ff892e5a1a175',
+      'renal-urinary-pathology.md': '4e3046a979aee4c4a1e2e57f01fdd59eebf4286446e1596766853193e7879012',
       'schematic-eye-refractive-states.md': '2a4973ee65637552a6ea17924940a10104d1f2b5495b1f8f56a2178a4e29a59e',
       'multifocal-foundations.md': '7040a230f39539561d0fdeb100a1389d1918ca379631d197fdf9d9c588f462f6',
       'progressive-addition-lenses.md': '9be3c5d4ad9704f1acd5955230587fc0e95c20ed90fad2fdd41f91fa3b0281e2',
@@ -151,7 +156,7 @@ describe('authored Notes V3 catalog', () => {
       'content/notes-v3/sources/*.md text eol=lf whitespace=-trailing-space',
     );
 
-    const productionFiles = ['catalog.ts', 'compiler.ts', 'schema.ts', 'types.ts', 'modules/environmental-vision.ts', 'modules/autonomic-pharmacology.ts', 'modules/tissue-foundations.ts', 'modules/ocular-adnexa.ts', 'modules/aqueous-vitreous.ts', 'modules/blood-supply.ts', 'modules/human-visual-perception.ts', 'modules/hvp-depth-perception.ts', 'modules/hvp-colour-perception.ts', 'modules/systemic-pathology.ts', 'modules/schematic-eye-refractive-states.ts', 'modules/multifocal-foundations.ts', 'modules/progressive-addition-lenses.ts', 'modules/pd-and-dispensing.ts', 'modules/special-lenses.ts']
+    const productionFiles = ['catalog.ts', 'compiler.ts', 'schema.ts', 'types.ts', 'modules/environmental-vision.ts', 'modules/autonomic-pharmacology.ts', 'modules/tissue-foundations.ts', 'modules/ocular-adnexa.ts', 'modules/aqueous-vitreous.ts', 'modules/blood-supply.ts', 'modules/human-visual-perception.ts', 'modules/hvp-depth-perception.ts', 'modules/hvp-colour-perception.ts', 'modules/systemic-pathology.ts', 'modules/lymphoreticular-pathology.ts', 'modules/female-genital-pregnancy-breast-pathology.ts', 'modules/male-genital-urinary-sti-pathology.ts', 'modules/nervous-system-pathology.ts', 'modules/renal-urinary-pathology.ts', 'modules/schematic-eye-refractive-states.ts', 'modules/multifocal-foundations.ts', 'modules/progressive-addition-lenses.ts', 'modules/pd-and-dispensing.ts', 'modules/special-lenses.ts']
       .map((file) => readFileSync(join(process.cwd(), 'content', 'notes-v3', file), 'utf8'))
       .join('\n');
     expect(productionFiles).not.toMatch(/question-bank|CandidateBank|correctOptionId|correctAnswer|answerRationale/);

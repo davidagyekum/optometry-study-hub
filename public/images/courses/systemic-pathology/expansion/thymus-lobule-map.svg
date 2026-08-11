@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Thymic cortex, medulla and Hassall corpuscle">
+<rect width="1200" height="675" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="92" fill="#17324D"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="white">Thymic cortex, medulla and Hassall corpuscle</text>
+<rect x="45" y="125" width="1110" height="500" rx="24" fill="white" stroke="#17324D" stroke-width="4"/>
+<rect x="178.2" y="205.0" width="843.6" height="120.0" rx="18" fill="#DCEAF7" stroke="#17324D" stroke-width="3"/>
+<circle cx="202.2" cy="229.0" r="16" fill="#17324D"/>
+<text x="202.2" y="235.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">1</text>
+<text x="600.0" y="273.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Cortex</text>
+<rect x="300.3" y="355.0" width="599.4" height="170.0" rx="18" fill="#F4E3C1" stroke="#17324D" stroke-width="3"/>
+<circle cx="324.3" cy="379.0" r="16" fill="#17324D"/>
+<text x="324.3" y="385.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">2</text>
+<text x="600.0" y="448.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Medulla</text>
+<rect x="544.5" y="410.0" width="133.2" height="60.0" rx="18" fill="#E1F0E5" stroke="#17324D" stroke-width="3"/>
+<circle cx="568.5" cy="434.0" r="16" fill="#17324D"/>
+<text x="568.5" y="440.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">3</text>
+<text x="611.1" y="448.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Hassall corpuscle</text>
+<text x="600" y="650" text-anchor="middle" font-family="Arial" font-size="17" fill="#526273">Original answer-neutral teaching diagram • Systemic Pathology expansion</text>
+</svg>

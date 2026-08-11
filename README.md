@@ -13,7 +13,7 @@ Live site: https://opt-376-eye-anatomy-review.davorion7.chatgpt.site
 - **Systemic Pathology** — breast, cardiovascular, gastrointestinal, lymphoid, renal, and respiratory pathology.
 - **Dispensing Optics II** — schematic-eye optics, multifocal and progressive lenses, PD measurement, and specialised lenses.
 
-The default-visible application contains six courses, 13 modules, 72 study sections, 680 established curated questions, and 400 additional OPT 370 draft questions across ten supported formats: 1,080 course-aligned records. The repository also contains a default-disabled HVP Depth + Colour extension with two modules, 18 sections, 160 draft questions, 20 objectives, and eight SVG figures, bringing the committed course-aligned total to 1,240. Previous legacy attempts and results are retained only as read-only compatibility data. All OPT 370 and HVP extension questions and objectives remain internally draft and disabled by default.
+The committed default-disabled application contains six courses, 13 modules, 72 study sections, 680 established curated questions, and 400 additional OPT 370 draft questions across ten supported formats: 1,080 default-visible course-aligned records. The repository also contains a gated HVP Depth + Colour extension with two modules, 18 sections, 160 draft questions, 20 objectives, and eight SVG figures, plus a gated Systemic Pathology expansion with five modules, 51 sections, 400 draft questions, 102 objectives, and 20 SVG figures. The publishable `all-course-content-public` profile enables both expansions and exposes 20 modules, 141 sections, 20 controlled experiences, and 1,640 course-aligned records. Previous legacy attempts and results are retained only as read-only compatibility data. All OPT 370, HVP extension, and pathology expansion questions and objectives remain internally draft; every committed example flag remains false.
 
 ## Architecture today
 
@@ -64,6 +64,7 @@ NEXT_PUBLIC_ENABLE_BLOOD_SUPPLY_CURATED_PRACTICE=true
 NEXT_PUBLIC_ENABLE_ENVIRONMENTAL_VISION_CURATED_PRACTICE=true
 NEXT_PUBLIC_ENABLE_AUTONOMIC_PHARMACOLOGY_CURATED_PRACTICE=true
 NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_CURATED_PRACTICE=true
+NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_EXPANSION=true
 NEXT_PUBLIC_ENABLE_OPT370_SCHEMATIC_EYE_REFRACTIVE_STATES=true
 NEXT_PUBLIC_ENABLE_OPT370_MULTIFOCAL_FOUNDATIONS=true
 NEXT_PUBLIC_ENABLE_OPT370_PROGRESSIVE_ADDITION_LENSES=true

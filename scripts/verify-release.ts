@@ -31,6 +31,7 @@ const commands: Command[] = [
   { label: 'All-content profile UI smoke', command: npmCommand, args: npmArgs('run', 'release:test:all-course-content') },
   { label: 'Focused HVP Depth and Colour tests', command: npmCommand, args: npmArgs('run', 'test:hvp-depth-colour') },
   { label: 'Focused OPT 370 tests', command: npmCommand, args: npmArgs('run', 'test:opt370') },
+  { label: 'Focused Systemic Pathology expansion tests', command: npmCommand, args: npmArgs('run', 'test:systemic-pathology-expansion') },
   { label: 'Quality gate', command: npmCommand, args: npmArgs('run', 'check') },
   { label: 'Aqueous strict validation', command: npmCommand, args: npmArgs('run', 'questions:validate', '--', '--strict') },
   { label: 'Aqueous report', command: npmCommand, args: npmArgs('run', 'questions:report') },

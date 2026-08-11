@@ -1,4 +1,5 @@
 import { isHvpDepthColourExpansionEnabled } from '@/lib/assessment/hvp-depth-colour/config';
+import { isSystemicPathologyExpansionEnabled } from '@/lib/assessment/systemic-pathology-expansion/config';
 import type { CourseSummary } from '@/lib/legacy/types';
 
 export const courses: CourseSummary[] = [
@@ -53,7 +54,18 @@ export const courses: CourseSummary[] = [
     title: 'Systemic Pathology',
     description: 'High-yield breast, cardiovascular, gastrointestinal, lymphoid, renal and respiratory pathology.',
     lecturers: ['Dr Bernard Petershie', 'Dr Mataji Arthur', 'Additional supplied course decks'],
-    moduleIds: ['systemic-pathology'],
+    moduleIds: [
+      'systemic-pathology',
+      ...(isSystemicPathologyExpansionEnabled()
+        ? [
+            'lymphoreticular-pathology',
+            'female-genital-pregnancy-breast-pathology',
+            'male-genital-urinary-sti-pathology',
+            'nervous-system-pathology',
+            'renal-urinary-pathology',
+          ]
+        : []),
+    ],
     tone: 'gold',
     coverImage: { src: '/images/courses/systemic-pathology/cardiovascular.webp', width: 1400, height: 802 },
   },

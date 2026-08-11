@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Female genital-tract anatomy map">
+<rect width="1200" height="675" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="92" fill="#17324D"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="white">Female genital-tract anatomy map</text>
+<rect x="45" y="125" width="1110" height="500" rx="24" fill="white" stroke="#17324D" stroke-width="4"/>
+<rect x="178.2" y="215.0" width="177.6" height="80.0" rx="18" fill="#DCEAF7" stroke="#17324D" stroke-width="3"/>
+<circle cx="202.2" cy="239.0" r="16" fill="#17324D"/>
+<text x="202.2" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">1</text>
+<text x="267.0" y="263.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Ovary</text>
+<rect x="344.7" y="225.0" width="222.0" height="50.0" rx="18" fill="#F4E3C1" stroke="#17324D" stroke-width="3"/>
+<circle cx="368.7" cy="249.0" r="16" fill="#17324D"/>
+<text x="368.7" y="255.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">2</text>
+<text x="455.7" y="258.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Fallopian tube</text>
+<rect x="477.9" y="275.0" width="244.2" height="140.0" rx="18" fill="#E1F0E5" stroke="#17324D" stroke-width="3"/>
+<circle cx="501.9" cy="299.0" r="16" fill="#17324D"/>
+<text x="501.9" y="305.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">3</text>
+<text x="600.0" y="353.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Uterus</text>
+<rect x="544.5" y="415.0" width="133.2" height="60.0" rx="18" fill="#E9DFF3" stroke="#17324D" stroke-width="3"/>
+<circle cx="568.5" cy="439.0" r="16" fill="#17324D"/>
+<text x="568.5" y="445.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">4</text>
+<text x="611.1" y="453.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Cervix</text>
+<rect x="533.4" y="475.0" width="155.4" height="90.0" rx="18" fill="#F6DCDD" stroke="#17324D" stroke-width="3"/>
+<circle cx="557.4" cy="499.0" r="16" fill="#17324D"/>
+<text x="557.4" y="505.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">5</text>
+<text x="611.1" y="528.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Vagina</text>
+<text x="600" y="650" text-anchor="middle" font-family="Arial" font-size="17" fill="#526273">Original answer-neutral teaching diagram • Systemic Pathology expansion</text>
+</svg>

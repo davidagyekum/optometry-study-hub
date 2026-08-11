@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Male genital and lower urinary tract">
+<rect width="1200" height="675" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="92" fill="#17324D"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="white">Male genital and lower urinary tract</text>
+<rect x="45" y="125" width="1110" height="500" rx="24" fill="white" stroke="#17324D" stroke-width="4"/>
+<rect x="466.8" y="175.0" width="266.4" height="100.0" rx="18" fill="#DCEAF7" stroke="#17324D" stroke-width="3"/>
+<circle cx="490.8" cy="199.0" r="16" fill="#17324D"/>
+<text x="490.8" y="205.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">1</text>
+<text x="600.0" y="233.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Bladder</text>
+<rect x="500.1" y="295.0" width="199.8" height="60.0" rx="18" fill="#F4E3C1" stroke="#17324D" stroke-width="3"/>
+<circle cx="524.1" cy="319.0" r="16" fill="#17324D"/>
+<text x="524.1" y="325.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">2</text>
+<text x="600.0" y="333.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Prostate</text>
+<rect x="433.5" y="405.0" width="333.0" height="60.0" rx="18" fill="#E1F0E5" stroke="#17324D" stroke-width="3"/>
+<circle cx="457.5" cy="429.0" r="16" fill="#17324D"/>
+<text x="457.5" y="435.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">3</text>
+<text x="600.0" y="443.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Penis</text>
+<rect x="244.8" y="465.0" width="199.8" height="100.0" rx="18" fill="#E9DFF3" stroke="#17324D" stroke-width="3"/>
+<circle cx="268.8" cy="489.0" r="16" fill="#17324D"/>
+<text x="268.8" y="495.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">4</text>
+<text x="344.7" y="523.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Testis</text>
+<rect x="455.7" y="470.0" width="111.0" height="90.0" rx="18" fill="#F6DCDD" stroke="#17324D" stroke-width="3"/>
+<circle cx="479.7" cy="494.0" r="16" fill="#17324D"/>
+<text x="479.7" y="500.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">5</text>
+<text x="511.2" y="523.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Epididymis</text>
+<text x="600" y="650" text-anchor="middle" font-family="Arial" font-size="17" fill="#526273">Original answer-neutral teaching diagram • Systemic Pathology expansion</text>
+</svg>

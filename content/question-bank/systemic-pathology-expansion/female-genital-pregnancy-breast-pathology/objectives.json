@@ -1,0 +1,398 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "vulvar-pathology-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "vulvar-pathology",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Vulvar inflammation and neoplasia.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "vulvar-pathology",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vulvar-pathology-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "vulvar-pathology",
+    "statement": "Apply the lecture evidence in Vulvar inflammation and neoplasia to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "vulvar-pathology",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vaginal-pathology-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "vaginal-pathology",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Vaginal inflammation and tumours.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "vaginal-pathology",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vaginal-pathology-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "vaginal-pathology",
+    "statement": "Apply the lecture evidence in Vaginal inflammation and tumours to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "vaginal-pathology",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "cervical-pathology-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "cervical-pathology",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Cervicitis, HPV and cervical carcinoma.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "cervical-pathology",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "cervical-pathology-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "cervical-pathology",
+    "statement": "Apply the lecture evidence in Cervicitis, HPV and cervical carcinoma to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "cervical-pathology",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "uterine-pathology-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "uterine-pathology",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Endometrial and myometrial pathology.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "uterine-pathology",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "uterine-pathology-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "uterine-pathology",
+    "statement": "Apply the lecture evidence in Endometrial and myometrial pathology to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "uterine-pathology",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fallopian-tube-ectopic-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "fallopian-tube-ectopic",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Fallopian-tube inflammation and ectopic pregnancy.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "fallopian-tube-ectopic",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fallopian-tube-ectopic-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "fallopian-tube-ectopic",
+    "statement": "Apply the lecture evidence in Fallopian-tube inflammation and ectopic pregnancy to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "fallopian-tube-ectopic",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ovarian-pathology-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "ovarian-pathology",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Ovarian cysts and tumours.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "ovarian-pathology",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ovarian-pathology-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "ovarian-pathology",
+    "statement": "Apply the lecture evidence in Ovarian cysts and tumours to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "ovarian-pathology",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "pregnancy-trophoblastic-pathology-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "pregnancy-trophoblastic-pathology",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Placental infection and gestational trophoblastic disease.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "pregnancy-trophoblastic-pathology",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "pregnancy-trophoblastic-pathology-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "pregnancy-trophoblastic-pathology",
+    "statement": "Apply the lecture evidence in Placental infection and gestational trophoblastic disease to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "pregnancy-trophoblastic-pathology",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "benign-breast-pathology-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "benign-breast-pathology",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Benign and inflammatory breast disease.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "benign-breast-pathology",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "benign-breast-pathology-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "benign-breast-pathology",
+    "statement": "Apply the lecture evidence in Benign and inflammatory breast disease to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "benign-breast-pathology",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "breast-carcinoma-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "breast-carcinoma",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Breast carcinoma.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "breast-carcinoma",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "breast-carcinoma-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "female-genital-pregnancy-breast-pathology",
+    "sectionId": "breast-carcinoma",
+    "statement": "Apply the lecture evidence in Breast carcinoma to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "female-genital-pregnancy-breast-pathology",
+      "breast-carcinoma",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  }
+]

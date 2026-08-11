@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "packageId": "systemic-pathology-expansion",
+  "courseId": "systemic-pathology",
+  "placement": "Five new detailed modules under the existing Systemic Pathology course; not Neuro Anatomy.",
+  "featureFlag": "NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_EXPANSION",
+  "defaultEnabled": false,
+  "modules": [
+    {
+      "moduleId": "lymphoreticular-pathology",
+      "title": "Lymphoreticular Pathology",
+      "sourceFile": "lymphoreticular system.pptx",
+      "sourceSha256": "11657b6bb1be68c99f8f08d0372aaf93a48c521b66f653404d2efabb97b5cb15",
+      "sourceSlides": 73,
+      "sections": 10,
+      "objectives": 20,
+      "questions": 80,
+      "questionFormats": {
+        "single_best_answer": 25,
+        "true_false": 8,
+        "multiple_response": 10,
+        "ordering": 7,
+        "matching": 8,
+        "extended_matching": 7,
+        "image_hotspot": 5,
+        "image_label": 4,
+        "short_answer": 4,
+        "open_response": 2
+      },
+      "svgAssets": [
+        "lymph-node-zones.svg",
+        "spleen-pulp-map.svg",
+        "thymus-lobule-map.svg",
+        "lymphoma-pattern-map.svg"
+      ],
+      "bankSha256": "7afcb8f1cbba1bdcbe1e1d053c7a3fd72473a35327605ed2ad605439ab74ff07",
+      "notesSha256": "b7b21862e5f4ca8ab340e5ac08c97d121040f9a9a84bdc47a7ca156e8faeca7c"
+    },
+    {
+      "moduleId": "female-genital-pregnancy-breast-pathology",
+      "title": "Female Genital, Pregnancy and Breast Pathology",
+      "sourceFile": "male and Female Genital Pathology.pptx",
+      "sourceSha256": "533dfe43c8ce7fc30351cc8bd6362685d1822e8f70ce8250eb6cf28da6acc618",
+      "sourceSlides": 110,
+      "sections": 9,
+      "objectives": 18,
+      "questions": 80,
+      "questionFormats": {
+        "single_best_answer": 25,
+        "true_false": 8,
+        "multiple_response": 10,
+        "ordering": 7,
+        "matching": 8,
+        "extended_matching": 7,
+        "image_hotspot": 5,
+        "image_label": 4,
+        "short_answer": 4,
+        "open_response": 2
+      },
+      "svgAssets": [
+        "female-genital-tract-map.svg",
+        "cervical-progression-map.svg",
+        "molar-pregnancy-map.svg",
+        "breast-lesion-boundary-map.svg"
+      ],
+      "bankSha256": "7710770380917c775f5c091661900af3e3145cce99ef5d36107515147f70a908",
+      "notesSha256": "1dc97c597e698cc1b01c0d90670a534da025e523c4e923862f0714dd0851668e"
+    },
+    {
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "title": "Male Genital, Lower Urinary and STI Pathology",
+      "sourceFile": "male and Female Genital Pathology.pptx",
+      "sourceSha256": "533dfe43c8ce7fc30351cc8bd6362685d1822e8f70ce8250eb6cf28da6acc618",
+      "sourceSlides": 110,
+      "sections": 9,
+      "objectives": 18,
+      "questions": 80,
+      "questionFormats": {
+        "single_best_answer": 25,
+        "true_false": 8,
+        "multiple_response": 10,
+        "ordering": 7,
+        "matching": 8,
+        "extended_matching": 7,
+        "image_hotspot": 5,
+        "image_label": 4,
+        "short_answer": 4,
+        "open_response": 2
+      },
+      "svgAssets": [
+        "male-genital-tract-map.svg",
+        "scrotal-enlargement-map.svg",
+        "prostate-zone-map.svg",
+        "sti-pathway-map.svg"
+      ],
+      "bankSha256": "699052c66a8db3cf6ca85f767c9d7e7f33343c21e84b7943a0ef1e7c658a7010",
+      "notesSha256": "6f5f184a2d80437530cd0b625f96b802de97ff66ed2e5ede952dd0ed2068a95b"
+    },
+    {
+      "moduleId": "nervous-system-pathology",
+      "title": "Pathology of the Nervous System",
+      "sourceFile": "Pathology of the nervous system for allied Abridgedhealth.pptx",
+      "sourceSha256": "157846749b29ccf6ad56ff68ec087e2b04f71f8f41f219e563a3857de9568e33",
+      "sourceSlides": 59,
+      "sections": 10,
+      "objectives": 20,
+      "questions": 80,
+      "questionFormats": {
+        "single_best_answer": 25,
+        "true_false": 8,
+        "multiple_response": 10,
+        "ordering": 7,
+        "matching": 8,
+        "extended_matching": 7,
+        "image_hotspot": 5,
+        "image_label": 4,
+        "short_answer": 4,
+        "open_response": 2
+      },
+      "svgAssets": [
+        "csf-hydrocephalus-map.svg",
+        "meningitis-layers-map.svg",
+        "intracranial-haemorrhage-map.svg",
+        "cns-tumour-origin-map.svg"
+      ],
+      "bankSha256": "bcddd47e9d2c80ee9139c4124fa2b8c6a1136e1fe460b0989e552adc0db659fe",
+      "notesSha256": "a4a9558648fe4d9828d480ec09fa1de6a5dc4650b7bb3cfd243ff892e5a1a175"
+    },
+    {
+      "moduleId": "renal-urinary-pathology",
+      "title": "Renal and Urinary Tract Pathology",
+      "sourceFile": "Renal Pathology-15.pptx",
+      "sourceSha256": "0a5380ae70a9f34e52e6d6fab7476afdb90592e9e10c3ee0f8e9034bc56bcd4a",
+      "sourceSlides": 86,
+      "sections": 13,
+      "objectives": 26,
+      "questions": 80,
+      "questionFormats": {
+        "single_best_answer": 25,
+        "true_false": 8,
+        "multiple_response": 10,
+        "ordering": 7,
+        "matching": 8,
+        "extended_matching": 7,
+        "image_hotspot": 5,
+        "image_label": 4,
+        "short_answer": 4,
+        "open_response": 2
+      },
+      "svgAssets": [
+        "nephron-compartment-map.svg",
+        "glomerular-deposit-map.svg",
+        "nephritic-nephrotic-map.svg",
+        "renal-tumour-urinary-map.svg"
+      ],
+      "bankSha256": "2f9194281d789bc97f8f90fa6b8d19d87fe53b110eb128a48011ab102c735a90",
+      "notesSha256": "4e3046a979aee4c4a1e2e57f01fdd59eebf4286446e1596766853193e7879012"
+    }
+  ],
+  "totals": {
+    "modules": 5,
+    "sections": 51,
+    "questions": 400,
+    "objectives": 102,
+    "svgAssets": 20
+  },
+  "currentRepositoryBaseline": {
+    "mainCommitAtPreparation": "0a26df6a92b67676dbbf8a0ef466966f24923689",
+    "preExpansionCommittedCourseAlignedRecords": 1240,
+    "postExpansionCommittedCourseAlignedRecords": 1640
+  },
+  "deployment": "none"
+}

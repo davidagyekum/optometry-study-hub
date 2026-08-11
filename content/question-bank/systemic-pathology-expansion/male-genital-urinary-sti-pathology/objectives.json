@@ -1,0 +1,398 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "penile-pathology-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "penile-pathology",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Penile malformations, inflammation and carcinoma.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "penile-pathology",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "penile-pathology-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "penile-pathology",
+    "statement": "Apply the lecture evidence in Penile malformations, inflammation and carcinoma to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "penile-pathology",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "scrotal-disorders-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "scrotal-disorders",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Non-neoplastic scrotal enlargement.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "scrotal-disorders",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "scrotal-disorders-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "scrotal-disorders",
+    "statement": "Apply the lecture evidence in Non-neoplastic scrotal enlargement to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "scrotal-disorders",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "testis-inflammation-vascular-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "testis-inflammation-vascular",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Cryptorchidism, orchitis and torsion.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "testis-inflammation-vascular",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "testis-inflammation-vascular-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "testis-inflammation-vascular",
+    "statement": "Apply the lecture evidence in Cryptorchidism, orchitis and torsion to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "testis-inflammation-vascular",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "testicular-neoplasms-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "testicular-neoplasms",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Testicular neoplasms.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "testicular-neoplasms",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "testicular-neoplasms-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "testicular-neoplasms",
+    "statement": "Apply the lecture evidence in Testicular neoplasms to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "testicular-neoplasms",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "prostatic-pathology-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "prostatic-pathology",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Prostatitis, BPH and prostate carcinoma.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "prostatic-pathology",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "prostatic-pathology-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "prostatic-pathology",
+    "statement": "Apply the lecture evidence in Prostatitis, BPH and prostate carcinoma to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "prostatic-pathology",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "lower-urinary-pathology-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "lower-urinary-pathology",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Ureter, bladder and urethral pathology.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "lower-urinary-pathology",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "lower-urinary-pathology-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "lower-urinary-pathology",
+    "statement": "Apply the lecture evidence in Ureter, bladder and urethral pathology to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "lower-urinary-pathology",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "sti-overview-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "sti-overview",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Sexually transmitted infections overview.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "sti-overview",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "sti-overview-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "sti-overview",
+    "statement": "Apply the lecture evidence in Sexually transmitted infections overview to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "sti-overview",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "syphilis-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "syphilis",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Syphilis and congenital syphilis.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "syphilis",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "syphilis-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "syphilis",
+    "statement": "Apply the lecture evidence in Syphilis and congenital syphilis to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "syphilis",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "gonorrhoea-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "gonorrhoea",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Gonorrhoea.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "gonorrhoea",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "gonorrhoea-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "male-genital-urinary-sti-pathology",
+    "sectionId": "gonorrhoea",
+    "statement": "Apply the lecture evidence in Gonorrhoea to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "male-genital-urinary-sti-pathology",
+      "gonorrhoea",
+      "application"
+    ],
+    "sourceIds": [
+      "genital-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  }
+]

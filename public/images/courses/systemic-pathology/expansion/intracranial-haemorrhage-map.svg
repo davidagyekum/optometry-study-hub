@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Intracranial haemorrhage compartments">
+<rect width="1200" height="675" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="92" fill="#17324D"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="white">Intracranial haemorrhage compartments</text>
+<rect x="45" y="125" width="1110" height="500" rx="24" fill="white" stroke="#17324D" stroke-width="4"/>
+<rect x="100.5" y="225.0" width="222.0" height="290.0" rx="18" fill="#DCEAF7" stroke="#17324D" stroke-width="3"/>
+<circle cx="124.5" cy="249.0" r="16" fill="#17324D"/>
+<text x="124.5" y="255.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">1</text>
+<text x="211.5" y="378.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Epidural</text>
+<rect x="366.9" y="225.0" width="222.0" height="290.0" rx="18" fill="#F4E3C1" stroke="#17324D" stroke-width="3"/>
+<circle cx="390.9" cy="249.0" r="16" fill="#17324D"/>
+<text x="390.9" y="255.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">2</text>
+<text x="477.9" y="378.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Subdural</text>
+<rect x="633.3" y="225.0" width="222.0" height="290.0" rx="18" fill="#E1F0E5" stroke="#17324D" stroke-width="3"/>
+<circle cx="657.3" cy="249.0" r="16" fill="#17324D"/>
+<text x="657.3" y="255.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">3</text>
+<text x="744.3" y="378.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Subarachnoid</text>
+<rect x="899.7" y="225.0" width="199.8" height="290.0" rx="18" fill="#E9DFF3" stroke="#17324D" stroke-width="3"/>
+<circle cx="923.7" cy="249.0" r="16" fill="#17324D"/>
+<text x="923.7" y="255.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">4</text>
+<text x="999.6" y="378.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Intracerebral</text>
+<text x="600" y="650" text-anchor="middle" font-family="Arial" font-size="17" fill="#526273">Original answer-neutral teaching diagram • Systemic Pathology expansion</text>
+</svg>

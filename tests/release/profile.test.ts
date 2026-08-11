@@ -12,6 +12,7 @@ import {
 } from '@/lib/release/profile';
 
 const OPT370_DISABLED = {
+  systemicPathologyExpansion: false,
   opt370SchematicEyeRefractiveStates: false,
   opt370MultifocalFoundations: false,
   opt370ProgressiveAdditionLenses: false,
@@ -86,6 +87,7 @@ describe('release profiles', () => {
       expect(releaseFlagsFromEnvironment(environment)).toEqual(RELEASE_PROFILES[profile]);
       const allContent = profile === 'all-course-content-public';
       expect(RELEASE_PROFILES[profile].hvpDepthColourExpansion).toBe(allContent);
+      expect(RELEASE_PROFILES[profile].systemicPathologyExpansion).toBe(allContent);
       expect(RELEASE_PROFILES[profile].opt370SchematicEyeRefractiveStates).toBe(allContent);
       expect(RELEASE_PROFILES[profile].opt370MultifocalFoundations).toBe(allContent);
       expect(RELEASE_PROFILES[profile].opt370ProgressiveAdditionLenses).toBe(allContent);
@@ -164,6 +166,7 @@ describe('release profiles', () => {
     expect(example).toContain('NEXT_PUBLIC_ENABLE_ASSESSMENT_PILOT=false');
     expect(example).toContain('NEXT_PUBLIC_ENABLE_HVP_CURATED_PRACTICE=false');
     expect(example).toContain('NEXT_PUBLIC_ENABLE_HVP_DEPTH_COLOUR_EXPANSION=false');
+    expect(example).toContain('NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_EXPANSION=false');
     expect(example).toContain(
       'NEXT_PUBLIC_ENABLE_TISSUE_FOUNDATIONS_CURATED_PRACTICE=false',
     );

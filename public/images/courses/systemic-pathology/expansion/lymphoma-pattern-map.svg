@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Hodgkin, non-Hodgkin and Burkitt patterns">
+<rect width="1200" height="675" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="92" fill="#17324D"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="white">Hodgkin, non-Hodgkin and Burkitt patterns</text>
+<rect x="45" y="125" width="1110" height="500" rx="24" fill="white" stroke="#17324D" stroke-width="4"/>
+<rect x="100.5" y="215.0" width="288.6" height="300.0" rx="18" fill="#DCEAF7" stroke="#17324D" stroke-width="3"/>
+<circle cx="124.5" cy="239.0" r="16" fill="#17324D"/>
+<text x="124.5" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">1</text>
+<text x="244.8" y="373.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Contiguous nodal spread</text>
+<rect x="455.7" y="215.0" width="288.6" height="300.0" rx="18" fill="#F4E3C1" stroke="#17324D" stroke-width="3"/>
+<circle cx="479.7" cy="239.0" r="16" fill="#17324D"/>
+<text x="479.7" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">2</text>
+<text x="600.0" y="373.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Haphazard/extranodal spread</text>
+<rect x="810.9" y="215.0" width="288.6" height="300.0" rx="18" fill="#E1F0E5" stroke="#17324D" stroke-width="3"/>
+<circle cx="834.9" cy="239.0" r="16" fill="#17324D"/>
+<text x="834.9" y="245.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">3</text>
+<text x="955.2" y="373.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Starry-sky morphology</text>
+<text x="600" y="650" text-anchor="middle" font-family="Arial" font-size="17" fill="#526273">Original answer-neutral teaching diagram • Systemic Pathology expansion</text>
+</svg>

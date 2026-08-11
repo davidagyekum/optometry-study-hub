@@ -1,0 +1,4858 @@
+{
+  "schemaVersion": 1,
+  "id": "male-genital-urinary-sti-pathology-extension-bank",
+  "title": "Systemic Pathology expansion: Male Genital, Lower Urinary and STI Pathology candidate bank",
+  "courseIds": [
+    "systemic-pathology"
+  ],
+  "objectives": [
+    {
+      "schemaVersion": 1,
+      "id": "penile-pathology-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "penile-pathology",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Penile malformations, inflammation and carcinoma.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "penile-pathology",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "penile-pathology-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "penile-pathology",
+      "statement": "Apply the lecture evidence in Penile malformations, inflammation and carcinoma to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "penile-pathology",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "scrotal-disorders-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "scrotal-disorders",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Non-neoplastic scrotal enlargement.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "scrotal-disorders",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "scrotal-disorders-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "scrotal-disorders",
+      "statement": "Apply the lecture evidence in Non-neoplastic scrotal enlargement to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "scrotal-disorders",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "testis-inflammation-vascular-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testis-inflammation-vascular",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Cryptorchidism, orchitis and torsion.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "testis-inflammation-vascular",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "testis-inflammation-vascular-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testis-inflammation-vascular",
+      "statement": "Apply the lecture evidence in Cryptorchidism, orchitis and torsion to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "testis-inflammation-vascular",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "testicular-neoplasms-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testicular-neoplasms",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Testicular neoplasms.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "testicular-neoplasms",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "testicular-neoplasms-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testicular-neoplasms",
+      "statement": "Apply the lecture evidence in Testicular neoplasms to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "testicular-neoplasms",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "prostatic-pathology-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "prostatic-pathology",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Prostatitis, BPH and prostate carcinoma.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "prostatic-pathology",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "prostatic-pathology-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "prostatic-pathology",
+      "statement": "Apply the lecture evidence in Prostatitis, BPH and prostate carcinoma to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "prostatic-pathology",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lower-urinary-pathology-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "lower-urinary-pathology",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Ureter, bladder and urethral pathology.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "lower-urinary-pathology",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lower-urinary-pathology-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "lower-urinary-pathology",
+      "statement": "Apply the lecture evidence in Ureter, bladder and urethral pathology to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "lower-urinary-pathology",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sti-overview-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "sti-overview",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Sexually transmitted infections overview.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "sti-overview",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sti-overview-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "sti-overview",
+      "statement": "Apply the lecture evidence in Sexually transmitted infections overview to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "sti-overview",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "syphilis-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "syphilis",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Syphilis and congenital syphilis.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "syphilis",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "syphilis-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "syphilis",
+      "statement": "Apply the lecture evidence in Syphilis and congenital syphilis to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "syphilis",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "gonorrhoea-explain",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "gonorrhoea",
+      "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Gonorrhoea.",
+      "targetBloomLevels": [
+        "remember",
+        "understand"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "gonorrhoea",
+        "source-aligned"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "gonorrhoea-apply",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "gonorrhoea",
+      "statement": "Apply the lecture evidence in Gonorrhoea to comparisons, morphology, clinical patterns and error analysis.",
+      "targetBloomLevels": [
+        "apply",
+        "analyze",
+        "evaluate",
+        "create"
+      ],
+      "tags": [
+        "male-genital-urinary-sti-pathology",
+        "gonorrhoea",
+        "application"
+      ],
+      "sourceIds": [
+        "genital-pathology-lecture"
+      ],
+      "reviewStatus": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-001",
+      "familyId": "epispadias",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "penile-pathology",
+      "objectiveId": "penile-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Epispadias?",
+      "explanation": "Dorsal location of the distal urethral opening.",
+      "noteAnchor": "penile-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o1-1-seminoma",
+          "text": "Germ-cell tumour of large uniform clear cells and a grey-white mass."
+        },
+        {
+          "id": "o1-2-suppurative-inflammation",
+          "text": "Neutrophil-rich inflammatory response producing pus."
+        },
+        {
+          "id": "o1-3-epispadias",
+          "text": "Dorsal location of the distal urethral opening.",
+          "rationale": "Correct: Dorsal location of the distal urethral opening."
+        },
+        {
+          "id": "o1-4-sex-cord-stromal-tumour",
+          "text": "Sertoli- or Leydig-cell tumour, usually benign in the lecture."
+        }
+      ],
+      "correctOptionId": "o1-3-epispadias"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-002",
+      "familyId": "balanitis",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "penile-pathology",
+      "objectiveId": "penile-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Balanitis?",
+      "explanation": "Inflammation of the glans penis.",
+      "noteAnchor": "penile-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o2-1-carcinoma-in-situ",
+          "text": "Flat high-grade precursor of invasive urothelial carcinoma."
+        },
+        {
+          "id": "o2-2-epididymitis",
+          "text": "Inflammation of the epididymis."
+        },
+        {
+          "id": "o2-3-orchitis",
+          "text": "Inflammation of testicular tissue."
+        },
+        {
+          "id": "o2-4-balanitis",
+          "text": "Inflammation of the glans penis.",
+          "rationale": "Correct: Inflammation of the glans penis."
+        }
+      ],
+      "correctOptionId": "o2-4-balanitis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-003",
+      "familyId": "phimosis",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "penile-pathology",
+      "objectiveId": "penile-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Phimosis?",
+      "explanation": "Inability to retract the prepuce easily over the glans.",
+      "noteAnchor": "penile-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o3-1-chancroid",
+          "text": "Painful genital-ulcer disease caused by Haemophilus ducreyi."
+        },
+        {
+          "id": "o3-2-phimosis",
+          "text": "Inability to retract the prepuce easily over the glans.",
+          "rationale": "Correct: Inability to retract the prepuce easily over the glans."
+        },
+        {
+          "id": "o3-3-lgv",
+          "text": "Lymphogranuloma venereum caused by C. trachomatis L1–L3."
+        },
+        {
+          "id": "o3-4-suppurative-inflammation",
+          "text": "Neutrophil-rich inflammatory response producing pus."
+        }
+      ],
+      "correctOptionId": "o3-2-phimosis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-004",
+      "familyId": "haematocele",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "scrotal-disorders",
+      "objectiveId": "scrotal-disorders-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Haematocele?",
+      "explanation": "Blood accumulation in the tunica vaginalis or scrotal sac.",
+      "noteAnchor": "scrotal-disorders",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o4-1-testicular-torsion",
+          "text": "Twisting of spermatic cord with venous obstruction and infarction risk."
+        },
+        {
+          "id": "o4-2-haematocele",
+          "text": "Blood accumulation in the tunica vaginalis or scrotal sac.",
+          "rationale": "Correct: Blood accumulation in the tunica vaginalis or scrotal sac."
+        },
+        {
+          "id": "o4-3-balanitis",
+          "text": "Inflammation of the glans penis."
+        },
+        {
+          "id": "o4-4-balanoposthitis",
+          "text": "Inflammation of glans and prepuce."
+        }
+      ],
+      "correctOptionId": "o4-2-haematocele"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-005",
+      "familyId": "elephantiasis",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "scrotal-disorders",
+      "objectiveId": "scrotal-disorders-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Elephantiasis?",
+      "explanation": "Massive enlargement caused by severe lymphatic obstruction.",
+      "noteAnchor": "scrotal-disorders",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o5-1-intratubular-germ-cell-neopl",
+          "text": "In-situ precursor from which most postpubertal germ-cell tumours arise."
+        },
+        {
+          "id": "o5-2-pten",
+          "text": "Tumour-suppressor gene whose loss activates PI3K signalling in the source."
+        },
+        {
+          "id": "o5-3-elephantiasis",
+          "text": "Massive enlargement caused by severe lymphatic obstruction.",
+          "rationale": "Correct: Massive enlargement caused by severe lymphatic obstruction."
+        },
+        {
+          "id": "o5-4-testicular-torsion",
+          "text": "Twisting of spermatic cord with venous obstruction and infarction risk."
+        }
+      ],
+      "correctOptionId": "o5-3-elephantiasis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-006",
+      "familyId": "cryptorchidism",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testis-inflammation-vascular",
+      "objectiveId": "testis-inflammation-vascular-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Cryptorchidism?",
+      "explanation": "Failure of testicular descent into the scrotum by one year in the source definition.",
+      "noteAnchor": "testis-inflammation-vascular",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o6-1-transition-zone",
+          "text": "Inner prostatic zone where BPH usually arises."
+        },
+        {
+          "id": "o6-2-inguinoscrotal-hernia",
+          "text": "Herniation of abdominal contents through inguinal canal into scrotum."
+        },
+        {
+          "id": "o6-3-cryptorchidism",
+          "text": "Failure of testicular descent into the scrotum by one year in the source definition.",
+          "rationale": "Correct: Failure of testicular descent into the scrotum by one year in the source definition."
+        },
+        {
+          "id": "o6-4-chlamydia",
+          "text": "Often asymptomatic bacterial STI linked to PID and infertility."
+        }
+      ],
+      "correctOptionId": "o6-3-cryptorchidism"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-007",
+      "familyId": "epididymitis",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testis-inflammation-vascular",
+      "objectiveId": "testis-inflammation-vascular-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Epididymitis?",
+      "explanation": "Inflammation of the epididymis.",
+      "noteAnchor": "testis-inflammation-vascular",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o7-1-treponema-pallidum",
+          "text": "Spirochaete causing syphilis."
+        },
+        {
+          "id": "o7-2-epididymitis",
+          "text": "Inflammation of the epididymis.",
+          "rationale": "Correct: Inflammation of the epididymis."
+        },
+        {
+          "id": "o7-3-tertiary-syphilis",
+          "text": "Late symptomatic disease affecting cardiovascular, nervous or other systems."
+        },
+        {
+          "id": "o7-4-chylocele",
+          "text": "Lymphatic-fluid accumulation within the tunica vaginalis."
+        }
+      ],
+      "correctOptionId": "o7-2-epididymitis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-008",
+      "familyId": "testicular-torsion",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testis-inflammation-vascular",
+      "objectiveId": "testis-inflammation-vascular-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Which statement best describes Testicular torsion?",
+      "explanation": "Twisting of spermatic cord with venous obstruction and infarction risk.",
+      "noteAnchor": "testis-inflammation-vascular",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o8-1-elephantiasis",
+          "text": "Massive enlargement caused by severe lymphatic obstruction."
+        },
+        {
+          "id": "o8-2-testicular-torsion",
+          "text": "Twisting of spermatic cord with venous obstruction and infarction risk.",
+          "rationale": "Correct: Twisting of spermatic cord with venous obstruction and infarction risk."
+        },
+        {
+          "id": "o8-3-malakoplakia",
+          "text": "Inflammatory lesion linked to impaired macrophage degradation."
+        },
+        {
+          "id": "o8-4-peripheral-zone",
+          "text": "Outer prostatic zone where most carcinomas arise."
+        }
+      ],
+      "correctOptionId": "o8-2-testicular-torsion"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-009",
+      "familyId": "seminoma",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testicular-neoplasms",
+      "objectiveId": "testicular-neoplasms-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Seminoma?",
+      "explanation": "Germ-cell tumour of large uniform clear cells and a grey-white mass.",
+      "noteAnchor": "testicular-neoplasms",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o9-1-seminoma",
+          "text": "Germ-cell tumour of large uniform clear cells and a grey-white mass.",
+          "rationale": "Correct: Germ-cell tumour of large uniform clear cells and a grey-white mass."
+        },
+        {
+          "id": "o9-2-balanitis",
+          "text": "Inflammation of the glans penis."
+        },
+        {
+          "id": "o9-3-peripheral-zone",
+          "text": "Outer prostatic zone where most carcinomas arise."
+        },
+        {
+          "id": "o9-4-corpora-amylacea",
+          "text": "Inspissated proteinaceous material in prostatic gland lumina."
+        }
+      ],
+      "correctOptionId": "o9-1-seminoma"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-010",
+      "familyId": "sex-cord-stromal-tumour",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testicular-neoplasms",
+      "objectiveId": "testicular-neoplasms-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Sex cord–stromal tumour?",
+      "explanation": "Sertoli- or Leydig-cell tumour, usually benign in the lecture.",
+      "noteAnchor": "testicular-neoplasms",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o10-1-orchitis",
+          "text": "Inflammation of testicular tissue."
+        },
+        {
+          "id": "o10-2-gumma",
+          "text": "Tertiary syphilitic necrotic mass with surrounding inflammation and fibrosis."
+        },
+        {
+          "id": "o10-3-hydrocele",
+          "text": "Serous-fluid accumulation within the tunica vaginalis."
+        },
+        {
+          "id": "o10-4-sex-cord-stromal-tumour",
+          "text": "Sertoli- or Leydig-cell tumour, usually benign in the lecture.",
+          "rationale": "Correct: Sertoli- or Leydig-cell tumour, usually benign in the lecture."
+        }
+      ],
+      "correctOptionId": "o10-4-sex-cord-stromal-tumour"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-011",
+      "familyId": "transition-zone",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "prostatic-pathology",
+      "objectiveId": "prostatic-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Transition zone?",
+      "explanation": "Inner prostatic zone where BPH usually arises.",
+      "noteAnchor": "prostatic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o11-1-latent-syphilis",
+          "text": "Asymptomatic stage after resolution of secondary lesions."
+        },
+        {
+          "id": "o11-2-sex-cord-stromal-tumour",
+          "text": "Sertoli- or Leydig-cell tumour, usually benign in the lecture."
+        },
+        {
+          "id": "o11-3-transition-zone",
+          "text": "Inner prostatic zone where BPH usually arises.",
+          "rationale": "Correct: Inner prostatic zone where BPH usually arises."
+        },
+        {
+          "id": "o11-4-interstitial-cystitis",
+          "text": "Painful chronic cystitis syndrome without evidence of bacterial infection."
+        }
+      ],
+      "correctOptionId": "o11-3-transition-zone"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-012",
+      "familyId": "bph",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "prostatic-pathology",
+      "objectiveId": "prostatic-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes BPH?",
+      "explanation": "Benign nodular proliferation of prostatic glands and stroma.",
+      "noteAnchor": "prostatic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o12-1-hpv",
+          "text": "Human papillomavirus, associated with genital warts and several cancers."
+        },
+        {
+          "id": "o12-2-mumps-orchitis",
+          "text": "Mumps-associated testicular inflammation that may cause atrophy and sterility."
+        },
+        {
+          "id": "o12-3-bph",
+          "text": "Benign nodular proliferation of prostatic glands and stroma.",
+          "rationale": "Correct: Benign nodular proliferation of prostatic glands and stroma."
+        },
+        {
+          "id": "o12-4-upj-obstruction",
+          "text": "Obstruction at the ureteropelvic junction causing hydronephrosis."
+        }
+      ],
+      "correctOptionId": "o12-3-bph"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-013",
+      "familyId": "gleason-score",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "prostatic-pathology",
+      "objectiveId": "prostatic-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Gleason score?",
+      "explanation": "Sum of the two most prevalent prostate-cancer histologic patterns.",
+      "noteAnchor": "prostatic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o13-1-gleason-score",
+          "text": "Sum of the two most prevalent prostate-cancer histologic patterns.",
+          "rationale": "Correct: Sum of the two most prevalent prostate-cancer histologic patterns."
+        },
+        {
+          "id": "o13-2-carcinoma-in-situ",
+          "text": "Flat high-grade precursor of invasive urothelial carcinoma."
+        },
+        {
+          "id": "o13-3-lgv",
+          "text": "Lymphogranuloma venereum caused by C. trachomatis L1–L3."
+        },
+        {
+          "id": "o13-4-gumma",
+          "text": "Tertiary syphilitic necrotic mass with surrounding inflammation and fibrosis."
+        }
+      ],
+      "correctOptionId": "o13-1-gleason-score"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-014",
+      "familyId": "upj-obstruction",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "lower-urinary-pathology",
+      "objectiveId": "lower-urinary-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes UPJ obstruction?",
+      "explanation": "Obstruction at the ureteropelvic junction causing hydronephrosis.",
+      "noteAnchor": "lower-urinary-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o14-1-hypospadias",
+          "text": "Ventral location of the urethral opening along the penile shaft."
+        },
+        {
+          "id": "o14-2-upj-obstruction",
+          "text": "Obstruction at the ureteropelvic junction causing hydronephrosis.",
+          "rationale": "Correct: Obstruction at the ureteropelvic junction causing hydronephrosis."
+        },
+        {
+          "id": "o14-3-gumma",
+          "text": "Tertiary syphilitic necrotic mass with surrounding inflammation and fibrosis."
+        },
+        {
+          "id": "o14-4-balanitis",
+          "text": "Inflammation of the glans penis."
+        }
+      ],
+      "correctOptionId": "o14-2-upj-obstruction"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-015",
+      "familyId": "interstitial-cystitis",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "lower-urinary-pathology",
+      "objectiveId": "lower-urinary-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Interstitial cystitis?",
+      "explanation": "Painful chronic cystitis syndrome without evidence of bacterial infection.",
+      "noteAnchor": "lower-urinary-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o15-1-trichomoniasis",
+          "text": "Sexually transmitted protozoal infection commonly causing vaginal discharge."
+        },
+        {
+          "id": "o15-2-chancroid",
+          "text": "Painful genital-ulcer disease caused by Haemophilus ducreyi."
+        },
+        {
+          "id": "o15-3-interstitial-cystitis",
+          "text": "Painful chronic cystitis syndrome without evidence of bacterial infection.",
+          "rationale": "Correct: Painful chronic cystitis syndrome without evidence of bacterial infection."
+        },
+        {
+          "id": "o15-4-suppurative-inflammation",
+          "text": "Neutrophil-rich inflammatory response producing pus."
+        }
+      ],
+      "correctOptionId": "o15-3-interstitial-cystitis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-016",
+      "familyId": "urothelial-carcinoma",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "lower-urinary-pathology",
+      "objectiveId": "lower-urinary-pathology-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Urothelial carcinoma?",
+      "explanation": "Most common bladder cancer in the source.",
+      "noteAnchor": "lower-urinary-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o16-1-tertiary-syphilis",
+          "text": "Late symptomatic disease affecting cardiovascular, nervous or other systems."
+        },
+        {
+          "id": "o16-2-hypospadias",
+          "text": "Ventral location of the urethral opening along the penile shaft."
+        },
+        {
+          "id": "o16-3-urothelial-carcinoma",
+          "text": "Most common bladder cancer in the source.",
+          "rationale": "Correct: Most common bladder cancer in the source."
+        },
+        {
+          "id": "o16-4-corpora-amylacea",
+          "text": "Inspissated proteinaceous material in prostatic gland lumina."
+        }
+      ],
+      "correctOptionId": "o16-3-urothelial-carcinoma"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-017",
+      "familyId": "hpv",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "sti-overview",
+      "objectiveId": "sti-overview-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes HPV?",
+      "explanation": "Human papillomavirus, associated with genital warts and several cancers.",
+      "noteAnchor": "sti-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o17-1-intratubular-germ-cell-neopl",
+          "text": "In-situ precursor from which most postpubertal germ-cell tumours arise."
+        },
+        {
+          "id": "o17-2-neisseria-gonorrhoeae",
+          "text": "Fastidious Gram-negative diplococcus causing gonorrhoea."
+        },
+        {
+          "id": "o17-3-latent-syphilis",
+          "text": "Asymptomatic stage after resolution of secondary lesions."
+        },
+        {
+          "id": "o17-4-hpv",
+          "text": "Human papillomavirus, associated with genital warts and several cancers.",
+          "rationale": "Correct: Human papillomavirus, associated with genital warts and several cancers."
+        }
+      ],
+      "correctOptionId": "o17-4-hpv"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-018",
+      "familyId": "chancroid",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "sti-overview",
+      "objectiveId": "sti-overview-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Chancroid?",
+      "explanation": "Painful genital-ulcer disease caused by Haemophilus ducreyi.",
+      "noteAnchor": "sti-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o18-1-secondary-syphilis",
+          "text": "Disseminated stage with lymphadenopathy and mucocutaneous lesions."
+        },
+        {
+          "id": "o18-2-chancroid",
+          "text": "Painful genital-ulcer disease caused by Haemophilus ducreyi.",
+          "rationale": "Correct: Painful genital-ulcer disease caused by Haemophilus ducreyi."
+        },
+        {
+          "id": "o18-3-sex-cord-stromal-tumour",
+          "text": "Sertoli- or Leydig-cell tumour, usually benign in the lecture."
+        },
+        {
+          "id": "o18-4-bowen-disease",
+          "text": "Squamous-cell carcinoma in situ of penile epidermis."
+        }
+      ],
+      "correctOptionId": "o18-2-chancroid"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-019",
+      "familyId": "trichomoniasis",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "sti-overview",
+      "objectiveId": "sti-overview-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Trichomoniasis?",
+      "explanation": "Sexually transmitted protozoal infection commonly causing vaginal discharge.",
+      "noteAnchor": "sti-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o19-1-trichomoniasis",
+          "text": "Sexually transmitted protozoal infection commonly causing vaginal discharge.",
+          "rationale": "Correct: Sexually transmitted protozoal infection commonly causing vaginal discharge."
+        },
+        {
+          "id": "o19-2-gleason-score",
+          "text": "Sum of the two most prevalent prostate-cancer histologic patterns."
+        },
+        {
+          "id": "o19-3-nonseminomatous-germ-cell-tu",
+          "text": "Group including embryonal carcinoma, yolk-sac tumour, choriocarcinoma, teratoma and mixed tumours."
+        },
+        {
+          "id": "o19-4-mumps-orchitis",
+          "text": "Mumps-associated testicular inflammation that may cause atrophy and sterility."
+        }
+      ],
+      "correctOptionId": "o19-1-trichomoniasis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-020",
+      "familyId": "chancre",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "syphilis",
+      "objectiveId": "syphilis-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Chancre?",
+      "explanation": "Primary syphilitic ulcer at the inoculation site.",
+      "noteAnchor": "syphilis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o20-1-peripheral-zone",
+          "text": "Outer prostatic zone where most carcinomas arise."
+        },
+        {
+          "id": "o20-2-chylocele",
+          "text": "Lymphatic-fluid accumulation within the tunica vaginalis."
+        },
+        {
+          "id": "o20-3-chancre",
+          "text": "Primary syphilitic ulcer at the inoculation site.",
+          "rationale": "Correct: Primary syphilitic ulcer at the inoculation site."
+        },
+        {
+          "id": "o20-4-corpora-amylacea",
+          "text": "Inspissated proteinaceous material in prostatic gland lumina."
+        }
+      ],
+      "correctOptionId": "o20-3-chancre"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-021",
+      "familyId": "latent-syphilis",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "syphilis",
+      "objectiveId": "syphilis-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Which statement best describes Latent syphilis?",
+      "explanation": "Asymptomatic stage after resolution of secondary lesions.",
+      "noteAnchor": "syphilis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o21-1-urothelial-carcinoma",
+          "text": "Most common bladder cancer in the source."
+        },
+        {
+          "id": "o21-2-latent-syphilis",
+          "text": "Asymptomatic stage after resolution of secondary lesions.",
+          "rationale": "Correct: Asymptomatic stage after resolution of secondary lesions."
+        },
+        {
+          "id": "o21-3-transition-zone",
+          "text": "Inner prostatic zone where BPH usually arises."
+        },
+        {
+          "id": "o21-4-phimosis",
+          "text": "Inability to retract the prepuce easily over the glans."
+        }
+      ],
+      "correctOptionId": "o21-2-latent-syphilis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-022",
+      "familyId": "proliferative-endarteritis",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "syphilis",
+      "objectiveId": "syphilis-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes Proliferative endarteritis?",
+      "explanation": "Characteristic syphilitic vascular lesion with endothelial proliferation and plasma cells.",
+      "noteAnchor": "syphilis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o22-1-urethritis",
+          "text": "Inflammation of the urethra."
+        },
+        {
+          "id": "o22-2-gonadal-dysgenesis",
+          "text": "Intersex-associated condition linked to increased testicular-cancer risk."
+        },
+        {
+          "id": "o22-3-bladder-diverticulum",
+          "text": "Pouch-like evagination of bladder wall, often acquired from outlet obstruction."
+        },
+        {
+          "id": "o22-4-proliferative-endarteritis",
+          "text": "Characteristic syphilitic vascular lesion with endothelial proliferation and plasma cells.",
+          "rationale": "Correct: Characteristic syphilitic vascular lesion with endothelial proliferation and plasma cells."
+        }
+      ],
+      "correctOptionId": "o22-4-proliferative-endarteritis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-023",
+      "familyId": "pilus",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "gonorrhoea",
+      "objectiveId": "gonorrhoea-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes Pilus?",
+      "explanation": "Adhesive structure helping gonococcus remain attached to mucosal epithelium.",
+      "noteAnchor": "gonorrhoea",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o23-1-seminoma",
+          "text": "Germ-cell tumour of large uniform clear cells and a grey-white mass."
+        },
+        {
+          "id": "o23-2-pilus",
+          "text": "Adhesive structure helping gonococcus remain attached to mucosal epithelium.",
+          "rationale": "Correct: Adhesive structure helping gonococcus remain attached to mucosal epithelium."
+        },
+        {
+          "id": "o23-3-cryptorchidism",
+          "text": "Failure of testicular descent into the scrotum by one year in the source definition."
+        },
+        {
+          "id": "o23-4-gonadal-dysgenesis",
+          "text": "Intersex-associated condition linked to increased testicular-cancer risk."
+        }
+      ],
+      "correctOptionId": "o23-2-pilus"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-024",
+      "familyId": "urethritis",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "gonorrhoea",
+      "objectiveId": "gonorrhoea-explain",
+      "format": "single_best_answer",
+      "stimulusType": "text",
+      "bloomLevel": "apply",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes Urethritis?",
+      "explanation": "Inflammation of the urethra.",
+      "noteAnchor": "gonorrhoea",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o24-1-sex-cord-stromal-tumour",
+          "text": "Sertoli- or Leydig-cell tumour, usually benign in the lecture."
+        },
+        {
+          "id": "o24-2-urethritis",
+          "text": "Inflammation of the urethra.",
+          "rationale": "Correct: Inflammation of the urethra."
+        },
+        {
+          "id": "o24-3-secondary-syphilis",
+          "text": "Disseminated stage with lymphadenopathy and mucocutaneous lesions."
+        },
+        {
+          "id": "o24-4-hpv",
+          "text": "Human papillomavirus, associated with genital warts and several cancers."
+        }
+      ],
+      "correctOptionId": "o24-2-urethritis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sba-025",
+      "familyId": "tubo-ovarian-abscess",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "gonorrhoea",
+      "objectiveId": "gonorrhoea-explain",
+      "format": "single_best_answer",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "understand",
+      "difficulty": "advanced",
+      "stem": "Which statement best describes Tubo-ovarian abscess?",
+      "explanation": "Suppurative complication involving tube and ovary.",
+      "noteAnchor": "gonorrhoea",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "o25-1-chlamydia",
+          "text": "Often asymptomatic bacterial STI linked to PID and infertility."
+        },
+        {
+          "id": "o25-2-granulomatous-orchitis",
+          "text": "Granuloma-forming testicular inflammation, including tuberculosis in the lecture."
+        },
+        {
+          "id": "o25-3-carcinoma-in-situ",
+          "text": "Flat high-grade precursor of invasive urothelial carcinoma."
+        },
+        {
+          "id": "o25-4-tubo-ovarian-abscess",
+          "text": "Suppurative complication involving tube and ovary.",
+          "rationale": "Correct: Suppurative complication involving tube and ovary."
+        }
+      ],
+      "correctOptionId": "o25-4-tubo-ovarian-abscess"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-tf-001",
+      "familyId": "balanoposthitis-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "penile-pathology",
+      "objectiveId": "penile-pathology-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Balanoposthitis is described in the lecture as inflammation of glans and prepuce.",
+      "explanation": "Inflammation of glans and prepuce.",
+      "noteAnchor": "penile-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-tf-002",
+      "familyId": "inguinoscrotal-hernia-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "scrotal-disorders",
+      "objectiveId": "scrotal-disorders-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Inguinoscrotal hernia is described in the lecture as in-situ precursor from which most postpubertal germ-cell tumours arise.",
+      "explanation": "False. Inguinoscrotal hernia is herniation of abdominal contents through inguinal canal into scrotum..",
+      "noteAnchor": "scrotal-disorders",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-tf-003",
+      "familyId": "intratubular-germ-cell-neoplasia-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testicular-neoplasms",
+      "objectiveId": "testicular-neoplasms-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "foundation",
+      "stem": "Intratubular germ-cell neoplasia is described in the lecture as in-situ precursor from which most postpubertal germ-cell tumours arise.",
+      "explanation": "In-situ precursor from which most postpubertal germ-cell tumours arise.",
+      "noteAnchor": "testicular-neoplasms",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-tf-004",
+      "familyId": "bph-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "prostatic-pathology",
+      "objectiveId": "prostatic-pathology-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "BPH is described in the lecture as painful chronic cystitis syndrome without evidence of bacterial infection.",
+      "explanation": "False. BPH is benign nodular proliferation of prostatic glands and stroma..",
+      "noteAnchor": "prostatic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-tf-005",
+      "familyId": "malakoplakia-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "lower-urinary-pathology",
+      "objectiveId": "lower-urinary-pathology-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Malakoplakia is described in the lecture as inflammatory lesion linked to impaired macrophage degradation.",
+      "explanation": "Inflammatory lesion linked to impaired macrophage degradation.",
+      "noteAnchor": "lower-urinary-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-tf-006",
+      "familyId": "lgv-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "sti-overview",
+      "objectiveId": "sti-overview-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "LGV is described in the lecture as characteristic syphilitic vascular lesion with endothelial proliferation and plasma cells.",
+      "explanation": "False. LGV is lymphogranuloma venereum caused by C. trachomatis L1–L3..",
+      "noteAnchor": "sti-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-tf-007",
+      "familyId": "proliferative-endarteritis-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "syphilis",
+      "objectiveId": "syphilis-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Proliferative endarteritis is described in the lecture as characteristic syphilitic vascular lesion with endothelial proliferation and plasma cells.",
+      "explanation": "Characteristic syphilitic vascular lesion with endothelial proliferation and plasma cells.",
+      "noteAnchor": "syphilis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-tf-008",
+      "familyId": "tubo-ovarian-abscess-truth",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "gonorrhoea",
+      "objectiveId": "gonorrhoea-explain",
+      "format": "true_false",
+      "stimulusType": "text",
+      "bloomLevel": "understand",
+      "difficulty": "intermediate",
+      "stem": "Tubo-ovarian abscess is described in the lecture as serous-fluid accumulation within the tunica vaginalis.",
+      "explanation": "False. Tubo-ovarian abscess is suppurative complication involving tube and ovary..",
+      "noteAnchor": "gonorrhoea",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "correctAnswer": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-mr-001",
+      "familyId": "penile-pathology-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "penile-pathology",
+      "objectiveId": "penile-pathology-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Penile malformations, inflammation and carcinoma.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "penile-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr1-1-balanitis-is-inflammation-of",
+          "text": "Balanitis is inflammation of the glans penis.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr1-2-epispadias-places-the-abnorm",
+          "text": "Epispadias places the abnormal distal urethral opening on the dorsal penis.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr1-3-most-primary-malignant-urete",
+          "text": "Most primary malignant ureteral tumours are urothelial carcinomas."
+        },
+        {
+          "id": "mr1-4-hypospadias-places-the-ureth",
+          "text": "Hypospadias places the urethral opening on the ventral shaft.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr1-5-the-lecture-gives-a-testicul",
+          "text": "The lecture gives a testicular-neoplasm incidence of roughly 6 per 100,000 males with a peak at 15–34 years."
+        }
+      ],
+      "correctOptionIds": [
+        "mr1-1-balanitis-is-inflammation-of",
+        "mr1-2-epispadias-places-the-abnorm",
+        "mr1-4-hypospadias-places-the-ureth"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-mr-002",
+      "familyId": "scrotal-disorders-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "scrotal-disorders",
+      "objectiveId": "scrotal-disorders-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Non-neoplastic scrotal enlargement.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "scrotal-disorders",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr2-1-transmission-requires-direct",
+          "text": "Transmission requires direct mucosal contact, usually during sexual activity."
+        },
+        {
+          "id": "mr2-2-the-scrotum-is-a-pouch-of-sk",
+          "text": "The scrotum is a pouch of skin and muscle containing the testes.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr2-3-congenital-ureteropelvic-jun",
+          "text": "Congenital ureteropelvic-junction obstruction is a frequent cause of childhood hydronephrosis and is more common in boys in the deck."
+        },
+        {
+          "id": "mr2-4-hydrocele-is-accumulation-of",
+          "text": "Hydrocele is accumulation of serous fluid within the tunica vaginalis.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr2-5-haematocele-is-accumulation-",
+          "text": "Haematocele is accumulation of blood within the scrotal sac or tunica vaginalis.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr2-2-the-scrotum-is-a-pouch-of-sk",
+        "mr2-4-hydrocele-is-accumulation-of",
+        "mr2-5-haematocele-is-accumulation-"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-mr-003",
+      "familyId": "testis-inflammation-vascular-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testis-inflammation-vascular",
+      "objectiveId": "testis-inflammation-vascular-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Cryptorchidism, orchitis and torsion.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "testis-inflammation-vascular",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr3-1-syphilis-is-caused-by-the-sp",
+          "text": "Syphilis is caused by the spirochaete Treponema pallidum, whose only natural host is human."
+        },
+        {
+          "id": "mr3-2-cryptorchidism-is-failure-of",
+          "text": "Cryptorchidism is failure of testicular descent into the scrotum by age one year.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr3-3-undescended-testes-become-at",
+          "text": "Undescended testes become atrophic and bilateral disease may cause sterility.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr3-4-in-postpubertal-males-about-",
+          "text": "In postpubertal males, about 95% of testicular tumours arise from germ cells and are malignant."
+        },
+        {
+          "id": "mr3-5-cryptorchidism-increases-tes",
+          "text": "Cryptorchidism increases testicular-cancer risk in the undescended testis and, in the source, also in the contralateral descended testis.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr3-2-cryptorchidism-is-failure-of",
+        "mr3-3-undescended-testes-become-at",
+        "mr3-5-cryptorchidism-increases-tes"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-mr-004",
+      "familyId": "testicular-neoplasms-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testicular-neoplasms",
+      "objectiveId": "testicular-neoplasms-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Testicular neoplasms.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "testicular-neoplasms",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr4-1-the-lecture-gives-a-testicul",
+          "text": "The lecture gives a testicular-neoplasm incidence of roughly 6 per 100,000 males with a peak at 15–34 years.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr4-2-epispadias-places-the-abnorm",
+          "text": "Epispadias places the abnormal distal urethral opening on the dorsal penis."
+        },
+        {
+          "id": "mr4-3-sertoli-and-leydig-cell-sex-",
+          "text": "Sertoli- and Leydig-cell sex cord–stromal tumours are uncommon and usually benign.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr4-4-in-postpubertal-males-about-",
+          "text": "In postpubertal males, about 95% of testicular tumours arise from germ cells and are malignant.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr4-5-genital-herpes-is-attributed",
+          "text": "Genital herpes is attributed mainly to HSV-2 with increasing HSV-1 and produces recurrent painful ulcers with lifelong infection."
+        }
+      ],
+      "correctOptionIds": [
+        "mr4-1-the-lecture-gives-a-testicul",
+        "mr4-3-sertoli-and-leydig-cell-sex-",
+        "mr4-4-in-postpubertal-males-about-"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-mr-005",
+      "familyId": "prostatic-pathology-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "prostatic-pathology",
+      "objectiveId": "prostatic-pathology-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Prostatitis, BPH and prostate carcinoma.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "prostatic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr5-1-cryptorchidism-is-failure-of",
+          "text": "Cryptorchidism is failure of testicular descent into the scrotum by age one year."
+        },
+        {
+          "id": "mr5-2-normal-prostatic-glands-have",
+          "text": "Normal prostatic glands have a basal-cell layer and an overlying secretory columnar-cell layer.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr5-3-hypospadias-places-the-ureth",
+          "text": "Hypospadias places the urethral opening on the ventral shaft."
+        },
+        {
+          "id": "mr5-4-acute-bacterial-prostatitis-",
+          "text": "Acute bacterial prostatitis causes fever, chills, dysuria and a tender boggy prostate and may be complicated by sepsis.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr5-5-the-transition-zone-is-the-m",
+          "text": "The transition zone is the main site of nodular hyperplasia, whereas most carcinomas arise in the peripheral zone.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr5-2-normal-prostatic-glands-have",
+        "mr5-4-acute-bacterial-prostatitis-",
+        "mr5-5-the-transition-zone-is-the-m"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-mr-006",
+      "familyId": "lower-urinary-pathology-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "lower-urinary-pathology",
+      "objectiveId": "lower-urinary-pathology-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Ureter, bladder and urethral pathology.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "lower-urinary-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr6-1-congenital-ureteropelvic-jun",
+          "text": "Congenital ureteropelvic-junction obstruction is a frequent cause of childhood hydronephrosis and is more common in boys in the deck.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr6-2-in-postpubertal-males-about-",
+          "text": "In postpubertal males, about 95% of testicular tumours arise from germ cells and are malignant."
+        },
+        {
+          "id": "mr6-3-most-primary-malignant-urete",
+          "text": "Most primary malignant ureteral tumours are urothelial carcinomas.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr6-4-retroperitoneal-fibrosis-enc",
+          "text": "Retroperitoneal fibrosis encases retroperitoneal structures, narrows ureters and causes hydronephrosis.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr6-5-the-transition-zone-is-the-m",
+          "text": "The transition zone is the main site of nodular hyperplasia, whereas most carcinomas arise in the peripheral zone."
+        }
+      ],
+      "correctOptionIds": [
+        "mr6-1-congenital-ureteropelvic-jun",
+        "mr6-3-most-primary-malignant-urete",
+        "mr6-4-retroperitoneal-fibrosis-enc"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-mr-007",
+      "familyId": "sti-overview-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "sti-overview",
+      "objectiveId": "sti-overview-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Sexually transmitted infections overview.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "sti-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr7-1-chlamydia-is-often-asymptoma",
+          "text": "Chlamydia is often asymptomatic and is a major cause of PID and infertility.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr7-2-genital-herpes-is-attributed",
+          "text": "Genital herpes is attributed mainly to HSV-2 with increasing HSV-1 and produces recurrent painful ulcers with lifelong infection.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr7-3-infection-is-usually-acquire",
+          "text": "Infection is usually acquired by contact with early mucocutaneous lesions through small skin or mucosal breaks."
+        },
+        {
+          "id": "mr7-4-syphilis-is-caused-by-the-sp",
+          "text": "Syphilis is caused by the spirochaete Treponema pallidum, whose only natural host is human."
+        },
+        {
+          "id": "mr7-5-the-slide-describes-hpv-as-t",
+          "text": "The slide describes HPV as the most common STI and links it to genital warts and several anogenital and oropharyngeal cancers.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr7-1-chlamydia-is-often-asymptoma",
+        "mr7-2-genital-herpes-is-attributed",
+        "mr7-5-the-slide-describes-hpv-as-t"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-mr-008",
+      "familyId": "syphilis-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "syphilis",
+      "objectiveId": "syphilis-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Select all statements supported by the lecture section on Syphilis and congenital syphilis.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "syphilis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr8-1-congenital-infection-crosses",
+          "text": "Congenital infection crosses the placenta, especially during early maternal disease.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr8-2-hydrocele-is-accumulation-of",
+          "text": "Hydrocele is accumulation of serous fluid within the tunica vaginalis."
+        },
+        {
+          "id": "mr8-3-infection-is-usually-acquire",
+          "text": "Infection is usually acquired by contact with early mucocutaneous lesions through small skin or mucosal breaks.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr8-4-syphilis-is-caused-by-the-sp",
+          "text": "Syphilis is caused by the spirochaete Treponema pallidum, whose only natural host is human.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr8-5-epispadias-places-the-abnorm",
+          "text": "Epispadias places the abnormal distal urethral opening on the dorsal penis."
+        }
+      ],
+      "correctOptionIds": [
+        "mr8-1-congenital-infection-crosses",
+        "mr8-3-infection-is-usually-acquire",
+        "mr8-4-syphilis-is-caused-by-the-sp"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-mr-009",
+      "familyId": "gonorrhoea-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "gonorrhoea",
+      "objectiveId": "gonorrhoea-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Select all statements supported by the lecture section on Gonorrhoea.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "gonorrhoea",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr9-1-cryptorchidism-is-failure-of",
+          "text": "Cryptorchidism is failure of testicular descent into the scrotum by age one year."
+        },
+        {
+          "id": "mr9-2-the-organism-attaches-to-col",
+          "text": "The organism attaches to columnar or transitional epithelium using pili and other adhesins and then penetrates deeper tissue.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr9-3-transmission-requires-direct",
+          "text": "Transmission requires direct mucosal contact, usually during sexual activity.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr9-4-normal-prostatic-glands-have",
+          "text": "Normal prostatic glands have a basal-cell layer and an overlying secretory columnar-cell layer."
+        },
+        {
+          "id": "mr9-5-gonorrhoea-is-caused-by-neis",
+          "text": "Gonorrhoea is caused by Neisseria gonorrhoeae and humans are its only natural reservoir.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr9-2-the-organism-attaches-to-col",
+        "mr9-3-transmission-requires-direct",
+        "mr9-5-gonorrhoea-is-caused-by-neis"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-mr-010",
+      "familyId": "penile-pathology-features",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "penile-pathology",
+      "objectiveId": "penile-pathology-apply",
+      "format": "multiple_response",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Select all statements supported by the lecture section on Penile malformations, inflammation and carcinoma.",
+      "explanation": "The correct choices reproduce the source-defined features of this section.",
+      "noteAnchor": "penile-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "mr10-1-balanitis-is-inflammation-of",
+          "text": "Balanitis is inflammation of the glans penis.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr10-2-transmission-requires-direct",
+          "text": "Transmission requires direct mucosal contact, usually during sexual activity."
+        },
+        {
+          "id": "mr10-3-congenital-ureteropelvic-jun",
+          "text": "Congenital ureteropelvic-junction obstruction is a frequent cause of childhood hydronephrosis and is more common in boys in the deck."
+        },
+        {
+          "id": "mr10-4-hypospadias-places-the-ureth",
+          "text": "Hypospadias places the urethral opening on the ventral shaft.",
+          "rationale": "Supported by the source section."
+        },
+        {
+          "id": "mr10-5-epispadias-places-the-abnorm",
+          "text": "Epispadias places the abnormal distal urethral opening on the dorsal penis.",
+          "rationale": "Supported by the source section."
+        }
+      ],
+      "correctOptionIds": [
+        "mr10-1-balanitis-is-inflammation-of",
+        "mr10-4-hypospadias-places-the-ureth",
+        "mr10-5-epispadias-places-the-abnorm"
+      ],
+      "minimumSelections": 3,
+      "maximumSelections": 3
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-ord-001",
+      "familyId": "penile-pathology-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "penile-pathology",
+      "objectiveId": "penile-pathology-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Penile malformations, inflammation and carcinoma from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "penile-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-1-1",
+          "text": "recurrent balanoposthitis"
+        },
+        {
+          "id": "step-1-2",
+          "text": "preputial scarring"
+        },
+        {
+          "id": "step-1-3",
+          "text": "reduced retractability"
+        },
+        {
+          "id": "step-1-4",
+          "text": "acquired phimosis"
+        }
+      ],
+      "correctOrder": [
+        "step-1-1",
+        "step-1-2",
+        "step-1-3",
+        "step-1-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-ord-002",
+      "familyId": "scrotal-disorders-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "scrotal-disorders",
+      "objectiveId": "scrotal-disorders-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Non-neoplastic scrotal enlargement from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "scrotal-disorders",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-2-1",
+          "text": "lymphatic obstruction"
+        },
+        {
+          "id": "step-2-2",
+          "text": "chyle accumulation and tissue oedema"
+        },
+        {
+          "id": "step-2-3",
+          "text": "progressive scrotal enlargement"
+        },
+        {
+          "id": "step-2-4",
+          "text": "elephantiasis in severe disease"
+        }
+      ],
+      "correctOrder": [
+        "step-2-1",
+        "step-2-2",
+        "step-2-3",
+        "step-2-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-ord-003",
+      "familyId": "testicular-neoplasms-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testicular-neoplasms",
+      "objectiveId": "testicular-neoplasms-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Testicular neoplasms from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "testicular-neoplasms",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-3-1",
+          "text": "risk background or susceptible germ cell"
+        },
+        {
+          "id": "step-3-2",
+          "text": "intratubular germ-cell neoplasia"
+        },
+        {
+          "id": "step-3-3",
+          "text": "seminoma or nonseminomatous tumour"
+        },
+        {
+          "id": "step-3-4",
+          "text": "local growth and possible spread"
+        }
+      ],
+      "correctOrder": [
+        "step-3-1",
+        "step-3-2",
+        "step-3-3",
+        "step-3-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-ord-004",
+      "familyId": "prostatic-pathology-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "prostatic-pathology",
+      "objectiveId": "prostatic-pathology-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Prostatitis, BPH and prostate carcinoma from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "prostatic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-4-1",
+          "text": "age-related DHT-dependent stromal and glandular growth"
+        },
+        {
+          "id": "step-4-2",
+          "text": "transition-zone nodules"
+        },
+        {
+          "id": "step-4-3",
+          "text": "urethral compression"
+        },
+        {
+          "id": "step-4-4",
+          "text": "hesitancy and interrupted flow"
+        }
+      ],
+      "correctOrder": [
+        "step-4-1",
+        "step-4-2",
+        "step-4-3",
+        "step-4-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-ord-005",
+      "familyId": "lower-urinary-pathology-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "lower-urinary-pathology",
+      "objectiveId": "lower-urinary-pathology-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "Arrange the source-based sequence for Ureter, bladder and urethral pathology from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "lower-urinary-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-5-1",
+          "text": "persistent outlet obstruction"
+        },
+        {
+          "id": "step-5-2",
+          "text": "bladder-wall pressure and mucosal evagination"
+        },
+        {
+          "id": "step-5-3",
+          "text": "diverticular urinary stasis"
+        },
+        {
+          "id": "step-5-4",
+          "text": "infection and other complications"
+        }
+      ],
+      "correctOrder": [
+        "step-5-1",
+        "step-5-2",
+        "step-5-3",
+        "step-5-4"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-ord-006",
+      "familyId": "syphilis-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "syphilis",
+      "objectiveId": "syphilis-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Arrange the source-based sequence for Syphilis and congenital syphilis from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "syphilis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-6-1",
+          "text": "inoculation"
+        },
+        {
+          "id": "step-6-2",
+          "text": "early dissemination"
+        },
+        {
+          "id": "step-6-3",
+          "text": "primary chancre"
+        },
+        {
+          "id": "step-6-4",
+          "text": "secondary mucocutaneous disease"
+        },
+        {
+          "id": "step-6-5",
+          "text": "latent phase"
+        },
+        {
+          "id": "step-6-6",
+          "text": "tertiary disease in a subset"
+        }
+      ],
+      "correctOrder": [
+        "step-6-1",
+        "step-6-2",
+        "step-6-3",
+        "step-6-4",
+        "step-6-5",
+        "step-6-6"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-ord-007",
+      "familyId": "gonorrhoea-sequence",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "gonorrhoea",
+      "objectiveId": "gonorrhoea-apply",
+      "format": "ordering",
+      "stimulusType": "pathway",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "Arrange the source-based sequence for Gonorrhoea from earliest to latest.",
+      "explanation": "The order follows the mechanism or progression stated in the lecture.",
+      "noteAnchor": "gonorrhoea",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "items": [
+        {
+          "id": "step-7-1",
+          "text": "mucosal exposure"
+        },
+        {
+          "id": "step-7-2",
+          "text": "pili-mediated epithelial attachment"
+        },
+        {
+          "id": "step-7-3",
+          "text": "epithelial penetration"
+        },
+        {
+          "id": "step-7-4",
+          "text": "neutrophil-rich urethritis or cervicitis"
+        },
+        {
+          "id": "step-7-5",
+          "text": "ascending genital-tract complications if untreated"
+        }
+      ],
+      "correctOrder": [
+        "step-7-1",
+        "step-7-2",
+        "step-7-3",
+        "step-7-4",
+        "step-7-5"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-match-001",
+      "familyId": "penile-pathology-matching-1",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "penile-pathology",
+      "objectiveId": "penile-pathology-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "penile-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-1-1",
+          "text": "Epispadias"
+        },
+        {
+          "id": "prompt-1-2",
+          "text": "Hypospadias"
+        },
+        {
+          "id": "prompt-1-3",
+          "text": "Balanitis"
+        },
+        {
+          "id": "prompt-1-4",
+          "text": "Balanoposthitis"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-1-1",
+          "text": "Dorsal location of the distal urethral opening."
+        },
+        {
+          "id": "choice-1-2",
+          "text": "Ventral location of the urethral opening along the penile shaft."
+        },
+        {
+          "id": "choice-1-3",
+          "text": "Inflammation of the glans penis."
+        },
+        {
+          "id": "choice-1-4",
+          "text": "Inflammation of glans and prepuce."
+        }
+      ],
+      "correctMatches": {
+        "prompt-1-1": "choice-1-1",
+        "prompt-1-2": "choice-1-2",
+        "prompt-1-3": "choice-1-3",
+        "prompt-1-4": "choice-1-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-match-002",
+      "familyId": "penile-pathology-matching-2",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "penile-pathology",
+      "objectiveId": "penile-pathology-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "penile-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-2-1",
+          "text": "Phimosis"
+        },
+        {
+          "id": "prompt-2-2",
+          "text": "Bowen disease"
+        },
+        {
+          "id": "prompt-2-3",
+          "text": "Hydrocele"
+        },
+        {
+          "id": "prompt-2-4",
+          "text": "Haematocele"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-2-1",
+          "text": "Inability to retract the prepuce easily over the glans."
+        },
+        {
+          "id": "choice-2-2",
+          "text": "Squamous-cell carcinoma in situ of penile epidermis."
+        },
+        {
+          "id": "choice-2-3",
+          "text": "Serous-fluid accumulation within the tunica vaginalis."
+        },
+        {
+          "id": "choice-2-4",
+          "text": "Blood accumulation in the tunica vaginalis or scrotal sac."
+        }
+      ],
+      "correctMatches": {
+        "prompt-2-1": "choice-2-1",
+        "prompt-2-2": "choice-2-2",
+        "prompt-2-3": "choice-2-3",
+        "prompt-2-4": "choice-2-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-match-003",
+      "familyId": "scrotal-disorders-matching-3",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "scrotal-disorders",
+      "objectiveId": "scrotal-disorders-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "scrotal-disorders",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-3-1",
+          "text": "Chylocele"
+        },
+        {
+          "id": "prompt-3-2",
+          "text": "Elephantiasis"
+        },
+        {
+          "id": "prompt-3-3",
+          "text": "Inguinoscrotal hernia"
+        },
+        {
+          "id": "prompt-3-4",
+          "text": "Cryptorchidism"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-3-1",
+          "text": "Lymphatic-fluid accumulation within the tunica vaginalis."
+        },
+        {
+          "id": "choice-3-2",
+          "text": "Massive enlargement caused by severe lymphatic obstruction."
+        },
+        {
+          "id": "choice-3-3",
+          "text": "Herniation of abdominal contents through inguinal canal into scrotum."
+        },
+        {
+          "id": "choice-3-4",
+          "text": "Failure of testicular descent into the scrotum by one year in the source definition."
+        }
+      ],
+      "correctMatches": {
+        "prompt-3-1": "choice-3-1",
+        "prompt-3-2": "choice-3-2",
+        "prompt-3-3": "choice-3-3",
+        "prompt-3-4": "choice-3-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-match-004",
+      "familyId": "testis-inflammation-vascular-matching-4",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testis-inflammation-vascular",
+      "objectiveId": "testis-inflammation-vascular-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "testis-inflammation-vascular",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-4-1",
+          "text": "Orchitis"
+        },
+        {
+          "id": "prompt-4-2",
+          "text": "Epididymitis"
+        },
+        {
+          "id": "prompt-4-3",
+          "text": "Mumps orchitis"
+        },
+        {
+          "id": "prompt-4-4",
+          "text": "Testicular torsion"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-4-1",
+          "text": "Inflammation of testicular tissue."
+        },
+        {
+          "id": "choice-4-2",
+          "text": "Inflammation of the epididymis."
+        },
+        {
+          "id": "choice-4-3",
+          "text": "Mumps-associated testicular inflammation that may cause atrophy and sterility."
+        },
+        {
+          "id": "choice-4-4",
+          "text": "Twisting of spermatic cord with venous obstruction and infarction risk."
+        }
+      ],
+      "correctMatches": {
+        "prompt-4-1": "choice-4-1",
+        "prompt-4-2": "choice-4-2",
+        "prompt-4-3": "choice-4-3",
+        "prompt-4-4": "choice-4-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-match-005",
+      "familyId": "testis-inflammation-vascular-matching-5",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testis-inflammation-vascular",
+      "objectiveId": "testis-inflammation-vascular-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "testis-inflammation-vascular",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-5-1",
+          "text": "Granulomatous orchitis"
+        },
+        {
+          "id": "prompt-5-2",
+          "text": "Intratubular germ-cell neoplasia"
+        },
+        {
+          "id": "prompt-5-3",
+          "text": "Seminoma"
+        },
+        {
+          "id": "prompt-5-4",
+          "text": "Nonseminomatous germ-cell tumour"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-5-1",
+          "text": "Granuloma-forming testicular inflammation, including tuberculosis in the lecture."
+        },
+        {
+          "id": "choice-5-2",
+          "text": "In-situ precursor from which most postpubertal germ-cell tumours arise."
+        },
+        {
+          "id": "choice-5-3",
+          "text": "Germ-cell tumour of large uniform clear cells and a grey-white mass."
+        },
+        {
+          "id": "choice-5-4",
+          "text": "Group including embryonal carcinoma, yolk-sac tumour, choriocarcinoma, teratoma and mixed tumours."
+        }
+      ],
+      "correctMatches": {
+        "prompt-5-1": "choice-5-1",
+        "prompt-5-2": "choice-5-2",
+        "prompt-5-3": "choice-5-3",
+        "prompt-5-4": "choice-5-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-match-006",
+      "familyId": "testicular-neoplasms-matching-6",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testicular-neoplasms",
+      "objectiveId": "testicular-neoplasms-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "testicular-neoplasms",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-6-1",
+          "text": "Sex cord–stromal tumour"
+        },
+        {
+          "id": "prompt-6-2",
+          "text": "Gonadal dysgenesis"
+        },
+        {
+          "id": "prompt-6-3",
+          "text": "Transition zone"
+        },
+        {
+          "id": "prompt-6-4",
+          "text": "Peripheral zone"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-6-1",
+          "text": "Sertoli- or Leydig-cell tumour, usually benign in the lecture."
+        },
+        {
+          "id": "choice-6-2",
+          "text": "Intersex-associated condition linked to increased testicular-cancer risk."
+        },
+        {
+          "id": "choice-6-3",
+          "text": "Inner prostatic zone where BPH usually arises."
+        },
+        {
+          "id": "choice-6-4",
+          "text": "Outer prostatic zone where most carcinomas arise."
+        }
+      ],
+      "correctMatches": {
+        "prompt-6-1": "choice-6-1",
+        "prompt-6-2": "choice-6-2",
+        "prompt-6-3": "choice-6-3",
+        "prompt-6-4": "choice-6-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-match-007",
+      "familyId": "prostatic-pathology-matching-7",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "prostatic-pathology",
+      "objectiveId": "prostatic-pathology-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "prostatic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-7-1",
+          "text": "BPH"
+        },
+        {
+          "id": "prompt-7-2",
+          "text": "Corpora amylacea"
+        },
+        {
+          "id": "prompt-7-3",
+          "text": "Gleason score"
+        },
+        {
+          "id": "prompt-7-4",
+          "text": "TMPRSS2–ETS fusion"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-7-1",
+          "text": "Benign nodular proliferation of prostatic glands and stroma."
+        },
+        {
+          "id": "choice-7-2",
+          "text": "Inspissated proteinaceous material in prostatic gland lumina."
+        },
+        {
+          "id": "choice-7-3",
+          "text": "Sum of the two most prevalent prostate-cancer histologic patterns."
+        },
+        {
+          "id": "choice-7-4",
+          "text": "Somatic gene fusion described in a substantial subset of prostate cancers."
+        }
+      ],
+      "correctMatches": {
+        "prompt-7-1": "choice-7-1",
+        "prompt-7-2": "choice-7-2",
+        "prompt-7-3": "choice-7-3",
+        "prompt-7-4": "choice-7-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-match-008",
+      "familyId": "prostatic-pathology-matching-8",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "prostatic-pathology",
+      "objectiveId": "prostatic-pathology-apply",
+      "format": "matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Match each term with the lecture-defined description.",
+      "explanation": "Each pair follows the terminology used by the source slides.",
+      "noteAnchor": "prostatic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "prompts": [
+        {
+          "id": "prompt-8-1",
+          "text": "PTEN"
+        },
+        {
+          "id": "prompt-8-2",
+          "text": "UPJ obstruction"
+        },
+        {
+          "id": "prompt-8-3",
+          "text": "Bladder diverticulum"
+        },
+        {
+          "id": "prompt-8-4",
+          "text": "Interstitial cystitis"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-8-1",
+          "text": "Tumour-suppressor gene whose loss activates PI3K signalling in the source."
+        },
+        {
+          "id": "choice-8-2",
+          "text": "Obstruction at the ureteropelvic junction causing hydronephrosis."
+        },
+        {
+          "id": "choice-8-3",
+          "text": "Pouch-like evagination of bladder wall, often acquired from outlet obstruction."
+        },
+        {
+          "id": "choice-8-4",
+          "text": "Painful chronic cystitis syndrome without evidence of bacterial infection."
+        }
+      ],
+      "correctMatches": {
+        "prompt-8-1": "choice-8-1",
+        "prompt-8-2": "choice-8-2",
+        "prompt-8-3": "choice-8-3",
+        "prompt-8-4": "choice-8-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-em-001",
+      "familyId": "penile-pathology-extended-1",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "penile-pathology",
+      "objectiveId": "penile-pathology-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "penile-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-1-1",
+          "text": "Balanitis"
+        },
+        {
+          "id": "option-1-2",
+          "text": "Balanoposthitis"
+        },
+        {
+          "id": "option-1-3",
+          "text": "Phimosis"
+        },
+        {
+          "id": "option-1-4",
+          "text": "Bowen disease"
+        },
+        {
+          "id": "option-1-5",
+          "text": "Hydrocele"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-1-1",
+          "text": "Inflammation of the glans penis."
+        },
+        {
+          "id": "stem-1-2",
+          "text": "Inflammation of glans and prepuce."
+        }
+      ],
+      "correctAnswers": {
+        "stem-1-1": "option-1-1",
+        "stem-1-2": "option-1-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-em-002",
+      "familyId": "scrotal-disorders-extended-2",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "scrotal-disorders",
+      "objectiveId": "scrotal-disorders-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "scrotal-disorders",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-2-1",
+          "text": "Haematocele"
+        },
+        {
+          "id": "option-2-2",
+          "text": "Chylocele"
+        },
+        {
+          "id": "option-2-3",
+          "text": "Elephantiasis"
+        },
+        {
+          "id": "option-2-4",
+          "text": "Inguinoscrotal hernia"
+        },
+        {
+          "id": "option-2-5",
+          "text": "Cryptorchidism"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-2-1",
+          "text": "Blood accumulation in the tunica vaginalis or scrotal sac."
+        },
+        {
+          "id": "stem-2-2",
+          "text": "Lymphatic-fluid accumulation within the tunica vaginalis."
+        }
+      ],
+      "correctAnswers": {
+        "stem-2-1": "option-2-1",
+        "stem-2-2": "option-2-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-em-003",
+      "familyId": "testis-inflammation-vascular-extended-3",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testis-inflammation-vascular",
+      "objectiveId": "testis-inflammation-vascular-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "testis-inflammation-vascular",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-3-1",
+          "text": "Orchitis"
+        },
+        {
+          "id": "option-3-2",
+          "text": "Epididymitis"
+        },
+        {
+          "id": "option-3-3",
+          "text": "Mumps orchitis"
+        },
+        {
+          "id": "option-3-4",
+          "text": "Testicular torsion"
+        },
+        {
+          "id": "option-3-5",
+          "text": "Granulomatous orchitis"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-3-1",
+          "text": "Inflammation of testicular tissue."
+        },
+        {
+          "id": "stem-3-2",
+          "text": "Inflammation of the epididymis."
+        }
+      ],
+      "correctAnswers": {
+        "stem-3-1": "option-3-1",
+        "stem-3-2": "option-3-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-em-004",
+      "familyId": "testicular-neoplasms-extended-4",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testicular-neoplasms",
+      "objectiveId": "testicular-neoplasms-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "testicular-neoplasms",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-4-1",
+          "text": "Intratubular germ-cell neoplasia"
+        },
+        {
+          "id": "option-4-2",
+          "text": "Seminoma"
+        },
+        {
+          "id": "option-4-3",
+          "text": "Nonseminomatous germ-cell tumour"
+        },
+        {
+          "id": "option-4-4",
+          "text": "Sex cord–stromal tumour"
+        },
+        {
+          "id": "option-4-5",
+          "text": "Gonadal dysgenesis"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-4-1",
+          "text": "In-situ precursor from which most postpubertal germ-cell tumours arise."
+        },
+        {
+          "id": "stem-4-2",
+          "text": "Germ-cell tumour of large uniform clear cells and a grey-white mass."
+        }
+      ],
+      "correctAnswers": {
+        "stem-4-1": "option-4-1",
+        "stem-4-2": "option-4-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-em-005",
+      "familyId": "prostatic-pathology-extended-5",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "prostatic-pathology",
+      "objectiveId": "prostatic-pathology-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "intermediate",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "prostatic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-5-1",
+          "text": "Transition zone"
+        },
+        {
+          "id": "option-5-2",
+          "text": "Peripheral zone"
+        },
+        {
+          "id": "option-5-3",
+          "text": "BPH"
+        },
+        {
+          "id": "option-5-4",
+          "text": "Corpora amylacea"
+        },
+        {
+          "id": "option-5-5",
+          "text": "Gleason score"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-5-1",
+          "text": "Inner prostatic zone where BPH usually arises."
+        },
+        {
+          "id": "stem-5-2",
+          "text": "Outer prostatic zone where most carcinomas arise."
+        }
+      ],
+      "correctAnswers": {
+        "stem-5-1": "option-5-1",
+        "stem-5-2": "option-5-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-em-006",
+      "familyId": "prostatic-pathology-extended-6",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "prostatic-pathology",
+      "objectiveId": "prostatic-pathology-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "prostatic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-6-1",
+          "text": "TMPRSS2–ETS fusion"
+        },
+        {
+          "id": "option-6-2",
+          "text": "PTEN"
+        },
+        {
+          "id": "option-6-3",
+          "text": "UPJ obstruction"
+        },
+        {
+          "id": "option-6-4",
+          "text": "Bladder diverticulum"
+        },
+        {
+          "id": "option-6-5",
+          "text": "Interstitial cystitis"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-6-1",
+          "text": "Somatic gene fusion described in a substantial subset of prostate cancers."
+        },
+        {
+          "id": "stem-6-2",
+          "text": "Tumour-suppressor gene whose loss activates PI3K signalling in the source."
+        }
+      ],
+      "correctAnswers": {
+        "stem-6-1": "option-6-1",
+        "stem-6-2": "option-6-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-em-007",
+      "familyId": "lower-urinary-pathology-extended-7",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "lower-urinary-pathology",
+      "objectiveId": "lower-urinary-pathology-apply",
+      "format": "extended_matching",
+      "stimulusType": "comparison",
+      "bloomLevel": "analyze",
+      "difficulty": "advanced",
+      "stem": "For each description, choose the best matching term. Options may be used once or not at all.",
+      "explanation": "The keyed options are the source terms that match the descriptions.",
+      "noteAnchor": "lower-urinary-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "option-7-1",
+          "text": "Malakoplakia"
+        },
+        {
+          "id": "option-7-2",
+          "text": "Urothelial carcinoma"
+        },
+        {
+          "id": "option-7-3",
+          "text": "Carcinoma in situ"
+        },
+        {
+          "id": "option-7-4",
+          "text": "HPV"
+        },
+        {
+          "id": "option-7-5",
+          "text": "Genital herpes"
+        }
+      ],
+      "stems": [
+        {
+          "id": "stem-7-1",
+          "text": "Inflammatory lesion linked to impaired macrophage degradation."
+        },
+        {
+          "id": "stem-7-2",
+          "text": "Most common bladder cancer in the source."
+        }
+      ],
+      "correctAnswers": {
+        "stem-7-1": "option-7-1",
+        "stem-7-2": "option-7-2"
+      },
+      "reuseOptions": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-hot-001",
+      "familyId": "male-genital-tract-map-bladder",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "penile-pathology",
+      "objectiveId": "penile-pathology-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Bladder on the answer-neutral diagram.",
+      "explanation": "The correct region is Bladder.",
+      "noteAnchor": "penile-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/male-genital-tract-map.svg",
+        "alt": "Male genital and lower urinary tract",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "bladder",
+          "label": "Bladder",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.38,
+          "y": 0.1,
+          "width": 0.24,
+          "height": 0.2
+        },
+        {
+          "id": "prostate",
+          "label": "Prostate",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.41,
+          "y": 0.34,
+          "width": 0.18,
+          "height": 0.12
+        },
+        {
+          "id": "penis",
+          "label": "Penis",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.35,
+          "y": 0.56,
+          "width": 0.3,
+          "height": 0.12
+        },
+        {
+          "id": "testis",
+          "label": "Testis",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.18,
+          "y": 0.68,
+          "width": 0.18,
+          "height": 0.2
+        },
+        {
+          "id": "epididymis",
+          "label": "Epididymis",
+          "interactionLabel": "Region 5",
+          "marker": "5",
+          "x": 0.37,
+          "y": 0.69,
+          "width": 0.1,
+          "height": 0.18
+        }
+      ],
+      "correctRegionIds": [
+        "bladder"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-hot-002",
+      "familyId": "male-genital-tract-map-prostate",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "scrotal-disorders",
+      "objectiveId": "scrotal-disorders-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Prostate on the answer-neutral diagram.",
+      "explanation": "The correct region is Prostate.",
+      "noteAnchor": "scrotal-disorders",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/male-genital-tract-map.svg",
+        "alt": "Male genital and lower urinary tract",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "bladder",
+          "label": "Bladder",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.38,
+          "y": 0.1,
+          "width": 0.24,
+          "height": 0.2
+        },
+        {
+          "id": "prostate",
+          "label": "Prostate",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.41,
+          "y": 0.34,
+          "width": 0.18,
+          "height": 0.12
+        },
+        {
+          "id": "penis",
+          "label": "Penis",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.35,
+          "y": 0.56,
+          "width": 0.3,
+          "height": 0.12
+        },
+        {
+          "id": "testis",
+          "label": "Testis",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.18,
+          "y": 0.68,
+          "width": 0.18,
+          "height": 0.2
+        },
+        {
+          "id": "epididymis",
+          "label": "Epididymis",
+          "interactionLabel": "Region 5",
+          "marker": "5",
+          "x": 0.37,
+          "y": 0.69,
+          "width": 0.1,
+          "height": 0.18
+        }
+      ],
+      "correctRegionIds": [
+        "prostate"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-hot-003",
+      "familyId": "scrotal-enlargement-map-hydrocele",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testis-inflammation-vascular",
+      "objectiveId": "testis-inflammation-vascular-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Hydrocele compartment on the answer-neutral diagram.",
+      "explanation": "The correct region is Hydrocele compartment.",
+      "noteAnchor": "testis-inflammation-vascular",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/scrotal-enlargement-map.svg",
+        "alt": "Hydrocele, chylocele and inguinoscrotal hernia",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "hydrocele",
+          "label": "Hydrocele compartment",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.08,
+          "y": 0.18,
+          "width": 0.25,
+          "height": 0.62
+        },
+        {
+          "id": "chylocele",
+          "label": "Chylocele compartment",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.38,
+          "y": 0.18,
+          "width": 0.25,
+          "height": 0.62
+        },
+        {
+          "id": "hernia",
+          "label": "Inguinoscrotal hernia",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.68,
+          "y": 0.18,
+          "width": 0.25,
+          "height": 0.62
+        }
+      ],
+      "correctRegionIds": [
+        "hydrocele"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-hot-004",
+      "familyId": "prostate-zone-map-transition-zone",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testicular-neoplasms",
+      "objectiveId": "testicular-neoplasms-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Transition zone on the answer-neutral diagram.",
+      "explanation": "The correct region is Transition zone.",
+      "noteAnchor": "testicular-neoplasms",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/prostate-zone-map.svg",
+        "alt": "Prostate transition and peripheral zones",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "transition-zone",
+          "label": "Transition zone",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.35,
+          "y": 0.34,
+          "width": 0.3,
+          "height": 0.3
+        },
+        {
+          "id": "peripheral-zone",
+          "label": "Peripheral zone",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.18,
+          "y": 0.16,
+          "width": 0.64,
+          "height": 0.64
+        },
+        {
+          "id": "urethra",
+          "label": "Prostatic urethra",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.46,
+          "y": 0.18,
+          "width": 0.08,
+          "height": 0.64
+        }
+      ],
+      "correctRegionIds": [
+        "transition-zone"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-hot-005",
+      "familyId": "sti-pathway-map-primary-syphilis",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "prostatic-pathology",
+      "objectiveId": "prostatic-pathology-apply",
+      "format": "image_hotspot",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Select the region labelled conceptually as Primary syphilis on the answer-neutral diagram.",
+      "explanation": "The correct region is Primary syphilis.",
+      "noteAnchor": "prostatic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/sti-pathway-map.svg",
+        "alt": "Syphilis stages and gonococcal ascent",
+        "width": 1200,
+        "height": 675
+      },
+      "regions": [
+        {
+          "id": "primary-syphilis",
+          "label": "Primary syphilis",
+          "interactionLabel": "Region 1",
+          "marker": "1",
+          "x": 0.04,
+          "y": 0.2,
+          "width": 0.18,
+          "height": 0.56
+        },
+        {
+          "id": "secondary-syphilis",
+          "label": "Secondary syphilis",
+          "interactionLabel": "Region 2",
+          "marker": "2",
+          "x": 0.25,
+          "y": 0.2,
+          "width": 0.18,
+          "height": 0.56
+        },
+        {
+          "id": "tertiary-syphilis",
+          "label": "Tertiary syphilis",
+          "interactionLabel": "Region 3",
+          "marker": "3",
+          "x": 0.46,
+          "y": 0.2,
+          "width": 0.18,
+          "height": 0.56
+        },
+        {
+          "id": "gonococcal-ascent",
+          "label": "Gonococcal ascending infection",
+          "interactionLabel": "Region 4",
+          "marker": "4",
+          "x": 0.68,
+          "y": 0.2,
+          "width": 0.28,
+          "height": 0.56
+        }
+      ],
+      "correctRegionIds": [
+        "primary-syphilis"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-label-001",
+      "familyId": "male-genital-tract-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testicular-neoplasms",
+      "objectiveId": "testicular-neoplasms-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "testicular-neoplasms",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/male-genital-tract-map.svg",
+        "alt": "Male genital and lower urinary tract",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-1-1",
+          "label": "Target 1",
+          "x": 0.5,
+          "y": 0.2
+        },
+        {
+          "id": "target-1-2",
+          "label": "Target 2",
+          "x": 0.5,
+          "y": 0.4
+        },
+        {
+          "id": "target-1-3",
+          "label": "Target 3",
+          "x": 0.5,
+          "y": 0.6200000000000001
+        },
+        {
+          "id": "target-1-4",
+          "label": "Target 4",
+          "x": 0.27,
+          "y": 0.78
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-1-1",
+          "text": "Bladder"
+        },
+        {
+          "id": "label-1-2",
+          "text": "Prostate"
+        },
+        {
+          "id": "label-1-3",
+          "text": "Penis"
+        },
+        {
+          "id": "label-1-4",
+          "text": "Testis"
+        }
+      ],
+      "correctLabels": {
+        "target-1-1": "label-1-1",
+        "target-1-2": "label-1-2",
+        "target-1-3": "label-1-3",
+        "target-1-4": "label-1-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-label-002",
+      "familyId": "scrotal-enlargement-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "prostatic-pathology",
+      "objectiveId": "prostatic-pathology-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "prostatic-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/scrotal-enlargement-map.svg",
+        "alt": "Hydrocele, chylocele and inguinoscrotal hernia",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-2-1",
+          "label": "Target 1",
+          "x": 0.20500000000000002,
+          "y": 0.49
+        },
+        {
+          "id": "target-2-2",
+          "label": "Target 2",
+          "x": 0.505,
+          "y": 0.49
+        },
+        {
+          "id": "target-2-3",
+          "label": "Target 3",
+          "x": 0.805,
+          "y": 0.49
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-2-1",
+          "text": "Hydrocele compartment"
+        },
+        {
+          "id": "label-2-2",
+          "text": "Chylocele compartment"
+        },
+        {
+          "id": "label-2-3",
+          "text": "Inguinoscrotal hernia"
+        }
+      ],
+      "correctLabels": {
+        "target-2-1": "label-2-1",
+        "target-2-2": "label-2-2",
+        "target-2-3": "label-2-3"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-label-003",
+      "familyId": "prostate-zone-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "lower-urinary-pathology",
+      "objectiveId": "lower-urinary-pathology-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "lower-urinary-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/prostate-zone-map.svg",
+        "alt": "Prostate transition and peripheral zones",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-3-1",
+          "label": "Target 1",
+          "x": 0.5,
+          "y": 0.49
+        },
+        {
+          "id": "target-3-2",
+          "label": "Target 2",
+          "x": 0.5,
+          "y": 0.48
+        },
+        {
+          "id": "target-3-3",
+          "label": "Target 3",
+          "x": 0.5,
+          "y": 0.5
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-3-1",
+          "text": "Transition zone"
+        },
+        {
+          "id": "label-3-2",
+          "text": "Peripheral zone"
+        },
+        {
+          "id": "label-3-3",
+          "text": "Prostatic urethra"
+        }
+      ],
+      "correctLabels": {
+        "target-3-1": "label-3-1",
+        "target-3-2": "label-3-2",
+        "target-3-3": "label-3-3"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-label-004",
+      "familyId": "sti-pathway-map-labels",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "sti-overview",
+      "objectiveId": "sti-overview-apply",
+      "format": "image_label",
+      "stimulusType": "diagram",
+      "bloomLevel": "apply",
+      "difficulty": "intermediate",
+      "stem": "Assign the correct labels to the marked structures or patterns.",
+      "explanation": "The labels correspond to the source-based diagram map.",
+      "noteAnchor": "sti-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "image": {
+        "src": "/images/courses/systemic-pathology/expansion/sti-pathway-map.svg",
+        "alt": "Syphilis stages and gonococcal ascent",
+        "width": 1200,
+        "height": 675
+      },
+      "targets": [
+        {
+          "id": "target-4-1",
+          "label": "Target 1",
+          "x": 0.13,
+          "y": 0.48000000000000004
+        },
+        {
+          "id": "target-4-2",
+          "label": "Target 2",
+          "x": 0.33999999999999997,
+          "y": 0.48000000000000004
+        },
+        {
+          "id": "target-4-3",
+          "label": "Target 3",
+          "x": 0.55,
+          "y": 0.48000000000000004
+        },
+        {
+          "id": "target-4-4",
+          "label": "Target 4",
+          "x": 0.8200000000000001,
+          "y": 0.48000000000000004
+        }
+      ],
+      "labels": [
+        {
+          "id": "label-4-1",
+          "text": "Primary syphilis"
+        },
+        {
+          "id": "label-4-2",
+          "text": "Secondary syphilis"
+        },
+        {
+          "id": "label-4-3",
+          "text": "Tertiary syphilis"
+        },
+        {
+          "id": "label-4-4",
+          "text": "Gonococcal ascending infection"
+        }
+      ],
+      "correctLabels": {
+        "target-4-1": "label-4-1",
+        "target-4-2": "label-4-2",
+        "target-4-3": "label-4-3",
+        "target-4-4": "label-4-4"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sa-001",
+      "familyId": "hypospadias-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "penile-pathology",
+      "objectiveId": "penile-pathology-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "foundation",
+      "stem": "Give the lecture term for this description: Ventral location of the urethral opening along the penile shaft.",
+      "explanation": "Hypospadias",
+      "noteAnchor": "penile-pathology",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Hypospadias",
+        "hypospadias"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sa-002",
+      "familyId": "seminoma-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "testicular-neoplasms",
+      "objectiveId": "testicular-neoplasms-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "foundation",
+      "stem": "Give the lecture term for this description: Germ-cell tumour of large uniform clear cells and a grey-white mass.",
+      "explanation": "Seminoma",
+      "noteAnchor": "testicular-neoplasms",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Seminoma",
+        "seminoma"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sa-003",
+      "familyId": "genital-herpes-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "sti-overview",
+      "objectiveId": "sti-overview-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "intermediate",
+      "stem": "Give the lecture term for this description: Lifelong HSV infection with recurrent painful genital ulceration.",
+      "explanation": "Genital herpes",
+      "noteAnchor": "sti-overview",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Genital herpes",
+        "genital herpes"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-sa-004",
+      "familyId": "tubo-ovarian-abscess-short-answer",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "gonorrhoea",
+      "objectiveId": "gonorrhoea-explain",
+      "format": "short_answer",
+      "stimulusType": "text",
+      "bloomLevel": "remember",
+      "difficulty": "intermediate",
+      "stem": "Give the lecture term for this description: Suppurative complication involving tube and ovary.",
+      "explanation": "Tubo-ovarian abscess",
+      "noteAnchor": "gonorrhoea",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 75,
+      "acceptedAnswers": [
+        "Tubo-ovarian abscess",
+        "tubo ovarian abscess"
+      ],
+      "normalization": {
+        "trim": true,
+        "caseInsensitive": true,
+        "collapseWhitespace": true,
+        "ignoreTerminalPunctuation": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-open-001",
+      "familyId": "male-genital-urinary-sti-pathology-synthesis-1",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "gonorrhoea",
+      "objectiveId": "gonorrhoea-apply",
+      "format": "open_response",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "create",
+      "difficulty": "advanced",
+      "stem": "A young man presents with a scrotal or testicular problem. Build a source-based differential that separates hydrocele, hernia, infection, torsion, cryptorchid atrophy and testicular tumour.",
+      "explanation": "A strong answer follows the rubric and stays within the supplied lecture evidence.",
+      "noteAnchor": "gonorrhoea",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 900,
+      "sampleAnswer": "Organise the answer by normal structure, mechanism, morphology, presentation, complications and explicit source limits.",
+      "rubric": [
+        "Define the fluid and hernia conditions.",
+        "Use inflammatory and vascular mechanisms from the deck.",
+        "Explain cryptorchidism-related atrophy and tumour risk.",
+        "Compare seminoma with other germ-cell categories.",
+        "Identify which missing emergency-management details are outside the source."
+      ],
+      "autoGraded": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sp-male-open-002",
+      "familyId": "male-genital-urinary-sti-pathology-synthesis-2",
+      "courseId": "systemic-pathology",
+      "moduleId": "male-genital-urinary-sti-pathology",
+      "sectionId": "syphilis",
+      "objectiveId": "syphilis-apply",
+      "format": "open_response",
+      "stimulusType": "clinical_vignette",
+      "bloomLevel": "create",
+      "difficulty": "advanced",
+      "stem": "Compare syphilis and gonorrhoea from transmission through morphology to major reproductive complications.",
+      "explanation": "A strong answer follows the rubric and stays within the supplied lecture evidence.",
+      "noteAnchor": "syphilis",
+      "misconceptionTags": [],
+      "sources": [
+        {
+          "id": "genital-pathology-lecture",
+          "title": "Female and male Genital Pathology",
+          "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+          "kind": "lecture"
+        }
+      ],
+      "author": "Optometry Study Hub systemic pathology expansion team",
+      "reviewStatus": "draft",
+      "version": 1,
+      "estimatedSeconds": 900,
+      "sampleAnswer": "Organise the answer by normal structure, mechanism, morphology, presentation, complications and explicit source limits.",
+      "rubric": [
+        "State causative organisms and routes.",
+        "Describe staged syphilis and gonococcal suppuration.",
+        "Use endarteritis/gumma versus intracellular diplococci.",
+        "Include congenital syphilis and PID/infertility consequences.",
+        "Avoid inventing treatment regimens."
+      ],
+      "autoGraded": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "genital-pathology-lecture",
+      "title": "Female and male Genital Pathology",
+      "locator": "Slides 66–110: penile, scrotal, testicular, prostatic, lower urinary-tract and sexually transmitted disease pathology.",
+      "kind": "lecture"
+    }
+  ],
+  "generatedAt": "2026-08-10T00:00:00Z"
+}

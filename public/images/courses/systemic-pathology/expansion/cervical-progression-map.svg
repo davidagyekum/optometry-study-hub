@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="HPV-related cervical progression">
+<rect width="1200" height="675" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="92" fill="#17324D"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="white">HPV-related cervical progression</text>
+<rect x="45" y="125" width="1110" height="500" rx="24" fill="white" stroke="#17324D" stroke-width="4"/>
+<rect x="100.5" y="265.0" width="222.0" height="190.0" rx="18" fill="#DCEAF7" stroke="#17324D" stroke-width="3"/>
+<circle cx="124.5" cy="289.0" r="16" fill="#17324D"/>
+<text x="124.5" y="295.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">1</text>
+<text x="211.5" y="368.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Transformation zone</text>
+<rect x="366.9" y="265.0" width="199.8" height="190.0" rx="18" fill="#F4E3C1" stroke="#17324D" stroke-width="3"/>
+<circle cx="390.9" cy="289.0" r="16" fill="#17324D"/>
+<text x="390.9" y="295.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">2</text>
+<text x="466.8" y="368.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">LSIL</text>
+<rect x="611.1" y="265.0" width="199.8" height="190.0" rx="18" fill="#E1F0E5" stroke="#17324D" stroke-width="3"/>
+<circle cx="635.1" cy="289.0" r="16" fill="#17324D"/>
+<text x="635.1" y="295.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">3</text>
+<text x="711.0" y="368.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">HSIL</text>
+<rect x="855.3" y="265.0" width="244.2" height="190.0" rx="18" fill="#E9DFF3" stroke="#17324D" stroke-width="3"/>
+<circle cx="879.3" cy="289.0" r="16" fill="#17324D"/>
+<text x="879.3" y="295.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">4</text>
+<text x="977.4" y="368.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#17324D">Invasive carcinoma</text>
+<text x="600" y="650" text-anchor="middle" font-family="Arial" font-size="17" fill="#526273">Original answer-neutral teaching diagram • Systemic Pathology expansion</text>
+</svg>

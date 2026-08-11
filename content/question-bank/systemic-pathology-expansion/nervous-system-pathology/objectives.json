@@ -1,0 +1,442 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "cns-supporting-cells-meninges-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "cns-supporting-cells-meninges",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Supporting cells and meningeal context.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "cns-supporting-cells-meninges",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "cns-supporting-cells-meninges-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "cns-supporting-cells-meninges",
+    "statement": "Apply the lecture evidence in Supporting cells and meningeal context to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "cns-supporting-cells-meninges",
+      "application"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "hydrocephalus-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "hydrocephalus",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Hydrocephalus.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "hydrocephalus",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "hydrocephalus-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "hydrocephalus",
+    "statement": "Apply the lecture evidence in Hydrocephalus to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "hydrocephalus",
+      "application"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "cns-infection-routes-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "cns-infection-routes",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Routes and patterns of CNS infection.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "cns-infection-routes",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "cns-infection-routes-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "cns-infection-routes",
+    "statement": "Apply the lecture evidence in Routes and patterns of CNS infection to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "cns-infection-routes",
+      "application"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "meningitis-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "meningitis",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Acute and chronic meningitis.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "meningitis",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "meningitis-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "meningitis",
+    "statement": "Apply the lecture evidence in Acute and chronic meningitis to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "meningitis",
+      "application"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "encephalitis-brain-abscess-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "encephalitis-brain-abscess",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Parenchymal infection and brain abscess.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "encephalitis-brain-abscess",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "encephalitis-brain-abscess-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "encephalitis-brain-abscess",
+    "statement": "Apply the lecture evidence in Parenchymal infection and brain abscess to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "encephalitis-brain-abscess",
+      "application"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "cerebrovascular-disease-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "cerebrovascular-disease",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Ischaemic cerebrovascular disease.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "cerebrovascular-disease",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "cerebrovascular-disease-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "cerebrovascular-disease",
+    "statement": "Apply the lecture evidence in Ischaemic cerebrovascular disease to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "cerebrovascular-disease",
+      "application"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "intracranial-haemorrhage-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "intracranial-haemorrhage",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Spontaneous intracranial haemorrhage.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "intracranial-haemorrhage",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "intracranial-haemorrhage-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "intracranial-haemorrhage",
+    "statement": "Apply the lecture evidence in Spontaneous intracranial haemorrhage to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "intracranial-haemorrhage",
+      "application"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "traumatic-brain-injury-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "traumatic-brain-injury",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Traumatic haemorrhage and parenchymal injury.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "traumatic-brain-injury",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "traumatic-brain-injury-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "traumatic-brain-injury",
+    "statement": "Apply the lecture evidence in Traumatic haemorrhage and parenchymal injury to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "traumatic-brain-injury",
+      "application"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "gliomas-medulloblastoma-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "gliomas-medulloblastoma",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Gliomas and medulloblastoma.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "gliomas-medulloblastoma",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "gliomas-medulloblastoma-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "gliomas-medulloblastoma",
+    "statement": "Apply the lecture evidence in Gliomas and medulloblastoma to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "gliomas-medulloblastoma",
+      "application"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "other-cns-tumours-explain",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "other-cns-tumours",
+    "statement": "Explain the source-defined structure, mechanisms, morphology and key distinctions in Other primary and metastatic CNS tumours.",
+    "targetBloomLevels": [
+      "remember",
+      "understand"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "other-cns-tumours",
+      "source-aligned"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "other-cns-tumours-apply",
+    "courseId": "systemic-pathology",
+    "moduleId": "nervous-system-pathology",
+    "sectionId": "other-cns-tumours",
+    "statement": "Apply the lecture evidence in Other primary and metastatic CNS tumours to comparisons, morphology, clinical patterns and error analysis.",
+    "targetBloomLevels": [
+      "apply",
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "tags": [
+      "nervous-system-pathology",
+      "other-cns-tumours",
+      "application"
+    ],
+    "sourceIds": [
+      "nervous-system-pathology-lecture"
+    ],
+    "reviewStatus": "draft"
+  }
+]

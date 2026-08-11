@@ -13,6 +13,7 @@ Use the same reviewed release commit and rebuild it with:
 NEXT_PUBLIC_ENABLE_ASSESSMENT_PILOT=false
 NEXT_PUBLIC_ENABLE_HVP_CURATED_PRACTICE=false
 NEXT_PUBLIC_ENABLE_HVP_DEPTH_COLOUR_EXPANSION=false
+NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_EXPANSION=false
 # Keep every established curated and OPT 370 release flag false
 ```
 
@@ -23,7 +24,7 @@ authorization.
 This hides every controlled practice experience without deleting StoreV2 attempts, results, or
 question history. It preserves all legacy data and requires no storage
 migration, so a later reviewed build can re-enable HVP and recover compatible
-device-local records.
+or Systemic Pathology expansion experiences and recover compatible device-local records.
 
 ## Level 2: code rollback
 

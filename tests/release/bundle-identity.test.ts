@@ -52,6 +52,7 @@ const SYSTEMIC_PATHOLOGY_ANALYTICS_ENTRY =
   'lib/progress/systemicPathologyProgressModule.tsx';
 
 const OPT370_DISABLED = {
+  systemicPathologyExpansion: false,
   opt370SchematicEyeRefractiveStates: false,
   opt370MultifocalFoundations: false,
   opt370ProgressiveAdditionLenses: false,

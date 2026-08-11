@@ -7,6 +7,7 @@ import {
 } from '@/lib/legacy/progress';
 import type { LegacyStoreData, Module } from '@/lib/legacy/types';
 import { isHvpDepthColourExpansionEnabled } from '@/lib/assessment/hvp-depth-colour/config';
+import { isSystemicPathologyExpansionEnabled } from '@/lib/assessment/systemic-pathology-expansion/config';
 
 export function HomeView({
   store,
@@ -18,9 +19,11 @@ export function HomeView({
   resetAll: () => void;
 }) {
   const completion = overallReadingCompletion(modules, store);
-  const courseAlignedQuestionCount = isHvpDepthColourExpansionEnabled()
-    ? '1,240'
-    : '1,080';
+  const courseAlignedQuestionCount = (
+    1080
+    + (isHvpDepthColourExpansionEnabled() ? 160 : 0)
+    + (isSystemicPathologyExpansionEnabled() ? 400 : 0)
+  ).toLocaleString('en-US');
 
   return (
     <>

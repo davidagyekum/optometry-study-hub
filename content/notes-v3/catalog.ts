@@ -5,6 +5,24 @@ import type { Module } from '@/lib/legacy/types';
 
 type AuthoredNotesLoader = () => Promise<StudyModuleContentV3>;
 
+const systemicPathologyExpansionNotesLoaders: Record<string, AuthoredNotesLoader> = (
+  process.env.NODE_ENV === 'test'
+  || process.env.NEXT_PUBLIC_ENABLE_SYSTEMIC_PATHOLOGY_EXPANSION === 'true'
+)
+  ? {
+      'lymphoreticular-pathology': async () =>
+        (await import('@/content/notes-v3/modules/lymphoreticular-pathology')).lymphoreticularPathologyNotesV3,
+      'female-genital-pregnancy-breast-pathology': async () =>
+        (await import('@/content/notes-v3/modules/female-genital-pregnancy-breast-pathology')).femaleGenitalPregnancyBreastPathologyNotesV3,
+      'male-genital-urinary-sti-pathology': async () =>
+        (await import('@/content/notes-v3/modules/male-genital-urinary-sti-pathology')).maleGenitalUrinaryStiPathologyNotesV3,
+      'nervous-system-pathology': async () =>
+        (await import('@/content/notes-v3/modules/nervous-system-pathology')).nervousSystemPathologyNotesV3,
+      'renal-urinary-pathology': async () =>
+        (await import('@/content/notes-v3/modules/renal-urinary-pathology')).renalUrinaryPathologyNotesV3,
+    }
+  : {};
+
 const authoredNotesLoaders = {
   'environmental-vision': async () =>
     (await import('@/content/notes-v3/modules/environmental-vision')).environmentalVisionNotesV3,
@@ -26,6 +44,7 @@ const authoredNotesLoaders = {
     (await import('@/content/notes-v3/modules/hvp-colour-perception')).hvpColourPerceptionNotesV3,
   'systemic-pathology': async () =>
     (await import('@/content/notes-v3/modules/systemic-pathology')).systemicPathologyNotesV3,
+  ...systemicPathologyExpansionNotesLoaders,
   'schematic-eye-refractive-states': async () =>
     (await import('@/content/notes-v3/modules/schematic-eye-refractive-states')).schematicEyeRefractiveStatesNotesV3,
   'multifocal-foundations': async () =>
