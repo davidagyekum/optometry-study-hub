@@ -19,7 +19,10 @@ export type ReleaseBudget = Omit<ReleaseBuildMetrics, 'buildDurationMs' | 'fileC
  * The disabled profile measured 12,661,168 total bytes and 3,677,297 client-JS
  * bytes. The all-content production profile was then measured at 13,210,819 total
  * bytes and 3,907,478 client-JS bytes on the clean all-content implementation before budget calibration; each profile
- * receives ten-per-cent headroom over its measured baseline. Controlled-practice
+ * receives ten-per-cent headroom over its measured baseline. The final
+ * all-content profile was remeasured on clean pathology-expansion commit
+ * `3c62295` after enabling its five route-lazy modules: 15,285,217 total
+ * bytes, 4,833,615 client-JS bytes and 316 files. Controlled-practice
  * isolation remains independently constrained below.
  */
 export const RELEASE_BASELINES: Record<ReleaseProfileId, ReleaseBuildMetrics> = {
@@ -159,19 +162,19 @@ export const RELEASE_BASELINES: Record<ReleaseProfileId, ReleaseBuildMetrics> = 
     fileCount: 260,
   },
   'all-course-content-public': {
-    totalOutputBytes: 13210819,
-    clientJavaScriptBytes: 3907478,
-    initialHomeJavaScriptBytes: 593769,
-    disabledPracticeHubJavaScriptBytes: 593769,
-    disabledProgressHubJavaScriptBytes: 593769,
-    hvpEnabledPracticeHubJavaScriptBytes: 943338,
-    hvpEnabledProgressHubJavaScriptBytes: 943338,
-    incrementalControlledHvpJavaScriptBytes: 430434,
+    totalOutputBytes: 15285217,
+    clientJavaScriptBytes: 4833615,
+    initialHomeJavaScriptBytes: 665810,
+    disabledPracticeHubJavaScriptBytes: 665810,
+    disabledProgressHubJavaScriptBytes: 665810,
+    hvpEnabledPracticeHubJavaScriptBytes: 1015379,
+    hvpEnabledProgressHubJavaScriptBytes: 1015379,
+    incrementalControlledHvpJavaScriptBytes: 430646,
     incrementalHvpAnalyticsJavaScriptBytes: 349569,
-    combinedIncrementalHvpJavaScriptBytes: 452705,
-    largestAssetBytes: 639752,
-    buildDurationMs: 14359,
-    fileCount: 280,
+    combinedIncrementalHvpJavaScriptBytes: 452917,
+    largestAssetBytes: 806783,
+    buildDurationMs: 9814,
+    fileCount: 316,
   },
   'full-curated-public-beta': {
     totalOutputBytes: 12661168,
