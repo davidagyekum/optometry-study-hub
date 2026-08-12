@@ -93,7 +93,7 @@ describe('hard curated learner-path cutover', () => {
 
     expect(screen.getByRole('heading', { name: 'Previous quiz path retired' }))
       .toBeInTheDocument();
-    expect(screen.getByRole('button', { name: 'Open curated practice' }))
+    expect(screen.getByRole('button', { name: 'Choose practice' }))
       .toBeInTheDocument();
     expect(screen.queryByRole('button', { name: /Start quiz/i }))
       .not.toBeInTheDocument();

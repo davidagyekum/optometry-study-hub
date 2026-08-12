@@ -43,13 +43,13 @@ describe('Blood Supply curated experience', () => {
     window.history.replaceState({}, '', '/study/blood-supply');
     render(<StudyApp />);
     expect(screen.getByRole('heading', {
-      name: 'Curated slide-aligned practice',
+      name: 'Course-aligned practice',
     })).toBeInTheDocument();
     expect(screen.queryByRole('button', {
       name: 'Start 50-question quiz',
     })).not.toBeInTheDocument();
     expect(screen.getByRole('button', {
-      name: 'Open curated practice',
+      name: 'Open course-aligned practice',
     })).toBeInTheDocument();
   });
 
@@ -57,10 +57,10 @@ describe('Blood Supply curated experience', () => {
     window.history.replaceState({}, '', '/study/blood-supply');
     render(<StudyApp />);
     fireEvent.click(screen.getByRole('button', {
-      name: 'Open curated practice',
+      name: 'Open course-aligned practice',
     }));
     expect(await screen.findByRole('heading', {
-      name: 'Curated slide-aligned practice',
+      name: 'Course-aligned practice',
     }, { timeout: 5_000 })).toBeInTheDocument();
     expect(window.location.pathname).toBe(
       '/practice/blood-supply-curated',
@@ -70,7 +70,7 @@ describe('Blood Supply curated experience', () => {
     window.history.replaceState({}, '', '/practice/blood-supply-curated');
     render(<StudyApp />);
     expect(await screen.findByRole('heading', {
-      name: 'Curated slide-aligned practice',
+      name: 'Course-aligned practice',
     }, { timeout: 5_000 })).toBeInTheDocument();
     expect(screen.getByText('Question pool').nextSibling).toHaveTextContent('80');
     fireEvent.click(screen.getByRole('button', { name: /Quick practice/i }));
@@ -89,7 +89,7 @@ describe('Blood Supply curated experience', () => {
     window.history.replaceState({}, '', '/practice/blood-supply-curated');
     render(<StudyApp />);
     expect(screen.getByRole('heading', {
-      name: 'Curated practice unavailable',
+      name: 'Practice unavailable',
     })).toBeInTheDocument();
     expect(screen.queryByText(
       'Which artery is the usual parent vessel of the ophthalmic artery?',

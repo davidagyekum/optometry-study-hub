@@ -20,8 +20,14 @@ function FocusHarness() {
   return (
     <>
       <button onClick={() => go('practice-hub')} type="button">Navigate</button>
+      <button onClick={() => go('assessment', 'aqueous-vitreous')} type="button">Open assessment</button>
       <main id="main-content" tabIndex={-1}>
-        <h1>{route.view}</h1>
+        <h1
+          data-route-focus={route.view === 'assessment' ? '' : undefined}
+          tabIndex={route.view === 'assessment' ? -1 : undefined}
+        >
+          {route.view}
+        </h1>
         <label>
           Draft answer
           <input value={answer} onChange={(event) => setAnswer(event.target.value)} />
@@ -120,6 +126,12 @@ describe('release accessibility and navigation focus', () => {
     fireEvent.change(input, { target: { value: 'Retinal ganglion cell' } });
     expect(input).toHaveFocus();
     expect(input).toHaveValue('Retinal ganglion cell');
+  });
+
+  it('prioritizes an explicit route focus target over the main landmark', () => {
+    render(<FocusHarness />);
+    fireEvent.click(screen.getByRole('button', { name: 'Open assessment' }));
+    expect(screen.getByRole('heading', { name: 'assessment' })).toHaveFocus();
   });
 
   it('restores each curated document identity across browser history', () => {

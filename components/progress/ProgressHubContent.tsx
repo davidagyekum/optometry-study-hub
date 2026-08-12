@@ -170,7 +170,7 @@ export function ProgressHub({
         <button className="back" onClick={() => go('home')}>← Home</button>
         <div>
           <h1>Progress Hub</h1>
-          <p>Current curated practice and reading progress, with previous quiz history kept separately.</p>
+          <p>Reading and course-aligned practice progress, with previous quiz history kept separately.</p>
         </div>
       </section>
       <section className="hub-section">
@@ -181,14 +181,14 @@ export function ProgressHub({
             detail={`${Math.round((totalCompleted / totalSections) * 100) || 0}% complete`}
           />
           <Metric
-            label="Saved curated results"
+            label="Saved practice results"
             value={curatedSavedResults}
-            detail="Current-version practice results on this device"
+            detail="Course-aligned practice results on this device"
           />
           <Metric
-            label="Active curated practice"
+            label="Active practice"
             value={curatedActiveSessions}
-            detail="Autosaved curated sessions"
+            detail="Autosaved course-aligned sessions"
           />
         </div>
         {curatedRecommendationPanel ?? (contributionState.loading ? (
@@ -238,11 +238,11 @@ export function ProgressHub({
                   value={analytics.readingPercentage}
                   label={`${course.title} reading progress`}
                 />
-                <p><strong>Curated modules available:</strong> {enabled.length} of {registered.length}</p>
+                <p><strong>Practice available:</strong> {enabled.length} of {registered.length} modules</p>
                 {registered.length ? (
                   <div className="separate-score-note">
                     <h4>Course-aligned practice</h4>
-                    <p>Quick, Standard, Full and Custom practice stays separate by module.</p>
+                    <p>Each module keeps its own questions and progress.</p>
                   </div>
                 ) : null}
                 <button
@@ -261,7 +261,7 @@ export function ProgressHub({
         <div className="section-heading">
           <div>
             <h2>All modules</h2>
-            <p>Open a module for current curated mastery and reading detail.</p>
+            <p>Open a module for question progress and reading detail.</p>
           </div>
         </div>
         <div className="module-progress-list">
@@ -277,7 +277,7 @@ export function ProgressHub({
                   <h3>{module.title}</h3>
                 </div>
                 <span>{analytics.readingPercentage}% read</span>
-                <span>{curated ? 'Curated practice available' : 'Curated practice unavailable'}</span>
+                <span>{curated ? 'Practice available' : 'Practice unavailable'}</span>
                 <button
                   className="text-button"
                   onClick={() => go('progress', module.id)}
@@ -334,7 +334,7 @@ export function ProgressHub({
         ) : (
           <div className="empty-state">
             <h3>No saved activity yet</h3>
-            <p>Begin curated practice to build your browser-local activity.</p>
+            <p>Begin course-aligned practice to build activity on this device.</p>
             <button
               className="primary"
               onClick={() => go('practice-hub')}

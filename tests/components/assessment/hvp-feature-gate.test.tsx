@@ -31,20 +31,20 @@ describe('HVP curated-practice UI gate', () => {
         module={hvp}
       />,
     );
-    expect(screen.queryByText('Curated slide-aligned practice')).not.toBeInTheDocument();
+    expect(screen.queryByText('Course-aligned practice')).not.toBeInTheDocument();
     expect(screen.queryByRole('button', { name: 'Start 50-question quiz' })).not.toBeInTheDocument();
 
     rerender(<StudyView {...props} curatedExperience={hvpExperience} module={hvp} />);
-    expect(screen.getByText('Curated slide-aligned practice')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: 'Open curated practice' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Course-aligned practice' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Open course-aligned practice' })).toBeInTheDocument();
 
     rerender(<StudyView {...props} curatedExperience={hvpExperience} module={aqueous} />);
-    expect(screen.queryByText('Curated slide-aligned practice')).not.toBeInTheDocument();
+    expect(screen.queryByText('Course-aligned practice')).not.toBeInTheDocument();
   });
 
   it('shows a neutral disabled direct-route screen without answer content', () => {
     render(<HvpPracticeUnavailable go={vi.fn()} />);
-    expect(screen.getByRole('heading', { name: 'Curated practice unavailable' }))
+    expect(screen.getByRole('heading', { name: 'Practice unavailable' }))
       .toBeInTheDocument();
     expect(screen.queryByText(/which statement best defines sensation/i))
       .not.toBeInTheDocument();

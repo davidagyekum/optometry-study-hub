@@ -1,13 +1,33 @@
 'use client';
 
-import { createContext, useCallback, useContext, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  useSyncExternalStore,
+  type ReactNode,
+} from 'react';
 import { moduleMap } from '@/content/legacy/moduleCatalog';
 import { buildClientPath, type ClientRoute } from '@/lib/navigation/clientRoute';
 import { readAnalyticsConsent, writeAnalyticsConsent } from '@/lib/analytics/consent';
 import { ANALYTICS_CONSENT_KEY, type AnalyticsConsent } from '@/lib/analytics/config';
-import { disableGoogleAnalytics, ensureGoogleAnalyticsLoaded, trackPageView, trackStudyModuleOpen } from '@/lib/analytics/googleAnalytics';
+import {
+  disableGoogleAnalytics,
+  ensureGoogleAnalyticsLoaded,
+  trackPageView,
+  trackStudyModuleOpen,
+} from '@/lib/analytics/googleAnalytics';
 
 const AnalyticsPrivacyContext = createContext<(() => void) | undefined>(undefined);
+const AnalyticsConsentContext = createContext<{
+  consent: AnalyticsConsent;
+  chooseConsent: (next: Exclude<AnalyticsConsent, 'unknown'>) => void;
+  openPrivacy: () => void;
+} | undefined>(undefined);
 
 function safeStorage(): Storage | undefined {
   try { return window.localStorage; } catch { return undefined; }
@@ -39,14 +59,46 @@ function analyticsConsentSnapshot(): AnalyticsConsent {
   return readAnalyticsConsent(safeStorage());
 }
 
+export function AnalyticsConsentBar() {
+  const controls = useContext(AnalyticsConsentContext);
+  if (!controls || controls.consent !== 'unknown') return null;
+
+  return (
+    <section className="analytics-consent" aria-labelledby="analytics-consent-title" role="region">
+      <div className="analytics-consent-inner">
+        <div className="analytics-consent-copy">
+          <div className="analytics-consent-heading">
+            <strong id="analytics-consent-title">Help improve this study hub?</strong>
+            <button className="analytics-consent-details" onClick={controls.openPrivacy} type="button">
+              Details
+            </button>
+          </div>
+          <p>With your permission, anonymous Google Analytics records pages visited, approximate location and device type. It never receives your answers, scores or study records.</p>
+        </div>
+        <div aria-label="Analytics consent choices" className="analytics-consent-actions" role="group">
+          <button className="analytics-consent-choice" onClick={() => controls.chooseConsent('denied')} type="button">
+            Decline analytics
+          </button>
+          <button className="analytics-consent-choice" onClick={() => controls.chooseConsent('granted')} type="button">
+            Accept analytics
+          </button>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export function AnalyticsProvider({ route, children }: { route: ClientRoute; children: ReactNode }) {
-  const consent = useSyncExternalStore(subscribeToConsent, analyticsConsentSnapshot, () => 'unknown');
+  const consent: AnalyticsConsent = useSyncExternalStore(
+    subscribeToConsent,
+    analyticsConsentSnapshot,
+    (): AnalyticsConsent => 'unknown',
+  );
   const [privacyOpen, setPrivacyOpen] = useState(false);
   const dialogRef = useRef<HTMLDivElement>(null);
   const returnFocusRef = useRef<HTMLElement | null>(null);
   const lastPageViewRef = useRef('');
   const lastModuleOpenRef = useRef('');
-
 
   useEffect(() => {
     if (consent !== 'granted') return;
@@ -90,43 +142,43 @@ export function AnalyticsProvider({ route, children }: { route: ClientRoute; chi
     return () => document.removeEventListener('keydown', onKeyDown);
   }, [closePrivacy, privacyOpen]);
 
-  const chooseConsent = (next: Exclude<AnalyticsConsent, 'unknown'>) => {
+  const chooseConsent = useCallback((next: Exclude<AnalyticsConsent, 'unknown'>) => {
     writeAnalyticsConsent(next, safeStorage());
     window.dispatchEvent(new Event(CONSENT_CHANGE_EVENT));
     lastPageViewRef.current = '';
     lastModuleOpenRef.current = '';
     if (next === 'granted') ensureGoogleAnalyticsLoaded();
     else disableGoogleAnalytics();
-  };
+  }, []);
+  const consentControls = useMemo(() => ({
+    consent,
+    chooseConsent,
+    openPrivacy,
+  }), [chooseConsent, consent, openPrivacy]);
 
   return (
     <AnalyticsPrivacyContext.Provider value={openPrivacy}>
-      {children}
-      {consent === 'unknown' ? (
-        <section className="analytics-consent" aria-label="Analytics consent" role="region">
-          <div><strong>Help improve this study hub?</strong><p>With your permission, anonymous Google Analytics records pages visited, approximate location and device type. It never receives your answers, scores or study records.</p></div>
-          <div className="analytics-consent-actions">
-            <button className="secondary-button" onClick={() => chooseConsent('denied')} type="button">Decline analytics</button>
-            <button className="text-button" onClick={openPrivacy} type="button">Privacy details</button>
-            <button className="primary-button" onClick={() => chooseConsent('granted')} type="button">Accept analytics</button>
-          </div>
-        </section>
-      ) : null}
-      {privacyOpen ? (
-        <div className="analytics-dialog-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) closePrivacy(); }}>
-          <div aria-describedby="analytics-privacy-description" aria-labelledby="analytics-privacy-title" aria-modal="true" className="analytics-dialog" ref={dialogRef} role="dialog">
-            <button aria-label="Close privacy and analytics" className="dialog-close" onClick={closePrivacy} type="button">×</button>
-            <p className="eyebrow">Your choice</p><h2 id="analytics-privacy-title">Privacy &amp; analytics</h2>
-            <div id="analytics-privacy-description">
-              <p>If you accept, Google Analytics uses a first-party analytics cookie to estimate unique and returning visitors. It receives the page route, course or module identifiers, practice type, question count, approximate country/region/city, device, browser and referral source.</p>
-              <p>It never receives names, email addresses, answers, scores, question IDs, attempt IDs or the study records saved in this browser. Advertising features, Google Signals and advertising personalization are disabled. Google discards IP addresses before logging them.</p>
-              <p>Your choice is stored separately on this device. You can change it below at any time. Declining or revoking analytics does not affect the study site.</p>
+      <AnalyticsConsentContext.Provider value={consentControls}>
+        {children}
+        {privacyOpen ? (
+          <div className="analytics-dialog-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) closePrivacy(); }}>
+            <div aria-describedby="analytics-privacy-description" aria-labelledby="analytics-privacy-title" aria-modal="true" className="analytics-dialog" ref={dialogRef} role="dialog">
+              <button aria-label="Close privacy and analytics" className="dialog-close" onClick={closePrivacy} type="button">Close</button>
+              <h2 id="analytics-privacy-title">Privacy &amp; analytics</h2>
+              <div id="analytics-privacy-description">
+                <p>If you accept, Google Analytics uses a first-party analytics cookie to estimate unique and returning visitors. It receives the page route, course or module identifiers, practice type, question count, approximate country/region/city, device, browser and referral source.</p>
+                <p>It never receives names, email addresses, answers, scores, question IDs, attempt IDs or the study records saved in this browser. Advertising features, Google Signals and advertising personalization are disabled. Google discards IP addresses before logging them.</p>
+                <p>Your choice is stored separately on this device. You can change it below at any time. Declining or revoking analytics does not affect the study site.</p>
+              </div>
+              <p className="analytics-consent-state" role="status">Current choice: {consent === 'granted' ? 'Analytics accepted' : consent === 'denied' ? 'Analytics declined' : 'Not chosen'}</p>
+              <div aria-label="Analytics consent choices" className="analytics-dialog-actions" role="group">
+                <button className="analytics-dialog-choice" onClick={() => chooseConsent('denied')} type="button">{consent === 'granted' ? 'Revoke analytics' : 'Decline analytics'}</button>
+                <button className="analytics-dialog-choice" onClick={() => chooseConsent('granted')} type="button">Accept analytics</button>
+              </div>
             </div>
-            <p className="analytics-consent-state" role="status">Current choice: {consent === 'granted' ? 'Analytics accepted' : consent === 'denied' ? 'Analytics declined' : 'Not chosen'}</p>
-            <div className="analytics-dialog-actions"><button className="secondary-button" onClick={() => chooseConsent('denied')} type="button">{consent === 'granted' ? 'Revoke analytics' : 'Decline analytics'}</button><button className="primary-button" onClick={() => chooseConsent('granted')} type="button">Accept analytics</button></div>
           </div>
-        </div>
-      ) : null}
+        ) : null}
+      </AnalyticsConsentContext.Provider>
     </AnalyticsPrivacyContext.Provider>
   );
 }

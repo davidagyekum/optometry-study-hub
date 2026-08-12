@@ -45,9 +45,9 @@ describe('generic curated Practice Hub discovery', () => {
     })).toBeInTheDocument();
     expect(screen.getByText('Dummy resumable session')).toBeInTheDocument();
     expect(screen.getByRole('heading', {
-      name: 'Curated practice',
+      name: 'Course-aligned practice',
     })).toBeInTheDocument();
-    expect(await screen.findByText('Current question mastery')).toBeInTheDocument();
+    expect(await screen.findByText('Question progress')).toBeInTheDocument();
   });
 
   it('discloses disabled curated data while another experience remains enabled', () => {

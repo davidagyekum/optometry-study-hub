@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import '@testing-library/jest-dom/vitest';
-import { cleanup, render, screen } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { AssessmentPilotResults } from '@/components/assessment/pilot/AssessmentPilotResults';
 import { finalizeGradedAssessmentAttempt } from '@/lib/assessment/grading/finalizeGradedAttempt';
@@ -11,7 +11,7 @@ import { makeAttempt, makeDraftRegistry } from '@/tests/fixtures/session-engine'
 afterEach(cleanup);
 
 describe('AssessmentPilotResults', () => {
-  it('shows manual-required summary, all review cards, explanations and related notes', () => {
+  it('shows manual-required summary and progressively reveals named review links', () => {
     const registry = makeDraftRegistry();
     const attempt = addCorrectResponses(makeAttempt(), registry, true);
     const finalized = finalizeGradedAssessmentAttempt({
@@ -28,10 +28,19 @@ describe('AssessmentPilotResults', () => {
         resultResult={sessionSuccess(finalized.value.result)}
       />,
     );
-    expect(screen.getByRole('heading', { name: 'Manual review required' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'This set shows a strong grasp of the material' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Review the open response' })).toHaveAttribute('href', '#instructional-review');
     expect(screen.getByText(/Automatic subtotal:/i)).toBeInTheDocument();
-    expect(screen.getAllByText(/Question \d/)).toHaveLength(9);
-    expect(screen.getAllByText('Review related notes')).toHaveLength(9);
+    expect(screen.getByText(/open responses are not automatically scored/i)).toBeInTheDocument();
+    const questionSummaries = screen.getAllByText(/Question \d/);
+    expect(questionSummaries).toHaveLength(9);
+    expect(screen.queryByText('Review related notes')).not.toBeInTheDocument();
+    const firstReview = questionSummaries[0].closest('details');
+    if (!firstReview) throw new Error('Expected a question review disclosure.');
+    firstReview.open = true;
+    fireEvent(firstReview, new Event('toggle'));
+    expect(screen.getByRole('link', { name: /Review notes for .+, question 1/i }))
+      .toBeInTheDocument();
   });
 
   it('renders an integrity state for a corrupted grading snapshot', () => {
@@ -56,7 +65,8 @@ describe('AssessmentPilotResults', () => {
         resultResult={sessionSuccess(corrupted)}
       />,
     );
-    expect(screen.getByRole('heading', { name: 'Assessment result integrity check failed' })).toBeInTheDocument();
-    expect(screen.getByText(/No score has been fabricated/i)).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'We cannot safely show feedback for this result' })).toBeInTheDocument();
+    expect(screen.getByText(/no score or recommendation has been substituted/i)).toBeInTheDocument();
+    expect(screen.getByText('Technical details').closest('details')).not.toHaveAttribute('open');
   });
 });

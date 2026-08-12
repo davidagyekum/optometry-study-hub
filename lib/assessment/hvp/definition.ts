@@ -202,9 +202,9 @@ const hvpPracticeDefinitionValue: CuratedPracticeDefinition = {
     writtenQuestionCount: 2,
     customMinimumCount: 5,
     customMaximumCount: 50,
-    landingHeading: 'Curated slide-aligned practice',
+    landingHeading: 'Course-aligned practice',
     landingDescription:
-      'Choose a deterministic session length or target revision using history stored only on this device.',
+      'Choose a session length or focus your revision. Progress stays on this device.',
     fullContractDescription: 'Full practice preserves the exact PR #9 50-question contract.',
     notesLabel: 'Human Visual Perception notes',
     statusComponent: HvpReleaseStatus,

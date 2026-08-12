@@ -61,7 +61,7 @@ describe('Neuro Anatomy course integration UI', () => {
     );
 
     expect(screen.getByRole('heading', {
-      name: 'Curated modules enabled: 4 of 4',
+      name: 'Practice available for 4 of 4',
       level: 2,
     })).toBeInTheDocument();
     expect(screen.getByText(

@@ -37,7 +37,7 @@ describe('reviewed dashboard UI contracts', () => {
         variant="summary"
       />,
     );
-    expect(screen.getByText('Current question mastery')).toBeInTheDocument();
+    expect(screen.getByText('Question progress')).toBeInTheDocument();
     ['Unseen', 'Learning', 'Developing', 'Proficient', 'Mastered'].forEach((label) => {
       expect(screen.getByText(label)).toBeInTheDocument();
     });

@@ -73,7 +73,7 @@ describe('generic curated-practice router', () => {
       <CuratedPracticeRouter {...props()} registry={disabled} />,
     );
     expect(screen.getByRole('heading', {
-      name: 'Curated practice unavailable',
+      name: 'Practice unavailable',
     })).toBeInTheDocument();
     expect(load).not.toHaveBeenCalled();
 
@@ -85,7 +85,7 @@ describe('generic curated-practice router', () => {
       />,
     );
     expect(screen.getByText(
-      'The requested curated-practice experience is unavailable.',
+      'The requested practice experience is unavailable.',
     )).toBeInTheDocument();
     expect(load).not.toHaveBeenCalled();
   });

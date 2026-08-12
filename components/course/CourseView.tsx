@@ -55,9 +55,9 @@ export function CourseView({
           className="privacy-panel course-curated-status"
         >
           <div>
-            <span className="course-code">CURATED PRACTICE</span>
+            <span className="course-code">COURSE-ALIGNED PRACTICE</span>
             <h2>
-              Curated modules enabled: {enabledCurated.length} of{' '}
+              Practice available for {enabledCurated.length} of{' '}
               {registeredCurated.length}
             </h2>
             <p>
@@ -87,8 +87,8 @@ export function CourseView({
                 <div className="progress-row"><div><i style={{ width: `${moduleProgress}%` }} /></div><span>{moduleProgress}%</span></div>
                 {curated ? (
                   <div className="curated-availability">
-                    <strong>Curated practice available</strong>
-                    <span>Quick / Standard / Full / Custom</span>
+                    <strong>Course-aligned practice available</strong>
+                    <span>Choose a session that fits your study time</span>
                   </div>
                 ) : null}
                 <div className="card-actions">

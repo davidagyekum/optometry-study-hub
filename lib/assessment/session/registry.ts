@@ -1,5 +1,6 @@
 import type {
   AssessmentQuestion,
+  LearningObjective,
   QuestionBank,
   ReviewStatus,
 } from '@/lib/assessment/types';
@@ -42,6 +43,7 @@ export interface QuestionRegistry {
   readonly size: number;
   get(questionId: string): AssessmentQuestion | undefined;
   getEntry(questionId: string): QuestionRegistryEntry | undefined;
+  getObjective(objectiveId: string): LearningObjective | undefined;
   lookup(questionId: string): SessionResult<QuestionRegistryEntry>;
   questionIds(): string[];
 }
@@ -50,12 +52,23 @@ class ValidatedQuestionRegistry implements QuestionRegistry {
   readonly size: number;
   private readonly bankIdValues: readonly string[];
   private readonly entries: ReadonlyMap<string, QuestionRegistryEntry>;
+  private readonly objectives: ReadonlyMap<string, LearningObjective>;
 
-  constructor(entries: Map<string, QuestionRegistryEntry>, bankIds: string[]) {
+  constructor(
+    entries: Map<string, QuestionRegistryEntry>,
+    objectives: Map<string, LearningObjective>,
+    bankIds: string[],
+  ) {
     this.entries = new Map(
       [...entries].map(([questionId, entry]) => [
         questionId,
         structuredClone(entry) as QuestionRegistryEntry,
+      ]),
+    );
+    this.objectives = new Map(
+      [...objectives].map(([objectiveId, objective]) => [
+        objectiveId,
+        structuredClone(objective),
       ]),
     );
     this.bankIdValues = [...bankIds];
@@ -74,6 +87,11 @@ class ValidatedQuestionRegistry implements QuestionRegistry {
   getEntry(questionId: string): QuestionRegistryEntry | undefined {
     const entry = this.entries.get(questionId);
     return entry ? structuredClone(entry) : undefined;
+  }
+
+  getObjective(objectiveId: string): LearningObjective | undefined {
+    const objective = this.objectives.get(objectiveId);
+    return objective ? structuredClone(objective) : undefined;
   }
 
   lookup(questionId: string): SessionResult<QuestionRegistryEntry> {
@@ -149,7 +167,11 @@ export function buildQuestionRegistry({
   });
 
   const entries = new Map<string, QuestionRegistryEntry>();
+  const objectives = new Map<string, LearningObjective>();
   parsedBanks.forEach((bank) => {
+    bank.objectives.forEach((objective) => {
+      if (!objectives.has(objective.id)) objectives.set(objective.id, objective);
+    });
     bank.questions.forEach((question) => {
       const existing = entries.get(question.id);
       if (existing) {
@@ -181,5 +203,5 @@ export function buildQuestionRegistry({
 
   return issues.length > 0
     ? sessionFailure(issues)
-    : sessionSuccess(new ValidatedQuestionRegistry(entries, [...bankIds]));
+    : sessionSuccess(new ValidatedQuestionRegistry(entries, objectives, [...bankIds]));
 }

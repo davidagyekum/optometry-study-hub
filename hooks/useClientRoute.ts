@@ -35,8 +35,10 @@ export function useClientRoute() {
     if (focusRevision === 0) return undefined;
     const frame = window.requestAnimationFrame(() => {
       const main = document.getElementById('main-content');
-      main?.focus({ preventScroll: true });
-      main?.scrollIntoView({
+      const routeTarget = document.querySelector<HTMLElement>('[data-route-focus]');
+      const target = routeTarget ?? main;
+      target?.focus({ preventScroll: true });
+      target?.scrollIntoView({
         block: 'start',
         behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
           ? 'auto'

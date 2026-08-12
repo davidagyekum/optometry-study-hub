@@ -3,7 +3,7 @@ import '@testing-library/jest-dom/vitest';
 import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { AnalyticsProvider, useAnalyticsPrivacy } from '@/components/analytics/AnalyticsProvider';
+import { AnalyticsConsentBar, AnalyticsProvider, useAnalyticsPrivacy } from '@/components/analytics/AnalyticsProvider';
 import { ANALYTICS_CONSENT_KEY, GA_SCRIPT_ID } from '@/lib/analytics/config';
 
 function PrivacyButton() {
@@ -25,7 +25,7 @@ afterEach(() => {
 describe('analytics consent interface', () => {
   it('offers equal accept and decline actions without loading GA first', async () => {
     const user = userEvent.setup();
-    render(<AnalyticsProvider route={{ view: 'home', moduleId: '' }}><div>Site</div></AnalyticsProvider>);
+    render(<AnalyticsProvider route={{ view: 'home', moduleId: '' }}><AnalyticsConsentBar /><div>Site</div></AnalyticsProvider>);
     expect(screen.getByRole('button', { name: 'Accept analytics' })).toBeVisible();
     expect(screen.getByRole('button', { name: 'Decline analytics' })).toBeVisible();
     expect(document.getElementById(GA_SCRIPT_ID)).toBeNull();
@@ -36,10 +36,38 @@ describe('analytics consent interface', () => {
 
   it('persists decline without loading the analytics script', async () => {
     const user = userEvent.setup();
-    render(<AnalyticsProvider route={{ view: 'home', moduleId: '' }}><div>Site</div></AnalyticsProvider>);
+    render(<AnalyticsProvider route={{ view: 'home', moduleId: '' }}><AnalyticsConsentBar /><div>Site</div></AnalyticsProvider>);
     await user.click(screen.getByRole('button', { name: 'Decline analytics' }));
     expect(localStorage.getItem(ANALYTICS_CONSENT_KEY)).toBe('denied');
     expect(document.getElementById(GA_SCRIPT_ID)).toBeNull();
+  });
+
+  it('orders Details before equal consent choices and restores its focus after closing', async () => {
+    const user = userEvent.setup();
+    render(<AnalyticsProvider route={{ view: 'home', moduleId: '' }}><AnalyticsConsentBar /></AnalyticsProvider>);
+
+    await user.tab();
+    const details = screen.getByRole('button', { name: 'Details' });
+    expect(details).toHaveFocus();
+    await user.tab();
+    expect(screen.getByRole('button', { name: 'Decline analytics' })).toHaveFocus();
+    await user.tab();
+    expect(screen.getByRole('button', { name: 'Accept analytics' })).toHaveFocus();
+
+    await user.click(details);
+    expect(screen.getByRole('dialog', { name: 'Privacy & analytics' })).toBeVisible();
+    const close = screen.getByRole('button', { name: 'Close privacy and analytics' });
+    expect(close).toHaveFocus();
+    await user.click(close);
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    await waitFor(() => expect(details).toHaveFocus());
+  });
+
+  it.each(['granted', 'denied'] as const)('does not repeat the first-run bar for returning %s consent', (consent) => {
+    localStorage.setItem(ANALYTICS_CONSENT_KEY, consent);
+    render(<AnalyticsProvider route={{ view: 'home', moduleId: '' }}><AnalyticsConsentBar /></AnalyticsProvider>);
+    expect(screen.queryByRole('region', { name: 'Help improve this study hub?' }))
+      .not.toBeInTheDocument();
   });
 
   it('opens from the persistent control, supports Escape and restores focus', async () => {
@@ -52,6 +80,17 @@ describe('analytics consent interface', () => {
     fireEvent.keyDown(document, { key: 'Escape' });
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
     await waitFor(() => expect(trigger).toHaveFocus());
+  });
+
+  it('revokes accepted analytics from privacy settings', async () => {
+    localStorage.setItem(ANALYTICS_CONSENT_KEY, 'granted');
+    const user = userEvent.setup();
+    render(<AnalyticsProvider route={{ view: 'home', moduleId: '' }}><PrivacyButton /></AnalyticsProvider>);
+    await waitFor(() => expect(document.getElementById(GA_SCRIPT_ID)).toBeInstanceOf(HTMLScriptElement));
+    await user.click(screen.getByRole('button', { name: 'Privacy & analytics' }));
+    await user.click(screen.getByRole('button', { name: 'Revoke analytics' }));
+    expect(localStorage.getItem(ANALYTICS_CONSENT_KEY)).toBe('denied');
+    expect(document.getElementById(GA_SCRIPT_ID)).toBeNull();
   });
 
   it('records one page view per distinct routed path after acceptance', async () => {

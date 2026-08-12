@@ -31,12 +31,12 @@ export function TrueFalseRenderer({
   return (
     <fieldset
       aria-describedby={descriptionId}
-      className="assessment-options"
+      className="assessment-fieldset assessment-options"
       disabled={disabled}
     >
       <legend className="sr-only">{question.stem}</legend>
       {[true, false].map((answer) => (
-        <label className="assessment-option" key={String(answer)}>
+        <label className="assessment-choice" key={String(answer)}>
           <input
             checked={selected === answer}
             name={`true-false-${question.id}`}

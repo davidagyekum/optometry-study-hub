@@ -39,7 +39,7 @@ export function PracticeHub({
         <button className="back" onClick={() => go('home')}>← Home</button>
         <div>
           <h1>Practice Hub</h1>
-          <p>Choose course-aligned curated practice or resume saved work. Progress stays on this device.</p>
+          <p>Choose course-aligned practice or resume saved work. Progress stays on this device.</p>
         </div>
       </section>
       {(activeLegacy.length || (curatedEnabled && controlledCount)) ? (
@@ -64,7 +64,7 @@ export function PracticeHub({
       {curatedEnabled && curatedPanel ? (
         <section className="hub-section">
           <div className="section-heading">
-            <div><h2>Curated practice</h2><p>Course-aligned practice, current-version progress and saved sessions.</p></div>
+            <div><h2>Course-aligned practice</h2><p>Choose a module, then pick a session that fits your study time.</p></div>
           </div>
           {curatedPanel}
         </section>

@@ -6,7 +6,8 @@ import { HomeView } from '@/components/home/HomeView';
 import { LegacyArchive } from '@/components/legacy/LegacyArchive';
 import { SiteFooter } from '@/components/layout/SiteFooter';
 import { SiteHeader } from '@/components/layout/SiteHeader';
-import { AnalyticsProvider } from '@/components/analytics/AnalyticsProvider';
+import { AnalyticsConsentBar, AnalyticsProvider } from '@/components/analytics/AnalyticsProvider';
+import { StorageStatusBanner } from '@/components/storage/StorageStatusBanner';
 import { PracticeHub } from '@/components/practice/PracticeHub';
 import { ModuleProgressView } from '@/components/progress/ModuleProgressView';
 import { ProgressHub } from '@/components/progress/ProgressHub';
@@ -41,9 +42,8 @@ import {
   resetAssessmentModule,
   resetCourseStudyData,
 } from '@/lib/storage/assessmentReset';
-import { createEmptyStoreV2 } from '@/lib/storage/migrations';
 import type { StoreV2 } from '@/lib/storage/schemas';
-import { resetAllStudyData } from '@/lib/storage/store';
+import type { StorageDiagnostic } from '@/lib/storage/store';
 
 const CONTROLLED_VIEWS: ClientView[] = ['pilot', 'practice', 'assessment', 'assessment-result'];
 const AssessmentPilotRouter = lazy(() => (
@@ -54,17 +54,29 @@ const AssessmentPilotRouter = lazy(() => (
 function AppFrame({
   children,
   go,
+  retryStorage,
   route,
+  storageDiagnostic,
 }: {
   children: ReactNode;
   go: GoToRoute;
+  retryStorage: () => void;
   route: ClientRoute;
+  storageDiagnostic?: StorageDiagnostic;
 }) {
   return (
     <AnalyticsProvider route={route}>
       <div className="shell">
       <a className="skip-link" href="#main-content">Skip to main content</a>
       <SiteHeader go={go} view={route.view} />
+      <AnalyticsConsentBar />
+      {storageDiagnostic ? (
+        <StorageStatusBanner
+          diagnostic={storageDiagnostic}
+          onManage={() => go('home')}
+          onRetry={retryStorage}
+        />
+      ) : null}
       <main className="app-main" id="main-content" tabIndex={-1}>
         {children}
       </main>
@@ -76,7 +88,13 @@ function AppFrame({
 
 export default function StudyApp() {
   const { route, go } = useClientRoute();
-  const { store, setStore } = useLegacyStore();
+  const {
+    resetStore,
+    retryStorage,
+    setStore,
+    storageDiagnostic,
+    store,
+  } = useLegacyStore();
   const pilotEnabled = isAssessmentPilotEnabled();
   const allCuratedExperiences = curatedExperienceSummaries();
   const curatedExperiences = allCuratedExperiences.filter(
@@ -160,7 +178,7 @@ export default function StudyApp() {
 
   if (route.view === 'course' && !activeCourse) {
     return (
-      <AppFrame go={go} route={route}>
+      <AppFrame go={go} retryStorage={retryStorage} route={route} storageDiagnostic={storageDiagnostic}>
         <div className="empty">
           <h1>Course not found</h1>
           <button onClick={() => go('home')} type="button">Return home</button>
@@ -171,7 +189,7 @@ export default function StudyApp() {
 
   if (route.view === 'not-found') {
     return (
-      <AppFrame go={go} route={route}>
+      <AppFrame go={go} retryStorage={retryStorage} route={route} storageDiagnostic={storageDiagnostic}>
         <div className="empty">
           <h1>Page not found</h1>
           <p>The requested study route does not exist.</p>
@@ -191,7 +209,7 @@ export default function StudyApp() {
     && !['home', 'course'].includes(route.view)
   ) {
     return (
-      <AppFrame go={go} route={route}>
+      <AppFrame go={go} retryStorage={retryStorage} route={route} storageDiagnostic={storageDiagnostic}>
         <div className="empty">
           <h1>Module not found</h1>
           <button onClick={() => go('home')} type="button">Return home</button>
@@ -201,15 +219,14 @@ export default function StudyApp() {
   }
 
   return (
-    <AppFrame go={go} route={route}>
+    <AppFrame go={go} retryStorage={retryStorage} route={route} storageDiagnostic={storageDiagnostic}>
       {route.view === 'home' ? (
         <HomeView
           store={store}
           go={go}
           resetAll={() => {
             if (window.confirm('Reset all reading progress, legacy quiz data, controlled practice, written responses and question history on this device?')) {
-              resetAllStudyData();
-              setStore(createEmptyStoreV2());
+              resetStore();
             }
           }}
         />

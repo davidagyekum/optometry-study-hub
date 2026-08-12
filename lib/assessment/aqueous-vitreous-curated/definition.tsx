@@ -206,9 +206,9 @@ const aqueousVitreousCuratedPracticeDefinitionValue: CuratedPracticeDefinition =
     writtenQuestionCount: 2,
     customMinimumCount: 5,
     customMaximumCount: 50,
-    landingHeading: 'Curated slide-aligned practice',
+    landingHeading: 'Course-aligned practice',
     landingDescription:
-      'Build deterministic Aqueous and Vitreous sessions from 80 slide-aligned draft questions; history remains on this device.',
+      'Practise Aqueous and Vitreous with 80 draft questions from the supplied course materials. Progress stays on this device.',
     fullContractDescription:
       'Full practice uses 50 questions with exact section, format and difficulty quotas, a bounded higher-order range, full objective coverage and the family limit.',
     notesLabel: 'Aqueous Humour and Vitreous Body notes',

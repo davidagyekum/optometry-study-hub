@@ -74,7 +74,7 @@ describe('HvpPracticeResults navigation', () => {
       />,
     );
 
-    fireEvent.click(screen.getByRole('button', { name: '← Back to curated practice' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Back to practice' }));
     expect(go).toHaveBeenCalledWith('practice', HVP_CURATED_PRACTICE_ID);
   });
 
@@ -93,7 +93,7 @@ describe('HvpPracticeResults navigation', () => {
       />,
     );
 
-    fireEvent.click(screen.getByRole('button', { name: 'Return to curated practice' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Return to practice' }));
     expect(go).toHaveBeenCalledWith('practice', HVP_CURATED_PRACTICE_ID);
   });
 });

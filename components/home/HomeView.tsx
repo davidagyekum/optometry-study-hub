@@ -67,7 +67,7 @@ export function HomeView({
                 <div className="progress-row"><div><i style={{ width: `${progress}%` }} /></div><span>{progress}%</span></div>
                 <div className="curated-availability">
                   <strong>Course-aligned practice</strong>
-                  <span>Quick / Standard / Full / Custom</span>
+                  <span>Choose a session that fits your study time</span>
                 </div>
                 <button className="primary full" onClick={() => go('course', course.id)}>Open course</button>
               </div>

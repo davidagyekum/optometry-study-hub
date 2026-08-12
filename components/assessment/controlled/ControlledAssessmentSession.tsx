@@ -196,6 +196,7 @@ export function ControlledAssessmentSession({
   const answered = states.filter((state) => state === 'answered').length;
   const inProgress = states.filter((state) => state === 'in_progress').length;
   const unanswered = states.filter((state) => state === 'unanswered').length;
+  const finalQuestion = attempt.currentIndex === attempt.orderedQuestionIds.length - 1;
   const hasOpenResponse = attempt.orderedQuestionIds.some((id) => (
     registry.get(id)?.format === 'open_response'
     && attempt.responses[id]?.format === 'open_response'
@@ -263,8 +264,10 @@ export function ControlledAssessmentSession({
         />
         <section className="pilot-question-card">
           <div className="pilot-question-meta">
-            <span>Question {attempt.currentIndex + 1} of {attempt.orderedQuestionIds.length}</span>
-            <span>{formatLabel(question.format)}</span>
+            <div className="pilot-question-position">
+              <span>Question {attempt.currentIndex + 1} of {attempt.orderedQuestionIds.length}</span>
+              <span>{formatLabel(question.format)}</span>
+            </div>
             <button
               className={attempt.flags.includes(questionId) ? 'flag active' : 'flag'}
               onClick={() => captureAttemptAction(onToggleFlag(attempt, questionId))}
@@ -273,11 +276,7 @@ export function ControlledAssessmentSession({
               {attempt.flags.includes(questionId) ? 'Unflag question' : 'Flag question'}
             </button>
           </div>
-          <h1 ref={headingRef} tabIndex={-1}>{question.stem}</h1>
-          <details className="pilot-metadata">
-            <summary>Question metadata</summary>
-            <p>Bloom level: {question.bloomLevel}. Difficulty: {question.difficulty}.</p>
-          </details>
+          <h1 data-route-focus ref={headingRef} tabIndex={-1}>{question.stem}</h1>
           <AssessmentQuestionRenderer
             descriptionId={describedBy}
             draft={attempt.draftResponses?.[questionId]}
@@ -293,6 +292,10 @@ export function ControlledAssessmentSession({
             question={question}
             response={attempt.responses[questionId]}
           />
+          <details className="pilot-metadata">
+            <summary>Question metadata</summary>
+            <p>Bloom level: {question.bloomLevel}. Difficulty: {question.difficulty}.</p>
+          </details>
           <p className="sr-only" id={`${question.id}-pilot-context`}>
             {experience.contextDescription}
           </p>
@@ -306,41 +309,43 @@ export function ControlledAssessmentSession({
             </p>
           ) : null}
           <div className="pilot-question-actions">
-            <button
-              className="secondary"
-              disabled={attempt.currentIndex === 0}
-              onClick={() => captureAttemptAction(
-                onMove(attempt, attempt.currentIndex - 1),
-                true,
-              )}
-              type="button"
-            >
-              Previous
-            </button>
-            {attempt.currentIndex < attempt.orderedQuestionIds.length - 1 ? (
+            <div className="pilot-progression-actions">
               <button
                 className="secondary"
+                disabled={attempt.currentIndex === 0}
                 onClick={() => captureAttemptAction(
-                  onMove(attempt, attempt.currentIndex + 1),
+                  onMove(attempt, attempt.currentIndex - 1),
                   true,
                 )}
                 type="button"
               >
-                Next
+                Previous
               </button>
-            ) : (
-              <button
-                className="primary coral pilot-submit-button"
-                onClick={() => {
-                  setControllerIssues([]);
-                  setReviewingSubmission(true);
-                }}
-                ref={submitButtonRef}
-                type="button"
-              >
-                Review &amp; submit
-              </button>
-            )}
+              {!finalQuestion ? (
+                <button
+                  className="primary pilot-next-button"
+                  onClick={() => captureAttemptAction(
+                    onMove(attempt, attempt.currentIndex + 1),
+                    true,
+                  )}
+                  type="button"
+                >
+                  Next
+                </button>
+              ) : (
+                <button
+                  className="primary coral pilot-submit-button"
+                  onClick={() => {
+                    setControllerIssues([]);
+                    setReviewingSubmission(true);
+                  }}
+                  ref={submitButtonRef}
+                  type="button"
+                >
+                  Review &amp; submit
+                </button>
+              )}
+            </div>
             <button
               className="text-button"
               onClick={() => go(experience.landingView, experience.landingResourceId)}
@@ -348,19 +353,6 @@ export function ControlledAssessmentSession({
             >
               Save and exit
             </button>
-            {attempt.currentIndex < attempt.orderedQuestionIds.length - 1 ? (
-              <button
-                className="primary coral pilot-submit-button"
-                onClick={() => {
-                  setControllerIssues([]);
-                  setReviewingSubmission(true);
-                }}
-                ref={submitButtonRef}
-                type="button"
-              >
-                Review &amp; submit
-              </button>
-            ) : null}
           </div>
           {reviewingSubmission ? (
             <SubmissionSummary

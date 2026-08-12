@@ -65,16 +65,36 @@ function renderSession(overrides: Partial<React.ComponentProps<typeof Assessment
 }
 
 describe('AssessmentPilotSession', () => {
-  it('shows navigation, flags, save/exit and submission counts', () => {
+  it('keeps first-question navigation focused on primary progression', () => {
     matchMedia(false);
     const { props } = renderSession();
     expect(screen.getByRole('button', { name: /Question 2, unanswered/i })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Previous' })).toBeDisabled();
+    expect(screen.getByRole('button', { name: 'Next' })).toHaveClass('primary');
+    expect(screen.queryByRole('button', { name: 'Review & submit' })).not.toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: /Flag question|Unflag question/ }));
     expect(props.onToggleFlag).toHaveBeenCalled();
     fireEvent.click(screen.getByRole('button', { name: 'Save and exit' }));
     expect(props.go).toHaveBeenCalledWith('pilot', 'aqueous-vitreous');
-    fireEvent.click(screen.getByRole('button', { name: 'Review & submit' }));
-    expect(screen.getByText(/Incomplete drafts will be treated as unanswered/i)).toBeInTheDocument();
+  });
+
+  it('keeps middle-question submission out of the progression controls', () => {
+    matchMedia(false);
+    const { attempt } = pilotFixture();
+    const middleAttempt = {
+      ...attempt,
+      currentIndex: Math.floor(attempt.orderedQuestionIds.length / 2),
+    };
+    renderSession({
+      attemptSelection: {
+        candidates: [middleAttempt],
+        compatibleAttempt: middleAttempt,
+        issues: [],
+      },
+    });
+    expect(screen.getByRole('button', { name: 'Previous' })).toHaveClass('secondary');
+    expect(screen.getByRole('button', { name: 'Next' })).toHaveClass('primary');
+    expect(screen.queryByRole('button', { name: 'Review & submit' })).not.toBeInTheDocument();
   });
 
   it('keeps a final answer in the immediate submission review and shows a clear final action', () => {
@@ -140,7 +160,18 @@ describe('AssessmentPilotSession', () => {
   it('focuses submission review, supports keyboard activation, and restores Submit focus', async () => {
     matchMedia(false);
     const user = userEvent.setup();
-    renderSession();
+    const { attempt } = pilotFixture();
+    const finalAttempt = {
+      ...attempt,
+      currentIndex: attempt.orderedQuestionIds.length - 1,
+    };
+    renderSession({
+      attemptSelection: {
+        candidates: [finalAttempt],
+        compatibleAttempt: finalAttempt,
+        issues: [],
+      },
+    });
     const submit = screen.getByRole('button', { name: 'Review & submit' });
     submit.focus();
     await user.keyboard('{Enter}');
@@ -165,13 +196,36 @@ describe('AssessmentPilotSession', () => {
   it('shows submission failures in a controller alert and preserves the session', async () => {
     matchMedia(false);
     const failure = sessionFailure(sessionIssue('INVALID_STORE', 'Storage refused the update.'));
-    renderSession({ onSubmit: vi.fn(() => failure) });
+    const { attempt } = pilotFixture();
+    const finalAttempt = {
+      ...attempt,
+      currentIndex: attempt.orderedQuestionIds.length - 1,
+    };
+    renderSession({
+      attemptSelection: {
+        candidates: [finalAttempt],
+        compatibleAttempt: finalAttempt,
+        issues: [],
+      },
+      onSubmit: vi.fn(() => failure),
+    });
     fireEvent.click(screen.getByRole('button', { name: 'Review & submit' }));
     fireEvent.click(screen.getByRole('button', { name: 'Submit pilot' }));
     const alert = screen.getByRole('alert');
     expect(alert).toHaveTextContent('Storage refused the update.');
     expect(alert).toHaveTextContent('INVALID_STORE');
     expect(screen.getByRole('heading', { name: 'Review before submission' })).toBeInTheDocument();
+  });
+
+  it('collapses direct question navigation at phone and zoom-equivalent widths', async () => {
+    matchMedia(true);
+    renderSession();
+    const summary = screen.getByText('Jump to another question').closest('summary');
+    expect(summary).toBeInTheDocument();
+    await waitFor(() => expect(summary?.closest('details')).not.toHaveAttribute('open'));
+    fireEvent.click(summary!);
+    expect(summary?.closest('details')).toHaveAttribute('open');
+    expect(screen.getByRole('button', { name: /Question 2, unanswered/i })).toBeInTheDocument();
   });
 
   it('uses the configured experience name in shared recovery navigation', () => {

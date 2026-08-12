@@ -184,7 +184,7 @@ export const hvpCuratedSummary: CuratedExperienceSummary = deepFreeze({
   courseId: HVP_CURATED_COURSE_ID,
   moduleId: HVP_CURATED_MODULE_ID,
   title: 'Human Visual Perception curated practice',
-  shortTitle: 'HVP curated practice',
+  shortTitle: 'Human Visual Perception',
   courseCode: 'OPT 374',
   routeSegment: HVP_CURATED_PRACTICE_ID,
   blueprintIds: [HVP_CURATED_BLUEPRINT_ID, HVP_WRITTEN_BLUEPRINT_ID],
@@ -192,7 +192,7 @@ export const hvpCuratedSummary: CuratedExperienceSummary = deepFreeze({
   enabled: false,
   supportsAutomaticPractice: true,
   supportsWrittenPractice: true,
-  studyEntryTitle: 'Curated slide-aligned practice',
+  studyEntryTitle: 'Course-aligned practice',
   studyEntryDescription:
     'Build a 50-question mixed-format practice set from 120 questions aligned with the supplied OPT 374 slides..',
   documentTitles: {
@@ -216,7 +216,7 @@ export const tissueCuratedSummary: CuratedExperienceSummary = deepFreeze({
   courseId: TISSUE_CURATED_COURSE_ID,
   moduleId: TISSUE_CURATED_MODULE_ID,
   title: 'OPT 376 Tissue Foundations curated practice',
-  shortTitle: 'Tissue curated practice',
+  shortTitle: 'Tissue Foundations',
   courseCode: 'OPT 376',
   routeSegment: TISSUE_CURATED_ROUTE_ID,
   blueprintIds: [
@@ -227,7 +227,7 @@ export const tissueCuratedSummary: CuratedExperienceSummary = deepFreeze({
   enabled: false,
   supportsAutomaticPractice: true,
   supportsWrittenPractice: true,
-  studyEntryTitle: 'Curated slide-aligned practice',
+  studyEntryTitle: 'Course-aligned practice',
   studyEntryDescription:
     'Build mixed-format practice from 80 Tissue Foundations questions.',
   documentTitles: {
@@ -251,7 +251,7 @@ export const ocularAdnexaCuratedSummary: CuratedExperienceSummary = deepFreeze({
   courseId: OCULAR_ADNEXA_COURSE_ID,
   moduleId: OCULAR_ADNEXA_MODULE_ID,
   title: 'OPT 376 Ocular Adnexa curated practice',
-  shortTitle: 'Ocular Adnexa curated practice',
+  shortTitle: 'Ocular Adnexa',
   courseCode: 'OPT 376',
   routeSegment: OCULAR_ADNEXA_ROUTE_ID,
   blueprintIds: [
@@ -262,7 +262,7 @@ export const ocularAdnexaCuratedSummary: CuratedExperienceSummary = deepFreeze({
   enabled: false,
   supportsAutomaticPractice: true,
   supportsWrittenPractice: true,
-  studyEntryTitle: 'Curated slide-aligned practice',
+  studyEntryTitle: 'Course-aligned practice',
   studyEntryDescription:
     'Build mixed-format practice from 80 Ocular Adnexa and Lacrimal Apparatus questions.',
   documentTitles: {
@@ -285,7 +285,7 @@ export const aqueousVitreousCuratedSummary: CuratedExperienceSummary = deepFreez
   courseId: AQUEOUS_VITREOUS_CURATED_COURSE_ID,
   moduleId: AQUEOUS_VITREOUS_CURATED_MODULE_ID,
   title: 'OPT 376 Aqueous and Vitreous curated practice',
-  shortTitle: 'Aqueous and Vitreous curated practice',
+  shortTitle: 'Aqueous and Vitreous',
   courseCode: 'OPT 376',
   routeSegment: AQUEOUS_VITREOUS_CURATED_ROUTE_ID,
   blueprintIds: [
@@ -296,7 +296,7 @@ export const aqueousVitreousCuratedSummary: CuratedExperienceSummary = deepFreez
   enabled: false,
   supportsAutomaticPractice: true,
   supportsWrittenPractice: true,
-  studyEntryTitle: 'Curated slide-aligned practice',
+  studyEntryTitle: 'Course-aligned practice',
   studyEntryDescription:
     'Build mixed-format practice from 80 Aqueous Humour and Vitreous Body questions.',
   documentTitles: {
@@ -319,7 +319,7 @@ export const bloodSupplyCuratedSummary: CuratedExperienceSummary = deepFreeze({
   courseId: BLOOD_SUPPLY_COURSE_ID,
   moduleId: BLOOD_SUPPLY_MODULE_ID,
   title: 'OPT 376 Blood Supply curated practice',
-  shortTitle: 'Blood Supply curated practice',
+  shortTitle: 'Blood Supply',
   courseCode: 'OPT 376',
   routeSegment: BLOOD_SUPPLY_ROUTE_ID,
   blueprintIds: [
@@ -330,7 +330,7 @@ export const bloodSupplyCuratedSummary: CuratedExperienceSummary = deepFreeze({
   enabled: false,
   supportsAutomaticPractice: true,
   supportsWrittenPractice: true,
-  studyEntryTitle: 'Curated slide-aligned practice',
+  studyEntryTitle: 'Course-aligned practice',
   studyEntryDescription:
     'Build mixed-format practice from 80 Blood Supply to the Eye questions.',
   documentTitles: {
@@ -366,7 +366,7 @@ export const environmentalVisionCuratedSummary: CuratedExperienceSummary =
     enabled: false,
     supportsAutomaticPractice: true,
     supportsWrittenPractice: true,
-    studyEntryTitle: 'Curated slide-aligned practice',
+    studyEntryTitle: 'Course-aligned practice',
     studyEntryDescription:
       'Build mixed-format practice from 80 Environmental Vision questions.',
     documentTitles: {
@@ -402,7 +402,7 @@ export const autonomicPharmacologyCuratedSummary: CuratedExperienceSummary =
     enabled: false,
     supportsAutomaticPractice: true,
     supportsWrittenPractice: true,
-    studyEntryTitle: 'Curated slide-aligned practice',
+    studyEntryTitle: 'Course-aligned practice',
     studyEntryDescription:
       'Build mixed-format practice from 80 Autonomic Pharmacology questions.',
     documentTitles: {
@@ -437,7 +437,7 @@ export const systemicPathologyCuratedSummary: CuratedExperienceSummary =
     enabled: false,
     supportsAutomaticPractice: true,
     supportsWrittenPractice: true,
-    studyEntryTitle: 'Curated slide-aligned practice',
+    studyEntryTitle: 'Course-aligned practice',
     studyEntryDescription:
       'Build mixed-format practice from 80 questions aligned to the five current Systemic Pathology decks.',
     documentTitles: {

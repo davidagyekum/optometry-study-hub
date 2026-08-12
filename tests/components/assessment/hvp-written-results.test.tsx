@@ -42,11 +42,15 @@ describe('Written Practice result UI', () => {
     });
     if (!finalized.ok) throw new Error('finalize');
     render(<HvpPracticeResults go={vi.fn()} registry={built.value} resultResult={{ ok: true, value: finalized.value.result }} />);
-    expect(screen.getByRole('heading', { name: 'Written practice review' })).toBeInTheDocument();
-    expect(screen.getByText('Manual review required')).toBeInTheDocument();
+    expect(screen.getByRole('heading', {
+      name: answerCount > 0
+        ? 'Your written responses are ready for self-review'
+        : 'There is no written response to review yet',
+    })).toBeInTheDocument();
+    expect(screen.getAllByText(/Written answers are not automatically scored/i).length).toBeGreaterThan(0);
     expect(screen.queryByText('Curated practice result')).not.toBeInTheDocument();
     expect(screen.queryByText(/\d+\s*\/\s*\d+/)).not.toBeInTheDocument();
     expect(screen.getAllByText('Not scored')).toHaveLength(2);
-    expect(screen.queryByRole('heading', { name: 'Practice-set breakdown' })).not.toBeInTheDocument();
+    expect(screen.getByText('Practice and result details').closest('details')).not.toHaveAttribute('open');
   });
 });

@@ -439,7 +439,7 @@ export function createCoursePracticeExperience({
       customMaximumCount: 50,
       landingHeading: 'Course-aligned practice',
       landingDescription:
-        `Build deterministic mixed-format practice from 80 ${courseLabel} draft questions; history remains on this device.`,
+        `Practise ${courseLabel} with 80 draft questions from the supplied course materials. Progress stays on this device.`,
       fullContractDescription,
       notesLabel: config.shortTitle + ' notes',
       statusComponent: Status,

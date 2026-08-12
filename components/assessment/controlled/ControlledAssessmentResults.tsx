@@ -1,5 +1,6 @@
 import { GradeSummary } from '@/components/assessment/review/GradeSummary';
 import { QuestionReviewCard } from '@/components/assessment/review/QuestionReviewCard';
+import { ResultRecoverySummary } from '@/components/assessment/review/ResultRecoverySummary';
 import type { ReactNode } from 'react';
 import type { GoToRoute } from '@/hooks/useClientRoute';
 import type { ClientView } from '@/lib/navigation/clientRoute';
@@ -15,6 +16,7 @@ type ControlledAssessmentResultExperience = {
   landingResourceId: string;
   experienceName: string;
   resultTitle: string;
+  topicLabels?: Readonly<Record<string, string>>;
 };
 
 export type ControlledAssessmentResultsProps = {
@@ -35,13 +37,15 @@ function ResultIntegrityError({
 }) {
   return (
     <div className="pilot-page">
-      {experience.warning}
       <section className="pilot-recovery">
-        <h1>Assessment result integrity check failed</h1>
+        <h1>We cannot safely show feedback for this result</h1>
         <p>
-          This saved result cannot be displayed as trusted feedback. No score
-          has been fabricated or substituted.
+          The saved result did not pass its integrity or compatibility checks,
+          so no score or recommendation has been substituted.
         </p>
+        <button className="primary" onClick={() => go(experience.landingView, experience.landingResourceId)} type="button">
+          Return to {experience.experienceName}
+        </button>
         <details>
           <summary>Technical details</summary>
           <ul>{issues.map((issue) => (
@@ -50,10 +54,8 @@ function ResultIntegrityError({
             </li>
           ))}</ul>
         </details>
-        <button className="secondary" onClick={() => go(experience.landingView, experience.landingResourceId)} type="button">
-          Return to {experience.experienceName}
-        </button>
       </section>
+      {experience.warning}
     </div>
   );
 }
@@ -73,33 +75,73 @@ export function ControlledAssessmentResults({
     return <ResultIntegrityError go={go} issues={graded.issues} experience={experience} />;
   }
 
-  const questionMap = new Map(registry.questionIds().map((id) => [id, registry.get(id)]));
+  const questions = result.orderedQuestionIds.flatMap((questionId) => {
+    const question = registry.get(questionId);
+    return question ? [question] : [];
+  });
+  const hasQuestionsToReview = graded.value.incorrectCount
+    + graded.value.partialCount
+    + graded.value.unansweredCount
+    + graded.value.manualRequiredCount > 0;
+  const topicLabels = {
+    ...Object.fromEntries(questions.map((question) => [
+      question.objectiveId,
+      registry.getObjective(question.objectiveId)?.statement,
+    ]).filter((entry): entry is [string, string] => Boolean(entry[1]))),
+    ...experience.topicLabels,
+  };
   return (
     <div className="pilot-results-page">
       <button className="back" onClick={() => go(experience.landingView, experience.landingResourceId)} type="button">
-        ← Back to {experience.experienceName}
+        Back to {experience.experienceName}
       </button>
+      <ResultRecoverySummary
+        action={(label) => hasQuestionsToReview ? (
+          <a className="primary result-primary-action" href="#instructional-review">{label}</a>
+        ) : (
+          <button className="primary result-primary-action" onClick={() => go(experience.landingView, experience.landingResourceId)} type="button">
+            {label}
+          </button>
+        )}
+        questions={questions}
+        report={graded.value}
+        topicLabels={topicLabels}
+      />
       {experience.warning}
       <GradeSummary report={graded.value} title={experience.resultTitle} />
-      <section className="pilot-review-section">
-        <h2>Instructional review</h2>
-        <p>Questions are shown in the exact order used for this attempt.</p>
+      <section className="pilot-review-section" id="instructional-review" tabIndex={-1}>
+        <h2>Review each question</h2>
+        <p>Open a question to compare your response with the expected answer and related notes.</p>
         <div className="pilot-review-list">
-          {result.orderedQuestionIds.map((questionId, index) => {
-            const question = questionMap.get(questionId);
-            const grade = graded.value.questionGrades[questionId];
-            return question && grade ? (
+          {questions.map((question, index) => {
+            const grade = graded.value.questionGrades[question.id];
+            return grade ? (
               <QuestionReviewCard
                 grade={grade}
                 index={index}
-                key={questionId}
+                key={question.id}
                 question={question}
-                response={result.responses[questionId]}
+                response={result.responses[question.id]}
+                topicLabel={topicLabels[question.objectiveId]
+                  ?? topicLabels[question.sectionId]}
               />
             ) : null;
           })}
         </div>
       </section>
+      <details className="result-details">
+        <summary>Result compatibility and integrity</summary>
+        <div className="result-details-body result-technical-details">
+          <p>
+            The saved question order, question versions, responses, grading policy,
+            and score snapshot passed deterministic regrading checks.
+          </p>
+          <dl>
+            <div><dt>Blueprint identity</dt><dd><code>{result.blueprintId ?? 'compatible legacy result'}</code></dd></div>
+            <div><dt>Grading policy</dt><dd><code>{result.gradingPolicy ? `${result.gradingPolicy.id} v${result.gradingPolicy.version}` : 'stored legacy policy'}</code></dd></div>
+          </dl>
+        </div>
+      </details>
     </div>
   );
 }

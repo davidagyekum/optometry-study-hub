@@ -1,5 +1,6 @@
 import { GradeSummary } from '@/components/assessment/review/GradeSummary';
 import { QuestionReviewCard } from '@/components/assessment/review/QuestionReviewCard';
+import { ResultRecoverySummary } from '@/components/assessment/review/ResultRecoverySummary';
 import type { CuratedPracticeDefinition } from '@/lib/assessment/curated/definition';
 import { gradeAssessmentResult } from '@/lib/assessment/grading/gradeResult';
 import type { GradingIssue } from '@/lib/assessment/grading/types';
@@ -7,6 +8,15 @@ import type { QuestionRegistry } from '@/lib/assessment/session/registry';
 import type { SessionIssue, SessionResult } from '@/lib/assessment/session/types';
 import type { GoToRoute } from '@/hooks/useClientRoute';
 import type { AssessmentResultSnapshot } from '@/lib/storage/schemas';
+
+const STRATEGY_LABELS: Readonly<Record<string, string>> = {
+  mixed: 'Mixed questions',
+  unseen: 'Questions not seen before',
+  'retry-missed': 'Previously missed questions',
+  'weak-topics': 'Topics needing more practice',
+  challenge: 'More challenging questions',
+  custom: 'Custom selection',
+};
 
 function IntegrityError({
   definition,
@@ -20,10 +30,15 @@ function IntegrityError({
   const Status = definition.learner.statusComponent;
   return (
     <div className="pilot-page">
-      <Status />
       <section className="pilot-recovery">
-        <h1>Practice result integrity check failed</h1>
-        <p>This result cannot be displayed as trusted feedback.</p>
+        <h1>We cannot safely show feedback for this result</h1>
+        <p>
+          The saved result did not pass its integrity or compatibility checks,
+          so no score or recommendation has been substituted.
+        </p>
+        <button className="primary" onClick={() => go('practice', definition.summary.routeSegment)} type="button">
+          Return to practice
+        </button>
         <details>
           <summary>Technical details</summary>
           <ul>{issues.map((issue) => (
@@ -32,10 +47,8 @@ function IntegrityError({
             </li>
           ))}</ul>
         </details>
-        <button className="secondary" onClick={() => go('practice', definition.summary.routeSegment)} type="button">
-          Return to curated practice
-        </button>
       </section>
+      <Status />
     </div>
   );
 }
@@ -86,77 +99,117 @@ export function CuratedPracticeResults({
   const formats = summarize((question) => question.format);
   const selection = result.practiceSelection;
   const written = result.blueprintId === definition.writtenBlueprintId;
+  const topicLabels = Object.fromEntries(questions.map((question) => [
+    question.objectiveId,
+    registry.getObjective(question.objectiveId)?.statement,
+  ]).filter((entry): entry is [string, string] => Boolean(entry[1])));
+  const hasQuestionsToReview = written
+    || graded.value.incorrectCount + graded.value.partialCount + graded.value.unansweredCount > 0;
+  const labelFor = (id: string | undefined, fallback: string) => (
+    (id && definition.learner.labels[id]) || fallback
+  );
+  const labelList = (ids: readonly string[], fallback: string) => {
+    const labels = ids.flatMap((id) => definition.learner.labels[id] ? [definition.learner.labels[id]] : []);
+    return labels.length ? labels.join(', ') : fallback;
+  };
 
   return (
     <div className="pilot-results-page">
       <button className="back" onClick={() => go('practice', definition.summary.routeSegment)} type="button">
-        ← Back to curated practice
+        Back to practice
       </button>
+      <ResultRecoverySummary
+        action={(label) => hasQuestionsToReview ? (
+          <a className="primary result-primary-action" href="#instructional-review">{label}</a>
+        ) : (
+          <button className="primary result-primary-action" onClick={() => go('practice', definition.summary.routeSegment)} type="button">
+            {label}
+          </button>
+        )}
+        questions={questions}
+        report={graded.value}
+        topicLabels={{ ...definition.learner.labels, ...topicLabels }}
+        written={written}
+      />
       <Status />
-      {written ? (
-        <section className="pilot-grade-summary" aria-labelledby="written-review-title">
-          <h1 id="written-review-title">Written practice review</h1>
-          <p>Manual review required</p>
-          <dl className="pilot-facts">
-            <div><dt>Answered for review</dt><dd>{graded.value.manualRequiredCount}</dd></div>
-            <div><dt>Unanswered</dt><dd>{graded.value.unansweredCount}</dd></div>
-          </dl>
-        </section>
-      ) : <GradeSummary report={graded.value} title="Curated practice result" />}
-      <section className="pilot-review-section" aria-labelledby="practice-context">
-        <h2 id="practice-context">Practice context</h2>
-        <dl className="pilot-facts">
-          <div><dt>Profile</dt><dd>{selection?.profileId ?? 'full'}</dd></div>
-          <div><dt>Strategy</dt><dd>{selection?.strategy ?? 'mixed'}</dd></div>
-          <div><dt>Questions</dt><dd>{result.orderedQuestionIds.length}</dd></div>
-          <div><dt>Storage</dt><dd>Device only</dd></div>
-        </dl>
-        {selection?.profileId === 'custom' ? (
-          <p>
-            Sections: {selection.sectionIds.join(', ')}. Formats: {selection.formats.join(', ')}.
-            Difficulties: {selection.difficulties.join(', ')}.
-          </p>
-        ) : null}
-        {written ? (
-          <p>
-            These responses are self-study work. No percentage or objective
-            correctness claim has been fabricated; use the rubric below.
-          </p>
-        ) : null}
-      </section>
-      {!written ? (
-        <section className="pilot-review-section" aria-labelledby="practice-breakdown">
-          <h2 id="practice-breakdown">Practice-set breakdown</h2>
-          <div className="pilot-facts">
-            {Object.entries(sections).map(([section, summary]) => (
-              <div key={section}><strong>{section}</strong><span>{summary.score} / {summary.maxScore}</span></div>
-            ))}
-            {Object.entries(formats).map(([format, summary]) => (
-              <div key={format}><strong>{format.replaceAll('_', ' ')}</strong><span>{summary.score} / {summary.maxScore}</span></div>
-            ))}
-          </div>
-          <p>This result does not affect legacy Latest or Best scores.</p>
-        </section>
-      ) : null}
-      <section className="pilot-review-section">
-        <h2>Instructional review</h2>
-        <p>Questions are shown in their exact stored order.</p>
+      <GradeSummary manualOnly={written} report={graded.value} title="This practice result" />
+
+      <section className="pilot-review-section" id="instructional-review" tabIndex={-1}>
+        <h2>{written ? 'Review your responses' : 'Review each question'}</h2>
+        <p>
+          {written
+            ? 'Use the rubric and sample answer for each response. No automatic mark has been assigned.'
+            : 'Open a question to compare your response with the expected answer and related notes.'}
+        </p>
         <div className="pilot-review-list">
           {questions.map((question, index) => {
             const grade = graded.value.questionGrades[question.id];
             return grade ? (
               <QuestionReviewCard
+                formatLabel={labelFor(question.format, 'Practice question')}
                 grade={grade}
                 hideScore={written}
                 index={index}
                 key={question.id}
                 question={question}
                 response={result.responses[question.id]}
+                topicLabel={topicLabels[question.objectiveId]
+                  ?? definition.learner.labels[question.sectionId]}
               />
             ) : null;
           })}
         </div>
       </section>
+
+      <details className="result-details">
+        <summary>Practice and result details</summary>
+        <div className="result-details-body">
+          <dl className="pilot-facts">
+            <div><dt>Practice type</dt><dd>{labelFor(selection?.profileId, written ? 'Written practice' : 'Saved practice')}</dd></div>
+            <div><dt>Question mix</dt><dd>{STRATEGY_LABELS[selection?.strategy ?? 'mixed'] ?? 'Saved question mix'}</dd></div>
+            <div><dt>Questions</dt><dd>{result.orderedQuestionIds.length}</dd></div>
+            <div><dt>Storage</dt><dd>On this device</dd></div>
+          </dl>
+          {selection?.profileId === 'custom' ? (
+            <p>
+              <strong>Saved filters:</strong>{' '}
+              {labelList(selection.sectionIds, 'saved sections')};{' '}
+              {labelList(selection.formats, 'saved question formats')};{' '}
+              {labelList(selection.difficulties, 'saved difficulty levels')}.
+            </p>
+          ) : null}
+          {!written ? (
+            <div className="result-breakdown">
+              <h3>Score breakdown</h3>
+              <dl>
+                {Object.entries(sections).map(([section, summary]) => (
+                  <div key={section}>
+                    <dt>{labelFor(section, 'Course topic')}</dt>
+                    <dd>{summary.score} / {summary.maxScore}</dd>
+                  </div>
+                ))}
+                {Object.entries(formats).map(([format, summary]) => (
+                  <div key={format}>
+                    <dt>{labelFor(format, 'Question format')}</dt>
+                    <dd>{summary.score} / {summary.maxScore}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          ) : null}
+          <div className="result-technical-details">
+            <h3>Compatibility and integrity</h3>
+            <p>
+              The saved question order, question versions, responses, grading policy,
+              and score snapshot passed deterministic regrading checks.
+            </p>
+            <dl>
+              <div><dt>Blueprint identity</dt><dd><code>{result.blueprintId ?? 'compatible legacy result'}</code></dd></div>
+              <div><dt>Grading policy</dt><dd><code>{result.gradingPolicy ? `${result.gradingPolicy.id} v${result.gradingPolicy.version}` : 'stored legacy policy'}</code></dd></div>
+            </dl>
+          </div>
+        </div>
+      </details>
     </div>
   );
 }

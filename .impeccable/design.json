@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-12T13:10:47Z",
+  "title": "Design System: Optometry Study Hub",
+  "extensions": {
+    "colorMeta": {
+      "midnight-anatomy": {
+        "role": "primary",
+        "displayName": "Midnight Anatomy",
+        "canonical": "#061b33",
+        "tonalRamp": ["#03101f", "#061b33", "#0a2d52", "#164f72", "#3f718f", "#7898ab", "#b3c5d0", "#eef4f7"]
+      },
+      "deep-navy": {
+        "role": "primary",
+        "displayName": "Deep Navy",
+        "canonical": "#0a2d52",
+        "tonalRamp": ["#041323", "#071f39", "#0a2d52", "#17456f", "#386889", "#7194aa", "#b4cbd7", "#eff6f8"]
+      },
+      "clinical-teal": {
+        "role": "primary",
+        "displayName": "Clinical Teal",
+        "canonical": "#148f91",
+        "tonalRamp": ["#062c2d", "#0a4a4c", "#0d6b6d", "#148f91", "#42acad", "#7bc7c5", "#b8e2df", "#effaf8"]
+      },
+      "clinical-teal-soft": {
+        "role": "primary",
+        "displayName": "Clinical Teal Soft",
+        "canonical": "#e7f5f3",
+        "tonalRamp": ["#0b3536", "#155654", "#277b78", "#50a19d", "#82c3bf", "#b7ded9", "#e7f5f3", "#f5fbfa"]
+      },
+      "diagram-blue": {
+        "role": "secondary",
+        "displayName": "Diagram Blue",
+        "canonical": "#3a7ea3",
+        "tonalRamp": ["#102938", "#1b435b", "#28617f", "#3a7ea3", "#65a0bd", "#93bfd2", "#c2dce7", "#f0f7fa"]
+      },
+      "diagram-blue-soft": {
+        "role": "secondary",
+        "displayName": "Diagram Blue Soft",
+        "canonical": "#e8f1f7",
+        "tonalRamp": ["#142e3e", "#244a60", "#3c6980", "#668ba0", "#96afbe", "#c4d4dd", "#e8f1f7", "#f6fafc"]
+      },
+      "recall-coral": {
+        "role": "secondary",
+        "displayName": "Recall Coral",
+        "canonical": "#ed6c62",
+        "tonalRamp": ["#3b1714", "#672722", "#9c3e37", "#cc574f", "#ed6c62", "#f29891", "#f8c8c4", "#fff2f0"]
+      },
+      "recall-coral-soft": {
+        "role": "secondary",
+        "displayName": "Recall Coral Soft",
+        "canonical": "#fff0ed",
+        "tonalRamp": ["#401d19", "#6b332d", "#9b5048", "#c87870", "#e9a29b", "#f6c9c4", "#fff0ed", "#fff8f7"]
+      },
+      "perception-violet": {
+        "role": "tertiary",
+        "displayName": "Perception Violet",
+        "canonical": "#7357a6",
+        "tonalRamp": ["#22182f", "#38284f", "#513b73", "#7357a6", "#967cbd", "#b9a7d4", "#dcd2e8", "#f6f2fa"]
+      },
+      "perception-violet-soft": {
+        "role": "tertiary",
+        "displayName": "Perception Violet Soft",
+        "canonical": "#f0ebf8",
+        "tonalRamp": ["#2a2137", "#47385b", "#67527f", "#8a74a3", "#ae99c3", "#d0c2df", "#f0ebf8", "#faf8fc"]
+      },
+      "lecture-gold": {
+        "role": "tertiary",
+        "displayName": "Lecture Gold",
+        "canonical": "#b78524",
+        "tonalRamp": ["#342407", "#59400d", "#835f16", "#b78524", "#d3a64d", "#e5c47f", "#f2dfb5", "#fcf6e8"]
+      },
+      "lecture-gold-soft": {
+        "role": "tertiary",
+        "displayName": "Lecture Gold Soft",
+        "canonical": "#fbf3df",
+        "tonalRamp": ["#352a12", "#5d4b22", "#866d36", "#ad9254", "#ceb67e", "#e7d6ac", "#fbf3df", "#fefaf2"]
+      },
+      "study-ink": {
+        "role": "neutral",
+        "displayName": "Study Ink",
+        "canonical": "#10233a",
+        "tonalRamp": ["#08121e", "#10233a", "#263b52", "#4a5d71", "#748391", "#a2adb6", "#d3d9de", "#f4f6f7"]
+      },
+      "quiet-text": {
+        "role": "neutral",
+        "displayName": "Quiet Text",
+        "canonical": "#617186",
+        "tonalRamp": ["#1d232a", "#323b45", "#485666", "#617186", "#8290a0", "#a7b0ba", "#cdd3d9", "#f3f5f6"]
+      },
+      "fine-line": {
+        "role": "neutral",
+        "displayName": "Fine Line",
+        "canonical": "#dfe7ec",
+        "tonalRamp": ["#20282d", "#3b464d", "#5c6870", "#819099", "#aab6bd", "#c9d3d9", "#dfe7ec", "#f5f8f9"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#262626", "#484848", "#6e6e6e", "#969696", "#bdbdbd", "#dddddd", "#f2f2f2", "#ffffff"]
+      },
+      "page-wash": {
+        "role": "neutral",
+        "displayName": "Page Wash",
+        "canonical": "#f4f8f9",
+        "tonalRamp": ["#23292b", "#40494c", "#626d70", "#879294", "#afb8ba", "#d2d9da", "#e8eeee", "#f4f8f9"]
+      },
+      "focus-gold": {
+        "role": "tertiary",
+        "displayName": "Focus Gold",
+        "canonical": "#ffc857",
+        "tonalRamp": ["#3d2c08", "#674b0e", "#956e18", "#c4932b", "#e7b244", "#ffc857", "#ffe1a0", "#fff6df"]
+      }
+    },
+    "typographyMeta": {
+      "display-hero": { "displayName": "Hero Display", "purpose": "Home-page and major destination statements." },
+      "display-section": { "displayName": "Section Display", "purpose": "Course, hub, dialog, and section introductions." },
+      "title": { "displayName": "Editorial Title", "purpose": "Cards, questions, metric values, and local headings." },
+      "headline": { "displayName": "Editorial Headline", "purpose": "A fixed bridge between local titles and fluid destination displays." },
+      "card-title": { "displayName": "Card Title", "purpose": "Local atlas plates and grouped learning surfaces at the editorial title scale." },
+      "question-title": { "displayName": "Question Title", "purpose": "Responsive 24–30px operational question headings that preserve answer visibility." },
+      "metric-value": { "displayName": "Metric Value", "purpose": "Editorial numerals in result, progress, and summary surfaces." },
+      "subheading": { "displayName": "Reading Subheading", "purpose": "Compact sans-serif hierarchy below editorial titles." },
+      "body": { "displayName": "Study Body", "purpose": "Explanations, notes, and primary instructional copy." },
+      "body-small": { "displayName": "Operational Body", "purpose": "Controls, card summaries, and supporting text." },
+      "caption": { "displayName": "Caption", "purpose": "Secondary metadata and compact supporting detail." },
+      "label-caps": { "displayName": "Atlas Label", "purpose": "Eyebrows, course codes, states, and metric captions." },
+      "data-label": { "displayName": "Technical Marker", "purpose": "Numbering, identifiers, and sequence cues." }
+    },
+    "shadows": [
+      { "name": "card-ambient", "value": "0 12px 38px rgba(20,39,57,.06)", "purpose": "Quiet separation for course and module cards." },
+      { "name": "workspace-ambient", "value": "0 16px 48px rgba(31,54,70,.06)", "purpose": "Large assessment and working surfaces." },
+      { "name": "action-lift", "value": "0 8px 25px rgba(20,143,145,.22)", "purpose": "Primary actions only." },
+      { "name": "dialog-lift", "value": "0 30px 100px rgba(0,0,0,.42)", "purpose": "Modal and enlarged-figure hierarchy." }
+    ],
+    "motion": [
+      { "name": "control-state", "value": "180ms ease", "purpose": "Button transform, background, and border changes." },
+      { "name": "media-hover", "value": "300ms ease", "purpose": "Subtle course and module image enlargement." },
+      { "name": "reduced-motion", "value": "0.01ms", "purpose": "Effective transition and animation removal when reduced motion is requested." }
+    ],
+    "breakpoints": [
+      { "name": "phone-compact", "value": "520px" },
+      { "name": "phone", "value": "620px" },
+      { "name": "mobile", "value": "740px" },
+      { "name": "study-collapse", "value": "1000px" },
+      { "name": "course-grid-collapse", "value": "1100px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The default high-emphasis action in the contrast-safe dark Clinical Teal action tone.",
+      "html": "<button class=\"ds-btn-primary\">Continue studying</button>",
+      "css": ".ds-btn-primary { min-height: 48px; padding: 0 22px; border: 1px solid transparent; border-radius: 7px; background: #0d6b6d; color: #fff; box-shadow: 0 8px 25px rgba(20,143,145,.22); font: 720 14px 'Segoe UI', Arial, sans-serif; cursor: pointer; transition: transform .18s ease, background .18s ease; } .ds-btn-primary:hover { background: #0a4a4c; transform: translateY(-1px); } .ds-btn-primary:focus-visible { outline: 3px solid #061b33; outline-offset: 3px; } .ds-btn-primary:active { transform: translateY(0); }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "A bordered paper action for secondary choices.",
+      "html": "<button class=\"ds-btn-secondary\">Review notes</button>",
+      "css": ".ds-btn-secondary { min-height: 48px; padding: 0 22px; border: 1px solid #cbd7dd; border-radius: 7px; background: #fff; color: #10233a; font: 720 14px 'Segoe UI', Arial, sans-serif; cursor: pointer; transition: transform .18s ease, color .18s ease, border-color .18s ease; } .ds-btn-secondary:hover { border-color: #148f91; color: #0d6b6d; transform: translateY(-1px); } .ds-btn-secondary:focus-visible { outline: 3px solid #061b33; outline-offset: 3px; } .ds-btn-secondary:active { transform: translateY(0); }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "A restrained answer field with a clear label and strong keyboard focus.",
+      "html": "<label class=\"ds-field\"><span>Your answer</span><input type=\"text\" placeholder=\"Type your response\"></label>",
+      "css": ".ds-field { display: grid; gap: 9px; color: #10233a; font: 750 14px 'Segoe UI', Arial, sans-serif; } .ds-field input { width: 100%; min-height: 48px; box-sizing: border-box; padding: 10px 12px; border: 1px solid #bfcdd4; border-radius: 4px; background: #fff; color: #10233a; font: 400 16px/1.55 'Segoe UI', Arial, sans-serif; } .ds-field input:hover { border-color: #7ba7ad; } .ds-field input:focus-visible { outline: 3px solid #061b33; outline-offset: 3px; border-color: #148f91; }"
+    },
+    {
+      "name": "Filter Chip",
+      "kind": "chip",
+      "refersTo": "filter-chip",
+      "description": "A compact pill selector for practice filters.",
+      "html": "<label class=\"ds-chip\"><input type=\"checkbox\" checked><span>Apply questions</span></label>",
+      "css": ".ds-chip { min-height: 44px; width: fit-content; display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; box-sizing: border-box; border: 1px solid #148f91; border-radius: 999px; background: color-mix(in srgb, #148f91 12%, white); color: #10233a; font: 400 14px 'Segoe UI', Arial, sans-serif; cursor: pointer; } .ds-chip input { accent-color: #148f91; } .ds-chip:hover { background: #e7f5f3; } .ds-chip:focus-within { outline: 3px solid #061b33; outline-offset: 3px; }"
+    },
+    {
+      "name": "Course Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "A square atlas plate with a course accent, editorial title, and restrained metadata.",
+      "html": "<article class=\"ds-course-card\"><span>OPT 376</span><h3>Neuro Anatomy</h3><p>Structured notes, instructional figures and course-aligned practice.</p><button>Open course</button></article>",
+      "css": ".ds-course-card { width: min(360px, 100%); box-sizing: border-box; padding: 30px; border: 1px solid #dfe7ec; border-top: 4px solid #148f91; background: #fff; color: #10233a; box-shadow: 0 12px 38px rgba(20,39,57,.06); font-family: 'Segoe UI', Arial, sans-serif; } .ds-course-card > span { color: #0d6b6d; font-size: 10px; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; } .ds-course-card h3 { margin: 10px 0 12px; font: 400 32px/1.05 Georgia, 'Times New Roman', serif; letter-spacing: -.025em; } .ds-course-card p { margin: 0 0 22px; color: #617186; font-size: 14px; line-height: 1.65; } .ds-course-card button { min-height: 44px; padding: 0 18px; border: 0; border-radius: 7px; background: #0d6b6d; color: #fff; font-weight: 720; cursor: pointer; } .ds-course-card button:hover { background: #0a4a4c; } .ds-course-card button:focus-visible { outline: 3px solid #061b33; outline-offset: 3px; }"
+    },
+    {
+      "name": "Primary Navigation",
+      "kind": "nav",
+      "description": "A dark atlas header with a circular optical mark and explicit destinations.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Primary navigation\"><span class=\"ds-mark\"><i></i></span><strong>OPTOMETRY <small>Study Hub</small></strong><button>Home</button><button aria-current=\"page\">Practice</button><button>Progress</button></nav>",
+      "css": ".ds-nav { min-height: 78px; display: flex; align-items: center; gap: 10px; padding: 0 24px; background: #061b33; color: #fff; font-family: 'Segoe UI', Arial, sans-serif; } .ds-nav strong { display: grid; margin-right: auto; font-size: 12px; letter-spacing: .16em; } .ds-nav small { color: #c8d6e3; font-size: 11px; font-weight: 400; letter-spacing: 0; } .ds-mark { width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid #50c7c6; border-radius: 50%; } .ds-mark i { width: 10px; height: 10px; border-radius: 50%; background: #ed6c62; box-shadow: 0 0 0 4px rgba(237,108,98,.18); } .ds-nav button { min-height: 44px; padding: 0 14px; border: 0; border-radius: 6px; background: transparent; color: #c8d6e3; font-weight: 700; cursor: pointer; } .ds-nav button:hover, .ds-nav button[aria-current='page'] { background: rgba(255,255,255,.1); color: #fff; } .ds-nav button:focus-visible { outline: 3px solid #ffc857; outline-offset: 3px; }"
+    },
+    {
+      "name": "Study Callout",
+      "kind": "custom",
+      "refersTo": "status-callout",
+      "description": "A semantic learning callout with a pale field, explicit label, and leading rule.",
+      "html": "<aside class=\"ds-callout\"><strong>CLINICAL CONNECTION</strong><p>Connect the mechanism to what a learner may observe during examination.</p></aside>",
+      "css": ".ds-callout { max-width: 520px; padding: 20px 23px; border-left: 3px solid #ed6c62; background: #fff0ed; color: #10233a; font-family: 'Segoe UI', Arial, sans-serif; } .ds-callout strong { color: #9c3e37; font-size: 10px; font-weight: 800; letter-spacing: .16em; } .ds-callout p { margin: 7px 0 0; line-height: 1.6; } .ds-callout:focus-within { outline: 3px solid #061b33; outline-offset: 3px; }"
+    },
+    {
+      "name": "Assessment Choice",
+      "kind": "custom",
+      "description": "A selected answer row with a visible native control and redundant state cues.",
+      "html": "<label class=\"ds-choice\"><input type=\"radio\" name=\"sample\" checked><span>The response selected by the learner</span></label>",
+      "css": ".ds-choice { min-height: 58px; display: grid; grid-template-columns: 24px 1fr; gap: 12px; align-items: center; box-sizing: border-box; padding: 12px 16px; border: 1px solid #148f91; background: #e7f5f3; box-shadow: inset 4px 0 0 #148f91; color: #10233a; font: 400 15px/1.5 'Segoe UI', Arial, sans-serif; cursor: pointer; } .ds-choice input { width: 18px; height: 18px; accent-color: #148f91; } .ds-choice:hover { border-color: #0d6b6d; } .ds-choice:focus-within { outline: 3px solid #061b33; outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Clinical Study Atlas",
+    "overview": "The interface feels like a carefully edited atlas opened on a focused study desk: calm, scholarly, and encouraging, with enough clinical precision to support serious review without impersonating an official institution. Deep navy frames major destinations, white paper surfaces hold the learning material, and measured optical geometry gives the identity a subject-specific signature.\n\nThe system is information-rich but not visually frantic. Editorial serif headings create orientation and authority; a plain sans-serif carries instructions and long-form learning; compact monospaced labels mark sequence and data. Course accents help students locate themselves, while teal remains the consistent interaction color. Avoid gamified edtech tropes, glossy commercial dashboards, and ornamental clinical imagery that competes with course content.",
+    "keyCharacteristics": [
+      "Editorial serif hierarchy over a practical sans-serif reading layer.",
+      "Midnight navy anchors with white paper surfaces on a cool page wash.",
+      "Clinical teal for interaction; course colors for orientation, never arbitrary decoration.",
+      "Fine rules, square containers, compact curved controls, and circular optical motifs.",
+      "Responsive, evidence-aware layouts that remain calm under dense educational content."
+    ],
+    "rules": [
+      { "name": "The One Interaction Voice Rule", "body": "Clinical Teal owns ordinary action and selection. Course accents orient content; they do not replace the interaction color without a semantic reason.", "section": "colors" },
+      { "name": "The Evidence Color Rule", "body": "Coral and gold must communicate a real distinction such as urgency, submission, source caution, or course identity—not generic excitement.", "section": "colors" },
+      { "name": "The Editorial-to-Operational Rule", "body": "Serif establishes place and meaning; sans-serif carries instructions and sustained reading; monospace identifies data. Do not swap those jobs casually.", "section": "typography" },
+      { "name": "The Quiet Weight Rule", "body": "Large serif headings rely on scale and spacing, not bold weight. Reserve heavy sans-serif for compact labels and actions.", "section": "typography" },
+      { "name": "The Reading First Rule", "body": "On narrow screens, preserve the main learning or question flow before auxiliary navigation, metadata, and decorative imagery.", "section": "layout" },
+      { "name": "The Honest Reflow Rule", "body": "Dense relationships may scroll or restack, but must not be compressed until labels, values, or controls become ambiguous.", "section": "layout" },
+      { "name": "The Quiet Lift Rule", "body": "Resting surfaces remain restrained. Strong depth is reserved for modal hierarchy or a direct interactive emphasis.", "section": "elevation" },
+      { "name": "The Optical Circle Rule", "body": "Circles signal the product's optical identity or a naturally radial control. Do not scatter decorative pills and circles across ordinary content.", "section": "shapes" },
+      { "name": "The Paper Edge Rule", "body": "Content surfaces should read as sheets, panels, and atlas plates; keep their corners square unless interaction semantics benefit from curvature.", "section": "shapes" }
+    ],
+    "dos": [
+      "Do use Midnight Anatomy to frame major destinations and Paper on Page Wash for sustained study.",
+      "Do keep Clinical Teal as the ordinary action and selection color across courses.",
+      "Do use Georgia for orientation and editorial hierarchy, Segoe UI for reading and operation, and monospace only for compact technical cues.",
+      "Do preserve 44–48px touch targets, visible Focus Gold outlines, reduced-motion behavior, and non-colour-only state cues.",
+      "Do let course accents identify content families through top rules, progress, labels, and pale supporting fields.",
+      "Do keep large learning surfaces square, bordered, and quietly lifted."
+    ],
+    "donts": [
+      "Don't present the interface as an official KNUST portal through institutional seals, ceremonial styling, or unsupported authority cues.",
+      "Don't turn the product into a gamified edtech dashboard with confetti, streaks, glossy gradients, or decorative scoring theatrics.",
+      "Don't use course colors as competing primary-action colors or decorate unrelated elements with them.",
+      "Don't replace explicit labels, instructions, or status text with color alone.",
+      "Don't round every container into a pill or soft tile; reserve curvature for controls, chips, and optical geometry.",
+      "Don't introduce heavy shadows, glass effects, or ornamental clinical imagery that competes with the actual course figures."
+    ]
+  }
+}

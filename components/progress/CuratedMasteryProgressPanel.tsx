@@ -161,7 +161,7 @@ export function CuratedMasteryProgressPanel({
           <div>
             <span className="course-code">{experience.courseCode}</span>
             <h2>{experience.shortTitle}</h2>
-            <p>Curated current-version assessment. Quick, Standard and Full sessions are available alongside Custom, targeted and Written Practice options where supported.</p>
+            <p>Course-aligned questions with saved progress and flexible session lengths.</p>
           </div>
         </div>
         <Status compact />
@@ -174,11 +174,11 @@ export function CuratedMasteryProgressPanel({
           <ActiveState summary={summary} />
           <Metric label="Written submissions" value={summary.writtenSubmissions} detail="Not scored" />
         </div>
-        <h3>Current question mastery</h3>
+        <h3>Question progress</h3>
         <MasteryDistribution values={summary.masteryDistribution} />
         <div className="card-actions wrap">
           <button className="primary small" onClick={() => go('practice', experience.routeSegment)} type="button">
-            Open curated practice
+            Choose practice
           </button>
           <button className="text-button" onClick={() => go('progress', experience.moduleId)} type="button">
             View detailed progress
@@ -191,8 +191,8 @@ export function CuratedMasteryProgressPanel({
     <section className="hub-section curated-detail">
       <div className="section-heading">
         <div>
-          <span className="course-code">CURATED PRACTICE</span>
-          <h2>Current-version mastery</h2>
+          <span className="course-code">COURSE-ALIGNED PRACTICE</span>
+          <h2>Question progress</h2>
           <p>Legacy quiz scores are not included in these metrics.</p>
         </div>
       </div>
@@ -218,7 +218,7 @@ export function CuratedMasteryProgressPanel({
       {nextAction ? (
         <article className="recommendation compact">
           <div>
-            <span>Deterministic next step</span>
+            <span>Recommended next step</span>
             <h2>{nextAction.title}</h2>
             <p>{nextAction.reason}</p>
           </div>
@@ -260,7 +260,7 @@ export function CuratedMasteryProgressPanel({
         ) : (
           <div className="empty-state">
             <h4>No compatible scored sessions</h4>
-            <p>Complete curated practice to begin current-version mastery tracking.</p>
+            <p>Complete course-aligned practice to begin tracking question progress.</p>
           </div>
         )}
       </section>

@@ -53,7 +53,7 @@ describe('release feature-profile smoke', () => {
     vi.stubEnv('NEXT_PUBLIC_ENABLE_HVP_CURATED_PRACTICE', 'false');
     window.history.replaceState({}, '', '/practice/human-visual-perception-curated');
     const { unmount } = render(<StudyApp />);
-    expect(screen.getByRole('heading', { name: 'Curated practice unavailable' }))
+    expect(screen.getByRole('heading', { name: 'Practice unavailable' }))
       .toBeInTheDocument();
     unmount();
 
@@ -69,7 +69,7 @@ describe('release feature-profile smoke', () => {
     const { unmount } = render(<StudyApp />);
     expect(await screen.findByRole(
       'heading',
-      { name: 'Curated slide-aligned practice' },
+      { name: 'Course-aligned practice' },
       { timeout: 5_000 },
     )).toBeInTheDocument();
     expect(screen.getByText('Built from the supplied course materials.'))

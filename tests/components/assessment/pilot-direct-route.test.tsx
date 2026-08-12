@@ -34,7 +34,7 @@ describe('pilot direct-route compatibility', () => {
       />,
     );
     expect(screen.getByRole('heading', {
-      name: 'Assessment result integrity check failed',
+      name: 'We cannot safely show feedback for this result',
     })).toBeInTheDocument();
     expect(screen.getByText('PILOT_QUESTION_SET_MISMATCH')).toBeInTheDocument();
   });

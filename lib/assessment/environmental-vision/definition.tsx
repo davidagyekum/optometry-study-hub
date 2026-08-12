@@ -206,9 +206,9 @@ const environmentalVisionPracticeDefinitionValue: CuratedPracticeDefinition = {
     writtenQuestionCount: 2,
     customMinimumCount: 5,
     customMaximumCount: 50,
-    landingHeading: 'Curated slide-aligned practice',
+    landingHeading: 'Course-aligned practice',
     landingDescription:
-      'Build deterministic Environmental Vision sessions from 80 slide-aligned draft questions; history remains on this device.',
+      'Practise Environmental Vision with 80 draft questions from the supplied course materials. Progress stays on this device.',
     fullContractDescription:
       'Full practice uses 50 questions with exact section, format, difficulty, Bloom, objective and family contracts.',
     notesLabel: 'Environmental Vision notes',

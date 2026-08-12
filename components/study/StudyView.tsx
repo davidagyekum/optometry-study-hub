@@ -103,7 +103,7 @@ export function StudyView({
               <p>{curatedExperience.studyEntryDescription}</p>
               <CuratedReleaseStatus compact summary={curatedExperience} />
               <button
-                aria-label="Open curated practice"
+                aria-label="Open course-aligned practice"
                 className="primary full"
                 onClick={() => openCuratedPractice(curatedExperience.routeSegment)}
                 type="button"

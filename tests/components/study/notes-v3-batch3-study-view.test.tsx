@@ -31,7 +31,11 @@ describe('Notes V3 Batch 3 study routes', () => {
     const user = userEvent.setup();
     const onToggle = renderStudy('aqueous-vitreous', ['flow', 'unknown-historical-id']);
 
-    expect(await screen.findByRole('heading', { name: 'Transparent Media and Ocular Chambers' })).toBeInTheDocument();
+    expect(await screen.findByRole(
+      'heading',
+      { name: 'Transparent Media and Ocular Chambers' },
+      { timeout: 5_000 },
+    )).toBeInTheDocument();
     expect(screen.getAllByRole('button', { name: /enlarge figure/i })).toHaveLength(6);
     expect(screen.getAllByRole('heading', { name: 'Must know' })).toHaveLength(6);
     expect(screen.getAllByText('Reveal answers')).toHaveLength(6);

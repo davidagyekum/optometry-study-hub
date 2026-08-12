@@ -31,11 +31,11 @@ export function LegacyQuizView({
     return (
       <section className="empty retired-legacy-path">
         <h1>Previous quiz path retired</h1>
-        <p>New sessions now start from course-aligned curated practice. No saved quiz was created or changed.</p>
+        <p>New sessions now start from course-aligned practice. No saved quiz was created or changed.</p>
         <div className="result-actions">
           {curatedExperience ? (
             <button className="primary" onClick={() => go('practice', curatedExperience.routeSegment)} type="button">
-              Open curated practice
+              Choose practice
             </button>
           ) : null}
           <button className="secondary" onClick={() => go('course', module.courseId)} type="button">

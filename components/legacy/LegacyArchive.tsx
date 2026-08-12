@@ -33,7 +33,7 @@ export function LegacyArchive({
           <h1>Previous quiz history</h1>
           <p>
             Earlier active attempts and submitted results remain available on
-            this device. New sessions start only from course-aligned curated practice.
+            this device. New sessions start only from course-aligned practice.
           </p>
         </div>
       </section>
